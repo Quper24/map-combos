@@ -6009,7 +6009,9 @@
       "requires": [],
       "dlcs": [],
       "addedAt": "2026-11-26",
-      "shareIndex": 369
+      "shareIndex": 369,
+      "family": "sibirmap",
+      "variant": "fv"
     },
     {
       "id": "qs-the-great-steppe-fix",
@@ -6654,7 +6656,10 @@
       ],
       "requires": [],
       "dlcs": [],
-      "shareIndex": 482
+      "shareIndex": 482,
+      "family": "sibirmap",
+      "variant": "sv",
+      "freeReplacement": "sibirmap2132fv-for162"
     },
     {
       "id": "kazakhstan-sibirrc-sv",
