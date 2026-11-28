@@ -1,0 +1,29 @@
+{
+  "id": "dqlauncher",
+  "order": 2,
+  "type": "app",
+  "title": "DQ Launcher",
+  "games": ["ets2", "ats"],
+  "summary": "Лаунчер для автоматической загрузки модов и профилей ETS2 и ATS.",
+  "description": [
+    "Выбери сборку в DQ Launcher, чтобы скачать её моды и готовый профиль."
+  ],
+  "notice": "Для использования нужна подписка «Сапфир DQ» или выше на Boosty.",
+  "features": [],
+  "cover": "/img/mods/dqlauncher-cover.jpg",
+  "coverAlt": "Обложка видеообзора DQ Launcher",
+  "images": [],
+  "links": [
+    {
+      "platform": "website",
+      "label": "Сайт DQ Launcher",
+      "url": "https://dqlauncher.online/"
+    },
+    {
+      "platform": "youtube",
+      "label": "Инструкция для лаунчера",
+      "url": "https://www.youtube.com/watch?v=ey10boQxLRQ"
+    }
+  ],
+  "videoIds": []
+}

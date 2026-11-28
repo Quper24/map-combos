@@ -103,7 +103,7 @@ export function LauncherDetails() {
   const { t } = useTranslation();
   return (
     <ComboDisclosure title="Как пользоваться лаунчером">
-      <p>{t('Для использования нужна рубиновая подписка на Boosty.')}</p>
+      <p>{t('Для использования нужна подписка «Сапфир DQ» или выше на Boosty.')}</p>
       <Video videoId="ey10boQxLRQ" title={t('Инструкция для лаунчера')} />
     </ComboDisclosure>
   );

@@ -2,6 +2,7 @@ import { useTranslation } from '../../i18n/Language';
 import { Link } from 'react-router-dom';
 import useCurrentCombos from '../../lib/currentCombos';
 import site from '../../../content/site.json';
+import dqLauncher from '../../../content/mods/dqlauncher.json';
 import ComboCard from '../../components/ComboCard/ComboCard';
 import VideoCard from '../../components/VideoCard/VideoCard';
 import Icon from '../../components/ui/Icon';
@@ -166,6 +167,16 @@ export default function Home() {
           </ExternalLink>
         </section>
       )}
+      <section className={s.launcherBanner} aria-labelledby="dq-launcher-heading">
+        <div>
+          <h2 id="dq-launcher-heading">{dqLauncher.title}</h2>
+          <p>{t(dqLauncher.summary)}</p>
+          <p className={s.launcherNotice}>{t(dqLauncher.notice)}</p>
+        </div>
+        <Link to={`/mods/${dqLauncher.id}`} className="button button-secondary">
+          {t('Подробнее о DQ Launcher')} <Icon name="arrow" size={17} />
+        </Link>
+      </section>
       <section className={s.vtcBanner}>
         <div className={s.vtcIdentity}>
           <img
