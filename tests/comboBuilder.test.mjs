@@ -12,6 +12,7 @@ import {
   parseModOrder,
   reconcilePresetSelections,
   removeFromCombo,
+  removePaidEntries,
   replaceEntryFiles,
   resolveCombo,
   serializeModOrder,
@@ -707,6 +708,29 @@ test('disabling a map recalculates connectors without reporting them as selected
   assert.equal(resolveCombo(catalog, removed.selection).active.has('fv-connector'), false);
   const added = addToCombo(catalog, removed.selection, 'kazakhstan');
   assert.equal(resolveCombo(catalog, added.selection).active.has('fv-connector'), true);
+});
+
+test('a map with alternative dependencies stays enabled when switching editions', () => {
+  const fv = makeEntry('fv', 'map', { family: 'siberia', variant: 'free' });
+  const sv = makeEntry('sv', 'map', {
+    family: 'siberia', variant: 'support', paid: true, freeReplacement: fv.id,
+  });
+  const extension = makeEntry('extension', 'map', { requiresAny: [fv.id, sv.id] });
+  const entries = [fv, sv, extension];
+  const release = {
+    game: 'ets2', version: '1.62', entries, presets: [], conflicts: [],
+    order: entries.map(({ id }) => ({ key: id, name: id })),
+  };
+  validateCatalog(release, true);
+  const implicit = resolveCombo(release, [extension.id]);
+  assert.deepEqual([...implicit.active], [extension.id, fv.id]);
+
+  const support = addToCombo(release, [fv.id, extension.id], sv.id);
+  assert.deepEqual(support.conflicts, []);
+  const active = resolveCombo(release, support.selection).active;
+  assert.deepEqual([...active], [extension.id, sv.id]);
+  assert.deepEqual(removePaidEntries(release, support.selection, active), [extension.id, fv.id]);
+  assert.deepEqual(removeFromCombo(release, [extension.id], fv.id).selection, []);
 });
 
 test('disabling an explicitly or implicitly enabled map also disables its dependent maps and mods', () => {

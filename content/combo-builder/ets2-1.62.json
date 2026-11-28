@@ -3947,9 +3947,9 @@
         "hmaomap1.0"
       ],
       "requires": [],
-      "disabledByMaps": [
-        "sibirmap2132sv-for162",
-        "sibirmap2132fv-for162"
+      "requiresAny": [
+        "sibirmap2132fv-for162",
+        "sibirmap2132sv-for162"
       ],
       "dlcs": [],
       "shareIndex": 483

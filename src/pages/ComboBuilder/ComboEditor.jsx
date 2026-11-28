@@ -5,6 +5,7 @@ import site from '../../../content/site.json';
 import { useTranslation } from '../../i18n/Language';
 import {
   canAutoWithMaps,
+  canRequireAlternatives,
   catalogDate,
   compareSharedOrder,
   entryTypeLabels,
@@ -1013,7 +1014,7 @@ function EntryActivationFields({ entry, dependencies }) {
         items={dependencies}
         disabled={autoEnabled}
       />
-      {isFixOrConnector(type) && (
+      {canRequireAlternatives(type) && (
         <Choices
           label="Альтернативные зависимости (достаточно одной)"
           name="requiresAny"

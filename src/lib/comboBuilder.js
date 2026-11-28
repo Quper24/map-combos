@@ -11,6 +11,7 @@ export const entryTypeLabels = {
 
 export const canAutoWithMaps = (type) => type === 'mod' || type === 'fix';
 export const isFixOrConnector = (type) => type === 'fix' || type === 'connector';
+export const canRequireAlternatives = (type) => type === 'map' || isFixOrConnector(type);
 export const isSelectable = (entry) =>
   !entry.autoWithMaps && (entry.type === 'map' || entry.type === 'mod');
 
@@ -71,6 +72,16 @@ export function resolveCombo(catalog, selection, { server = false } = {}) {
     if (!canSelect) continue;
     manual.add(id);
     include(id);
+  }
+  if (!server) {
+    for (const id of active) {
+      const entry = entries.get(id);
+      const alternatives = entry.requiresAny || [];
+      if (entry.type !== 'map' || !alternatives.length || alternatives.some((dep) => active.has(dep)))
+        continue;
+      const fallback = alternatives.find((dep) => !entries.get(dep)?.paid) || alternatives[0];
+      include(fallback, [id]);
+    }
   }
   if (!server && [...active].some((id) => entries.get(id).type === 'map')) {
     for (const entry of entries.values()) {
@@ -160,7 +171,7 @@ export function addToCombo(catalog, selection, id) {
         .map((item) => item.id)
     : [];
   const remaining = alternatives.length
-    ? removeFromCombo(catalog, selection, alternatives).selection
+    ? removeFromCombo(catalog, [...selection, id], alternatives).selection
     : selection;
   const next = [...remaining.filter((selected) => selected !== id), id];
   const { conflicts } = resolveCombo(catalog, next);
@@ -173,12 +184,16 @@ export function removePaidEntries(catalog, selection, active) {
 
   const ids = paid.map(({ id }) => id);
   let next = removeFromCombo(catalog, selection, ids, active).selection;
+  const replacements = new Set();
   for (const { freeReplacement } of paid) {
     if (!freeReplacement) continue;
-    const candidate = addToCombo(catalog, next, freeReplacement);
-    if (candidate.conflicts.length) continue;
-    const resolved = resolveCombo(catalog, candidate.selection);
-    if (!resolved.files.some(({ entry }) => entry.paid)) next = candidate.selection;
+    const candidateIds = new Set([...selection, ...replacements, freeReplacement]);
+    const available = new Set([...active, ...replacements, freeReplacement]);
+    const candidate = removeFromCombo(catalog, [...candidateIds], ids, available).selection;
+    const resolved = resolveCombo(catalog, candidate);
+    if (resolved.conflicts.length || resolved.files.some(({ entry }) => entry.paid)) continue;
+    replacements.add(freeReplacement);
+    next = candidate;
   }
   return next;
 }
@@ -191,16 +206,23 @@ export function removeFromCombo(
 ) {
   const dependents = new Map();
   for (const entry of catalog.entries) {
-    for (const dependency of entry.requires || []) {
+    for (const dependency of [
+      ...(entry.requires || []),
+      ...(entry.type === 'map' ? entry.requiresAny || [] : []),
+    ]) {
       const list = dependents.get(dependency) || [];
-      list.push(entry.id);
+      list.push(entry);
       dependents.set(dependency, list);
     }
   }
   const removed = new Set(Array.isArray(ids) ? ids : [ids]);
   const affected = new Set(removed);
   for (const dependency of affected) {
-    for (const dependent of dependents.get(dependency) || []) affected.add(dependent);
+    for (const entry of dependents.get(dependency) || []) {
+      const missingRequired = entry.requires?.includes(dependency);
+      const missingAlternative = !entry.requiresAny?.some((id) => active.has(id) && !affected.has(id));
+      if (missingRequired || missingAlternative) affected.add(entry.id);
+    }
   }
   const next = selection.filter((selected) => !affected.has(selected));
   const remaining = resolveCombo(catalog, next).active;
@@ -592,7 +614,7 @@ export function validateCatalog(catalog, draft = false, { linkPresets = catalog?
     );
     check(
       uniqueList(requiresAny, (dep) => dep !== id && known(dep, byId) && !requires.includes(dep)) &&
-        (!requiresAny.length || (isFixOrConnector(type) && !autoWithMaps)),
+        (!requiresAny.length || (canRequireAlternatives(type) && !autoWithMaps)),
       `Проверь список альтернативных зависимостей. Запись — ${id}`,
     );
     check(
