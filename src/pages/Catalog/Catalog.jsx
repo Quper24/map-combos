@@ -1,12 +1,13 @@
 import { useTranslation } from '../../i18n/Language';
 import { useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
-import { COMBOS_BY_VERSION, VERSIONS } from '../../data';
+import { VERSIONS } from '../../data';
 import {
-  builderCatalogs,
+  combosByVersion,
   currentComboVersion,
   editorDraftCombos,
-} from '../../data/builderCatalogs';
+  releases,
+} from '../../data/comboIndex';
 import ComboCard from '../../components/ComboCard/ComboCard';
 import useFavorites from '../../components/hooks/useFavorites';
 import Icon from '../../components/ui/Icon';
@@ -15,9 +16,7 @@ import { dateValue } from '../../lib/content';
 import { isCatalogCombo } from '../../lib/presetCombos';
 import s from './Catalog.module.css';
 const compareVersions = (a, b) => b.localeCompare(a, undefined, { numeric: true });
-const publishedVersions = [
-  ...new Set([...Object.keys(VERSIONS), ...Object.keys(COMBOS_BY_VERSION)]),
-];
+const publishedVersions = [...new Set([...Object.keys(VERSIONS), ...Object.keys(combosByVersion)])];
 
 export default function Catalog() {
   const { t } = useTranslation();
@@ -40,7 +39,7 @@ export default function Catalog() {
   const draftCards = drafts.filter((combo) => combo.version_game === version);
   const combos = [
     ...draftCards,
-    ...(COMBOS_BY_VERSION[version] || []).filter(
+    ...(combosByVersion[version] || []).filter(
       (combo) => !draftCards.some((draft) => draft.id === combo.id),
     ),
   ].filter(isCatalogCombo);
@@ -107,8 +106,7 @@ export default function Catalog() {
             'Выбери сборку карт, модов или серверный комплект. Ссылки, профили и порядок для ETS2 и ATS — всё собрано здесь.',
           )}
         </p>
-        {(builderCatalogs.length > 0 ||
-          (import.meta.env.DEV && import.meta.env.MODE === 'editor')) && (
+        {(releases.length > 0 || (import.meta.env.DEV && import.meta.env.MODE === 'editor')) && (
           <Link className="button" to="/combos/builder">
             {t('Конструктор сборок')}
           </Link>

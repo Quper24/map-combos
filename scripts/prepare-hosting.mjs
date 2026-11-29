@@ -1,14 +1,9 @@
-import { mkdir, readFile, readdir, writeFile, access } from 'node:fs/promises';
+import { mkdir, readFile, writeFile, access } from 'node:fs/promises';
 import { dirname, resolve, sep } from 'node:path';
 import sharp from 'sharp';
 import { imageVersion } from './version-images.mjs';
-import {
-  attachPresetFiles,
-  combinedPresetPairs,
-  presetCombo,
-  comboPath,
-} from '../src/lib/presetCombos.js';
-import { resolveCombo } from '../src/lib/comboBuilder.js';
+import { comboPath } from '../src/lib/presetCombos.js';
+import { loadJson, readComboIndex, readContentRecords } from './combo-index.mjs';
 import {
   defaultMetadata,
   sectionMetadata,
@@ -17,36 +12,12 @@ import {
   socialImagePath,
 } from '../src/lib/pageMetadata.js';
 
-const load = async (path) => JSON.parse(await readFile(path, 'utf8'));
-const records = async (dir) =>
-  Promise.all(
-    (await readdir(dir))
-      .filter((file) => file.endsWith('.json'))
-      .map((file) => load(`${dir}/${file}`)),
-  );
-const site = await load('content/site.json');
-const catalogs = attachPresetFiles(
-  await records('content/combo-builder'),
-  await records('content/combo-builder/presets'),
-);
-// Match the application's version precedence and include valid composed presets.
-const byVersion = {};
-for (const rows of await records('content/combos')) {
-  for (const row of rows) (byVersion[row.version_game] ??= []).push(row);
-}
-const published = {};
-const composed = [];
-for (const catalog of catalogs) {
-  (published[catalog.version] ??= []).push(
-    ...catalog.presets.map((preset) => presetCombo(catalog, preset)),
-  );
-  for (const { preset } of combinedPresetPairs(catalog)) {
-    if (!resolveCombo(catalog, preset.selection).conflicts.length)
-      composed.push(presetCombo(catalog, preset));
-  }
-}
-const combos = [...Object.values({ ...byVersion, ...published }).flat(), ...composed];
-const mods = await records('content/mods');
+const [site, { byVersion, combined }, mods] = await Promise.all([
+  loadJson('content/site.json'),
+  readComboIndex(),
+  readContentRecords('content/mods'),
+]);
+const combos = [...Object.values(byVersion).flat(), ...combined];
 const paths = new Set(['/', ...Object.keys(sectionMetadata)]);
 for (const combo of combos) {
   paths.add(comboPath(combo));

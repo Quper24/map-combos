@@ -24,10 +24,11 @@ export function versionImages() {
     transform(code, id) {
       const file = id.split('?')[0];
       if (
-        !/\.(?:jsx?|json|css)$/.test(file) ||
-        !['src', 'content'].some((dir) =>
-          file.replaceAll('\\', '/').startsWith(`${root.replaceAll('\\', '/')}/${dir}/`),
-        )
+        id !== '\0virtual:combo-index' &&
+        (!/\.(?:jsx?|json|css)$/.test(file) ||
+          !['src', 'content'].some((dir) =>
+            file.replaceAll('\\', '/').startsWith(`${root.replaceAll('\\', '/')}/${dir}/`),
+          ))
       )
         return null;
       const result = code.replace(

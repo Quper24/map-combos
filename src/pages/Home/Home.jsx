@@ -1,6 +1,6 @@
 import { useTranslation } from '../../i18n/Language';
 import { Link } from 'react-router-dom';
-import useCurrentCombos from '../../lib/currentCombos';
+import { combosByVersion, currentComboVersion } from '../../data/comboIndex';
 import site from '../../../content/site.json';
 import dqLauncher from '../../../content/mods/dqlauncher.json';
 import ComboCard from '../../components/ComboCard/ComboCard';
@@ -8,7 +8,7 @@ import VideoCard from '../../components/VideoCard/VideoCard';
 import Icon from '../../components/ui/Icon';
 import ExternalLink from '../../components/ui/ExternalLink';
 import { assetUrl, dateValue, videos } from '../../lib/content';
-import { comboPath } from '../../lib/presetCombos';
+import { comboPath, isCatalogCombo } from '../../lib/presetCombos';
 import s from './Home.module.css';
 const directions = [
   {
@@ -42,7 +42,7 @@ const directions = [
 export default function Home() {
   const { t } = useTranslation();
   const boosty = site.socialLinks.find((link) => link.platform === 'boosty');
-  const currentCombos = useCurrentCombos();
+  const currentCombos = (combosByVersion[currentComboVersion] || []).filter(isCatalogCombo);
   const featured =
     currentCombos.find((combo) => combo.id.startsWith('quper-map-')) || currentCombos[0];
   const latest = [...currentCombos]
@@ -109,12 +109,7 @@ export default function Home() {
               </span>
             </div>
           </Link>
-        ) : (
-          <div className={s.featured} aria-busy="true">
-            <div className={s.featuredImage} />
-            <div className={s.featuredBottom}>{t('Загружаем сборки…')}</div>
-          </div>
-        )}
+        ) : null}
       </section>
       <section className={s.directions} aria-label={t('Разделы проекта')}>
         {directions.map((item) => (

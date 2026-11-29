@@ -1,9 +1,10 @@
-import { useId, useMemo, useState } from 'react';
+import { use, useId, useMemo, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { useTranslation } from '../../i18n/Language';
 import ExternalLink from '../../components/ui/ExternalLink';
 import AutoProfileInstall from '../../components/AutoProfileInstall/AutoProfileInstall';
-import { builderCatalogs } from '../../data/builderCatalogs';
+import { releases } from '../../data/comboIndex';
+import { loadBuilderCatalog } from '../../data/comboDetails';
 import {
   addToCombo,
   entryBadge,
@@ -30,12 +31,13 @@ export default function ComboBuilder() {
   const { search, hash } = useLocation();
   const navigate = useNavigate();
   const releaseParam = new URLSearchParams(search).get('release');
-  const requestedRelease = builderCatalogs.find((catalog) => catalogKey(catalog) === releaseParam);
-  const release = requestedRelease || builderCatalogs[0];
-  const shared = readSharedSelection(hash, requestedRelease);
+  const requestedRelease = releases.find((catalog) => catalogKey(catalog) === releaseParam);
+  const selectedRelease = requestedRelease || releases[0];
+  const release = selectedRelease && use(loadBuilderCatalog(catalogKey(selectedRelease)));
+  const shared = readSharedSelection(hash, requestedRelease ? release : undefined);
   const initial =
     shared && requestedRelease
-      ? restoreSharedSelection(requestedRelease, shared)
+      ? restoreSharedSelection(release, shared)
       : { selection: [], missing: 0 };
   return (
     <div className="container page">
@@ -77,7 +79,7 @@ export default function ComboBuilder() {
                 )
               }
             >
-              {builderCatalogs.map((item) => (
+              {releases.map((item) => (
                 <option key={catalogKey(item)} value={catalogKey(item)}>
                   {item.game.toUpperCase()} · {item.version}
                 </option>

@@ -30,7 +30,7 @@ function NotFound() {
     </div>
   );
 }
-class ErrorBoundary extends Component {
+export class ErrorBoundary extends Component {
   static contextType = LanguageContext;
   state = {
     error: false,

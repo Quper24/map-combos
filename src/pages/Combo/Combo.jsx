@@ -1,11 +1,8 @@
+import { use } from 'react';
 import { useTranslation } from '../../i18n/Language';
 import { Link, Navigate, useLocation, useParams } from 'react-router-dom';
-import { getAllCombos } from '../../data';
-import {
-  currentComboVersion,
-  editorDraftCombos,
-  findPublishedCombo,
-} from '../../data/builderCatalogs';
+import { allCombos, currentComboVersion, editorDraftCombos } from '../../data/comboIndex';
+import { loadComboDetails } from '../../data/comboDetails';
 import ComboContent from '../../components/ComboContent/ComboContent';
 import { ImageBlock } from '../../components/ImageBlock/ImageBlock';
 import { tagUtils } from '../../utils/tags';
@@ -16,17 +13,16 @@ export default function Combo({ root = false }) {
   const { t } = useTranslation();
   const { slug } = useParams();
   const { search, hash } = useLocation();
-  const combo =
-    getAllCombos().find((item) => item.slug === slug || item.id === slug) ||
-    findPublishedCombo(slug) ||
+  const card =
+    allCombos.find((item) => item.slug === slug || item.id === slug) ||
     editorDraftCombos().find((item) => item.id === slug);
   const legacyPath = `/combos/${encodeURIComponent(slug)}`;
   const requestedPath = root ? `/${slug}` : legacyPath;
-  const destination = combo ? comboPath(combo) : legacyPath;
+  const destination = card ? comboPath(card) : legacyPath;
   if (destination !== requestedPath) {
     return <Navigate to={{ pathname: destination, search, hash }} replace />;
   }
-  if (!combo)
+  if (!card)
     return (
       <div className="container page empty-state">
         <h1>{t('Сборка не найдена')}</h1>
@@ -36,6 +32,8 @@ export default function Combo({ root = false }) {
         </Link>
       </div>
     );
+  const combo = card.draft ? card : use(loadComboDetails(card));
+  if (!combo) throw new Error(`Missing combo details: ${card.id}`);
   const archived = !combo.draft && combo.version_game !== currentComboVersion;
   return (
     <div className="container page">
