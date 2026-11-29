@@ -3366,7 +3366,7 @@
       "type": "connector",
       "description": "Объединяет четыре дорожных соединения для Northern Open Spaces в одном файле.",
       "version": "1.6",
-      "link": "https://soramods.pl/mods.html?mod=4+in+1+Northern+Open+Spaces+RC",
+      "link": "https://drive.google.com/file/d/1WnKnJ_R7WZ0hNO82JisyDV37taRAw0vf/view?usp=drive_link",
       "image": "/img/combo-builder/820c2fb9f7a7758506baf6f8afd2cb16391acf1c3e9efdf5ad93178d659840f5.jpg",
       "files": ["4 in 1 Northern Open Spaces Connector"],
       "requires": ["hmaomap1-0", "northern-open-spaces-fixed-v13", "kirovmap-17-free"],
@@ -3396,7 +3396,7 @@
       "type": "connector",
       "description": "Соединяет дорожные сети Off the Grid Russia и Northern Open Spaces.",
       "version": "1.8",
-      "link": "https://soramods.pl/mods.html?mod=Off+the+Grid+Russia+-+Northern+Open+Spaces+Connector",
+      "link": "https://drive.google.com/file/d/1oVGp8jZs4kWlF2sYSDbNHVSfI471JL4l/view?usp=drive_link",
       "image": "/img/combo-builder/d4699abaf56cacfa3df6659c1f4d293787bdee3f68e627c8d1cb14f69bddd28b.jpg",
       "files": ["Off the Grid Russia - Northern Open Spaces Connector"],
       "requires": ["northern-open-spaces-fixed-v13", "projectrussia"],
@@ -4009,7 +4009,7 @@
       "type": "connector",
       "description": "Соединяет ProMods, RusMap и ROEX. На участках пересечения приоритет у ProMods.",
       "version": "1.61.1",
-      "link": "https://soramods.pl/mods.html?mod=ProMods+RusMap+Roextended+Connector+(ProMods+priority+version)",
+      "link": "https://drive.google.com/file/d/1D2acJ9KPkfoQwSJvF3x40aHR9nDvlxig/view?usp=drive_link",
       "image": "/img/combo-builder/ad77b2126c46d6c432648e15a23c022f204054ead6d921b355ce6cd2f1c3ebd9.jpg",
       "files": ["cnx-pm-eu-v284-rm-v259-roex-v53"],
       "requires": ["promods-eu-def-v285", "rusmap-def-v2-55-unofficial"],
@@ -4082,7 +4082,7 @@
       "id": "egyptian-libyan-gateway-v1-6",
       "title": "Egyptian-Libyan Gateway",
       "type": "map",
-      "link": "https://soramods.pl/mods.html?mod=Egyptian-Libyan+Gateway",
+      "link": "https://drive.google.com/file/d/1hEnlH49p4jepG_oR60HtBYIRkbUciHuc/view?usp=drive_link",
       "image": "/img/combo-builder/c8eaaef9f5fdc8118fb3d0b418c32c690c81ffd1b1ac2edcc67f859ff949fed6.jpg",
       "description": "Расширяет дорожную сеть Северной Африки, добавляя города и пункты доставки в Египте и Ливии.",
       "version": "1.6",
@@ -4226,7 +4226,7 @@
       "type": "fix",
       "description": "Исправляет ошибки карты Ukraine Expansion.",
       "version": "1.7",
-      "link": "https://soramods.pl/mods.html?mod=Ukraine+Expansion+FIX",
+      "link": "https://drive.google.com/file/d/1u4X4uHh1lK6iqyNAF5r48yXgjLm_HxKr/view?usp=drive_link",
       "image": "/img/combo-builder/0d32901023b0ba6d63257e6610a2ab075a9dd64c136d789242372e3e7cbae074.jpg",
       "files": ["Ukraine Expansion FIX"],
       "requires": ["ukraine-expansion-v0-13"],
@@ -5134,7 +5134,7 @@
       "type": "fix",
       "description": "Исправляет ошибки Republic of Kazakhstan и адаптирует карту для работы в стандартном мире ETS2.",
       "version": "1.9",
-      "link": "https://soramods.pl/mods/?mod=Republic+of+Kazakhstan+FIX",
+      "link": "https://drive.google.com/file/d/1COECQof-I7KOE3hdRDhbOFaR1wyjhcrx/view?usp=drive_link",
       "image": "/img/combo-builder/05ea786ef8cbad2baa1d1aaba6c9a486ec5166a0d14a3ec1d3c7f8803c7ff33d.jpg",
       "files": ["Republic of Kazakhstan FIX"],
       "requires": ["kaz-def"],
@@ -5558,7 +5558,7 @@
       "name": "Republic of Kazakhstan FIX",
       "logVersion": "1.9",
       "image": "/img/combo-builder/05ea786ef8cbad2baa1d1aaba6c9a486ec5166a0d14a3ec1d3c7f8803c7ff33d.jpg",
-      "link": "https://soramods.pl/mods/?mod=Republic+of+Kazakhstan+FIX"
+      "link": "https://drive.google.com/file/d/1COECQof-I7KOE3hdRDhbOFaR1wyjhcrx/view?usp=drive_link"
     },
     {
       "key": "QS_Fix_Republic_of_Kazakhstan_FIX",
@@ -6155,7 +6155,7 @@
       "name": "Ukraine Expansion FIX",
       "logVersion": "1.7",
       "image": "/img/combo-builder/0d32901023b0ba6d63257e6610a2ab075a9dd64c136d789242372e3e7cbae074.jpg",
-      "link": "https://soramods.pl/mods.html?mod=Ukraine+Expansion+FIX"
+      "link": "https://drive.google.com/file/d/1u4X4uHh1lK6iqyNAF5r48yXgjLm_HxKr/view?usp=drive_link"
     },
     {
       "key": "QS_Ukraine_Expansion_ProMods_Coaches_Fix",
@@ -6230,7 +6230,7 @@
       "name": "Egyptian-Libyan Gateway",
       "logVersion": "1.6",
       "image": "/img/combo-builder/c8eaaef9f5fdc8118fb3d0b418c32c690c81ffd1b1ac2edcc67f859ff949fed6.jpg",
-      "link": "https://soramods.pl/mods.html?mod=Egyptian-Libyan+Gateway"
+      "link": "https://drive.google.com/file/d/1hEnlH49p4jepG_oR60HtBYIRkbUciHuc/view?usp=drive_link"
     },
     {
       "key": "QS_Egyptian_Libyan_Gateway_Service_Fix",
@@ -6282,7 +6282,7 @@
       "name": "ProMods RusMap Roextended Connector (ProMods priority version)",
       "logVersion": "1.61.1",
       "image": "/img/combo-builder/ad77b2126c46d6c432648e15a23c022f204054ead6d921b355ce6cd2f1c3ebd9.jpg",
-      "link": "https://soramods.pl/mods.html?mod=ProMods+RusMap+Roextended+Connector+(ProMods+priority+version)"
+      "link": "https://drive.google.com/file/d/1D2acJ9KPkfoQwSJvF3x40aHR9nDvlxig/view?usp=drive_link"
     },
     {
       "key": "QS_PM_RusMap_ROEX_Donbass_RC",
@@ -6614,7 +6614,7 @@
       "name": "Off the grid Russia - Northern Open Spaces Connector",
       "logVersion": "1.8",
       "image": "/img/combo-builder/d4699abaf56cacfa3df6659c1f4d293787bdee3f68e627c8d1cb14f69bddd28b.jpg",
-      "link": "https://soramods.pl/mods.html?mod=Off+the+Grid+Russia+-+Northern+Open+Spaces+Connector"
+      "link": "https://drive.google.com/file/d/1oVGp8jZs4kWlF2sYSDbNHVSfI471JL4l/view?usp=drive_link"
     },
     {
       "key": "hmaomap1.0",
@@ -6628,7 +6628,7 @@
       "name": "4 in 1 Northern Open Spaces Connector",
       "logVersion": "1.6",
       "image": "/img/combo-builder/820c2fb9f7a7758506baf6f8afd2cb16391acf1c3e9efdf5ad93178d659840f5.jpg",
-      "link": "https://soramods.pl/mods.html?mod=4+in+1+Northern+Open+Spaces+RC"
+      "link": "https://drive.google.com/file/d/1WnKnJ_R7WZ0hNO82JisyDV37taRAw0vf/view?usp=drive_link"
     },
     {
       "key": "QS_KirovMap_NOS_Coaches_Fix",

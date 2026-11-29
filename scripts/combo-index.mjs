@@ -98,17 +98,24 @@ export async function readComboIndex(root = '.', watch) {
 export function comboIndex() {
   const moduleId = '\0' + indexId;
   let root;
+  let building;
   return {
     name: 'combo-index',
     configResolved(config) {
       root = config.root;
+      building = config.command === 'build';
     },
     resolveId(id) {
       if (id === indexId) return moduleId;
     },
     async load(id) {
       if (id !== moduleId) return;
-      const index = await readComboIndex(root, (file) => this.addWatchFile(file));
+      // In dev, Vite treats files added by addWatchFile as module imports.
+      // The dev server already watches content changes in configureServer.
+      const index = await readComboIndex(
+        root,
+        building ? (file) => this.addWatchFile(file) : undefined,
+      );
       return `export default ${JSON.stringify(index)};`;
     },
     configureServer(server) {
