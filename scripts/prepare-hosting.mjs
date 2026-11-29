@@ -1,6 +1,7 @@
 import { mkdir, readFile, readdir, writeFile, access } from 'node:fs/promises';
 import { dirname, resolve, sep } from 'node:path';
 import sharp from 'sharp';
+import { imageVersion } from './version-images.mjs';
 import {
   attachPresetFiles,
   combinedPresetPairs,
@@ -67,7 +68,13 @@ const escape = (value) =>
       })[char],
   );
 function render(metadata) {
-  const tags = Object.entries(metadataTags(metadata, site.domain)).map(
+  const values = metadataTags(metadata, site.domain);
+  const version = imageVersions.get(metadata.image);
+  if (version) {
+    values['og:image'] += `?v=${version}`;
+    values['twitter:image'] += `?v=${version}`;
+  }
+  const tags = Object.entries(values).map(
     ([key, value]) =>
       `    <meta ${key.startsWith('og:') ? 'property' : 'name'}="${key}" content="${escape(value)}" />`,
   );
@@ -80,6 +87,7 @@ function render(metadata) {
     );
 }
 const preparedImages = new Set();
+const imageVersions = new Map();
 async function prepareImage(image) {
   if (preparedImages.has(image) || /^https?:\/\//.test(image)) return;
   const source = resolve('public', image.replace(/^\//, ''));
@@ -93,6 +101,7 @@ async function prepareImage(image) {
     .flatten({ background: '#101310' })
     .jpeg({ quality: 88 })
     .toFile(output);
+  imageVersions.set(image, imageVersion(await readFile(output)));
   preparedImages.add(image);
 }
 for (const path of paths) {

@@ -11,11 +11,7 @@
       "description": "Базовый файл от PNG",
       "version": "1.5",
       "paid": true,
-      "files": [
-        "PNG_PE_WEATHER_CLASSIC",
-        "PNG_PE_BASE_2",
-        "PNG_PE_BASE_1"
-      ],
+      "files": ["PNG_PE_WEATHER_CLASSIC", "PNG_PE_BASE_2", "PNG_PE_BASE_1"],
       "requires": [],
       "dlcs": [],
       "shareIndex": 0
@@ -24,9 +20,7 @@
       "id": "mod-ets2-162-003",
       "title": "Arnook's Container Pack",
       "type": "mod",
-      "files": [
-        "Arnooks Container Pack"
-      ],
+      "files": ["Arnooks Container Pack"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -45,12 +39,8 @@
       "description": "Мод добавляет раскраски контейнеров от Arnook для поездов",
       "version": "20",
       "paid": false,
-      "files": [
-        "Arnooks Container Pack Train AddOn Jan25-2026"
-      ],
-      "requires": [
-        "mod-ets2-162-003"
-      ],
+      "files": ["Arnooks Container Pack Train AddOn Jan25-2026"],
+      "requires": ["mod-ets2-162-003"],
       "dlcs": [],
       "shareIndex": 2
     },
@@ -64,9 +54,7 @@
       "version": "26.80",
       "updatedAt": "2026-11-26",
       "paid": false,
-      "files": [
-        "Sound Fixes Pack - ETS2"
-      ],
+      "files": ["Sound Fixes Pack - ETS2"],
       "requires": [],
       "dlcs": [],
       "shareIndex": 387
@@ -75,9 +63,7 @@
       "id": "mod-ets2-162-006",
       "title": "Real Train Lengths ETS2",
       "type": "mod",
-      "files": [
-        "Realistic Train Lengths"
-      ],
+      "files": ["Realistic Train Lengths"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -96,12 +82,8 @@
       "description": "Улучшает звуки поездов в игре.",
       "version": "1.62",
       "paid": false,
-      "files": [
-        "Real Train Sounds ETS2"
-      ],
-      "requires": [
-        "mod-ets2-162-005"
-      ],
+      "files": ["Real Train Sounds ETS2"],
+      "requires": ["mod-ets2-162-005"],
       "dlcs": [],
       "shareIndex": 5
     },
@@ -109,9 +91,7 @@
       "id": "mod-ets2-162-008",
       "title": "Reefer trailer sound addon for ETS2",
       "type": "mod",
-      "files": [
-        "ets2_reefer_sound_addon"
-      ],
+      "files": ["ets2_reefer_sound_addon"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -130,11 +110,7 @@
       "description": "Базовая часть мода Better Flares, улучшающая световые эффекты.",
       "version": "4.9.1",
       "paid": false,
-      "files": [
-        "bf_h2_5000K_hal_v4.9.1",
-        "bf_h1_proj_ece1_v4.9.1",
-        "bf_base_v4.9.1"
-      ],
+      "files": ["bf_h2_5000K_hal_v4.9.1", "bf_h1_proj_ece1_v4.9.1", "bf_base_v4.9.1"],
       "requires": [],
       "dlcs": [],
       "shareIndex": 7
@@ -148,13 +124,8 @@
       "description": "Улучшает световые эффекты фар и огней транспорта в трафике.",
       "version": "4.9.1",
       "paid": false,
-      "files": [
-        "bf_ta_ets2_v4.9.1"
-      ],
-      "requires": [
-        "mod-ets2-162-005",
-        "mod-ets2-162-009"
-      ],
+      "files": ["bf_ta_ets2_v4.9.1"],
+      "requires": ["mod-ets2-162-005", "mod-ets2-162-009"],
       "dlcs": [],
       "shareIndex": 8
     },
@@ -166,12 +137,8 @@
       "description": "Улучшает эффекты городского освещения с учётом тумана.",
       "version": "4.9",
       "paid": false,
-      "files": [
-        "bf_city_lights_fog_v4.9"
-      ],
-      "requires": [
-        "mod-ets2-162-009"
-      ],
+      "files": ["bf_city_lights_fog_v4.9"],
+      "requires": ["mod-ets2-162-009"],
       "dlcs": [],
       "link": "https://modsfire.com/31QyAgOdHa36eTw",
       "shareIndex": 9
@@ -186,9 +153,7 @@
       "version": "21.8.16",
       "updatedAt": "2026-11-26",
       "paid": false,
-      "files": [
-        "ai_traffic_pack_by_Jazzycat_v21.8.16"
-      ],
+      "files": ["ai_traffic_pack_by_Jazzycat_v21.8.16"],
       "requires": [],
       "dlcs": [],
       "shareIndex": 388
@@ -197,9 +162,7 @@
       "id": "mod-ets2-162-015",
       "title": "Egon's AI traffic pack v1.2",
       "type": "mod",
-      "files": [
-        "Egons_ai_traffic_pack_1.2"
-      ],
+      "files": ["Egons_ai_traffic_pack_1.2"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -219,9 +182,7 @@
       "version": "18.2.2",
       "updatedAt": "2026-11-26",
       "paid": false,
-      "files": [
-        "bus_traffic_pack_by_Jazzycat_v18.2.2"
-      ],
+      "files": ["bus_traffic_pack_by_Jazzycat_v18.2.2"],
       "requires": [],
       "dlcs": [],
       "shareIndex": 389
@@ -230,9 +191,7 @@
       "id": "mod-ets2-162-017",
       "title": "BigBus Traffic Pack",
       "type": "mod",
-      "files": [
-        "BigBus_traffic_pack_v2.0.18"
-      ],
+      "files": ["BigBus_traffic_pack_v2.0.18"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -253,9 +212,7 @@
         "classic_cars_traffic_pack_by_TrafficManiac_v11.6.15_jaz",
         "classic_cars_traffic_pack_by_TrafficManiac_v11.6.15_base"
       ],
-      "requires": [
-        "mod-ets2-162-014"
-      ],
+      "requires": ["mod-ets2-162-014"],
       "dlcs": [],
       "link": "https://www.modland.net/euro-truck-simulator-2/other/classic-cars-traffic-pack-by-trafficmaniac-7.html",
       "shareIndex": 14
@@ -271,9 +228,7 @@
         "sport_cars_traffic_pack_by_TrafficManiac_v12.7.16_jaz",
         "sport_cars_traffic_pack_by_TrafficManiac_v12.7.16_base"
       ],
-      "requires": [
-        "mod-ets2-162-014"
-      ],
+      "requires": ["mod-ets2-162-014"],
       "dlcs": [],
       "link": "https://www.modland.net/euro-truck-simulator-2/other/sport-cars-traffic-pack-by-trafficmaniac-8.html",
       "shareIndex": 15
@@ -282,9 +237,7 @@
       "id": "mod-ets2-162-022",
       "title": "NFS Traffic Pack 1.61",
       "type": "mod",
-      "files": [
-        "NFS Traffic Pack 1.61"
-      ],
+      "files": ["NFS Traffic Pack 1.61"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -298,9 +251,7 @@
       "id": "mod-ets2-162-023",
       "title": "BMW Traffic Pack",
       "type": "mod",
-      "files": [
-        "bmw_traffic_pack161"
-      ],
+      "files": ["bmw_traffic_pack161"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -313,9 +264,7 @@
       "id": "mod-ets2-162-024",
       "title": "Police & ambulance extended pack",
       "type": "mod",
-      "files": [
-        "Police_ambulance_extended_pack_1.56.1"
-      ],
+      "files": ["Police_ambulance_extended_pack_1.56.1"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -329,9 +278,7 @@
       "id": "mod-ets2-162-025",
       "title": "emergency traffic pack",
       "type": "mod",
-      "files": [
-        "emergency_traffic_pack_v1.2.19"
-      ],
+      "files": ["emergency_traffic_pack_v1.2.19"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -345,9 +292,7 @@
       "id": "mod-ets2-162-026",
       "title": "Emergency vehicles by Egon 1.3",
       "type": "mod",
-      "files": [
-        "Emergency_vehicles_by_Egon_v1.3"
-      ],
+      "files": ["Emergency_vehicles_by_Egon_v1.3"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -361,9 +306,7 @@
       "id": "mod-ets2-162-027",
       "title": "Taxi_Traffic_Pack 3.5.14",
       "type": "mod",
-      "files": [
-        "Taxi_Traffic_Pack_v3.5.14"
-      ],
+      "files": ["Taxi_Traffic_Pack_v3.5.14"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -377,9 +320,7 @@
       "id": "mod-ets2-162-028",
       "title": "AI Taxicabs pack by Egon 1.5.1",
       "type": "mod",
-      "files": [
-        "Taxicabs_AI_pack_by_Egon_1.5.1"
-      ],
+      "files": ["Taxicabs_AI_pack_by_Egon_1.5.1"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -397,13 +338,8 @@
       "description": "Добавляет различные модели такси в дорожный трафик.",
       "version": "1.6",
       "paid": false,
-      "files": [
-        "Taxicabs_AI_pack_by_Egon_1.5.1_density_addon"
-      ],
-      "requires": [
-        "mod-ets2-162-014",
-        "mod-ets2-162-028"
-      ],
+      "files": ["Taxicabs_AI_pack_by_Egon_1.5.1_density_addon"],
+      "requires": ["mod-ets2-162-014", "mod-ets2-162-028"],
       "dlcs": [],
       "shareIndex": 23
     },
@@ -417,9 +353,7 @@
       "version": "18.7.16",
       "updatedAt": "2026-11-26",
       "paid": false,
-      "files": [
-        "painted_truck_traffic_pack_by_Jazzycat_v18.7.16"
-      ],
+      "files": ["painted_truck_traffic_pack_by_Jazzycat_v18.7.16"],
       "requires": [],
       "dlcs": [],
       "shareIndex": 390
@@ -434,9 +368,7 @@
       "version": "15.6.15",
       "updatedAt": "2026-11-26",
       "paid": false,
-      "files": [
-        "painted_bdf_traffic_pack_by_Jazzycat_v15.6.15"
-      ],
+      "files": ["painted_bdf_traffic_pack_by_Jazzycat_v15.6.15"],
       "requires": [],
       "dlcs": [],
       "shareIndex": 391
@@ -451,9 +383,7 @@
       "version": "9.1.21",
       "updatedAt": "2026-11-26",
       "paid": false,
-      "files": [
-        "truck_traffic_pack_by_Jazzycat_v9.1.21"
-      ],
+      "files": ["truck_traffic_pack_by_Jazzycat_v9.1.21"],
       "requires": [],
       "dlcs": [],
       "shareIndex": 392
@@ -462,9 +392,7 @@
       "id": "mod-ets2-162-033",
       "title": "Trailers Traffic Pack by TrafficManiac v12.10.1",
       "type": "mod",
-      "files": [
-        "trailers_traffic_pack_by_TrafficManiac_v12.10.1"
-      ],
+      "files": ["trailers_traffic_pack_by_TrafficManiac_v12.10.1"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -478,9 +406,7 @@
       "id": "mod-ets2-162-034",
       "title": "Real European Traffic Pack",
       "type": "mod",
-      "files": [
-        "Real European Traffic Pack"
-      ],
+      "files": ["Real European Traffic Pack"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -494,9 +420,7 @@
       "id": "mod-ets2-162-035",
       "title": "Tuned Truck Traffic Pack by TrafficManiac v7.1.14",
       "type": "mod",
-      "files": [
-        "tuned_truck_traffic_pack_by_TrafficManiac_v7.1.14"
-      ],
+      "files": ["tuned_truck_traffic_pack_by_TrafficManiac_v7.1.14"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -510,9 +434,7 @@
       "id": "mod-ets2-162-036",
       "title": "Russian Trailer Traffic Pack",
       "type": "mod",
-      "files": [
-        "Russian Trailer Traffic Pack"
-      ],
+      "files": ["Russian Trailer Traffic Pack"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -526,9 +448,7 @@
       "id": "mod-ets2-162-037",
       "title": "russian-company",
       "type": "mod",
-      "files": [
-        "russian-company"
-      ],
+      "files": ["russian-company"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -542,9 +462,7 @@
       "id": "mod-ets2-162-038",
       "title": "Pack skins of Russian companies by Mr.Fox v2.1",
       "type": "mod",
-      "files": [
-        "skinfox"
-      ],
+      "files": ["skinfox"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -558,9 +476,7 @@
       "id": "mod-ets2-162-039",
       "title": "Skinpack of Ukrainian companies by Mr.Fox",
       "type": "mod",
-      "files": [
-        "ukrskin"
-      ],
+      "files": ["ukrskin"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -574,9 +490,7 @@
       "id": "mod-ets2-162-040",
       "title": "Skins of Russian transport companies",
       "type": "mod",
-      "files": [
-        "ruscompanies"
-      ],
+      "files": ["ruscompanies"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -590,9 +504,7 @@
       "id": "mod-ets2-162-041",
       "title": "Pack skins of Russian companies for Schmitz Cargobull Trailer Pack by Mr.Fox v2.1",
       "type": "mod",
-      "files": [
-        "shmitzfox"
-      ],
+      "files": ["shmitzfox"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -606,9 +518,7 @@
       "id": "mod-ets2-162-042",
       "title": "Деловые линии",
       "type": "mod",
-      "files": [
-        "dellinefox"
-      ],
+      "files": ["dellinefox"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -622,9 +532,7 @@
       "id": "mod-ets2-162-043",
       "title": "Coca-Cola Skinpack by Mr.Fox",
       "type": "mod",
-      "files": [
-        "cocacolafox"
-      ],
+      "files": ["cocacolafox"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -638,9 +546,7 @@
       "id": "mod-ets2-162-044",
       "title": "Skinpack of Belarusian companies by Mr.Fox",
       "type": "mod",
-      "files": [
-        "belskin"
-      ],
+      "files": ["belskin"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -654,9 +560,7 @@
       "id": "mod-ets2-162-045",
       "title": "russian shmitz",
       "type": "mod",
-      "files": [
-        "russian shmitz"
-      ],
+      "files": ["russian shmitz"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -670,9 +574,7 @@
       "id": "mod-ets2-162-046",
       "title": "PEK Skin Pack",
       "type": "mod",
-      "files": [
-        "PEK Skin Pack"
-      ],
+      "files": ["PEK Skin Pack"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -686,9 +588,7 @@
       "id": "mod-ets2-162-047",
       "title": "Magnit Skin Pack",
       "type": "mod",
-      "files": [
-        "Magnit Skin Pack"
-      ],
+      "files": ["Magnit Skin Pack"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -702,9 +602,7 @@
       "id": "mod-ets2-162-048",
       "title": "Kamaz_Trailer",
       "type": "mod",
-      "files": [
-        "Kamaz_Trailer"
-      ],
+      "files": ["Kamaz_Trailer"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -718,9 +616,7 @@
       "id": "mod-ets2-162-049",
       "title": "Wildberries Skin Pack",
       "type": "mod",
-      "files": [
-        "Wildberries Skin Pack"
-      ],
+      "files": ["Wildberries Skin Pack"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -740,9 +636,7 @@
       "version": "1.0",
       "updatedAt": "2026-11-18",
       "paid": false,
-      "files": [
-        "sotrans"
-      ],
+      "files": ["sotrans"],
       "requires": [],
       "dlcs": [],
       "shareIndex": 247
@@ -751,9 +645,7 @@
       "id": "mod-ets2-162-051",
       "title": "X5 Transport Skin Pack",
       "type": "mod",
-      "files": [
-        "X5 Transport Skin Pack"
-      ],
+      "files": ["X5 Transport Skin Pack"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -767,9 +659,7 @@
       "id": "mod-ets2-162-052",
       "title": "Skin Ozon by Mr.Fox",
       "type": "mod",
-      "files": [
-        "ozon"
-      ],
+      "files": ["ozon"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -804,10 +694,7 @@
       "description": "Добавляет грузовики МАЗ в дорожный трафик.",
       "version": "1.49",
       "paid": false,
-      "files": [
-        "MAZ_traffic_pack_def_for_russian_map",
-        "MAZ_traffic_pack_base"
-      ],
+      "files": ["MAZ_traffic_pack_def_for_russian_map", "MAZ_traffic_pack_base"],
       "requires": [],
       "dlcs": [],
       "shareIndex": 48
@@ -816,9 +703,7 @@
       "id": "mod-ets2-162-057",
       "title": "ZIL Traffic BASE",
       "type": "mod",
-      "files": [
-        "ZIL_traffic_pack_base"
-      ],
+      "files": ["ZIL_traffic_pack_base"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -832,9 +717,7 @@
       "id": "mod-ets2-162-058",
       "title": "ZIL Traffic def for russian map",
       "type": "mod",
-      "files": [
-        "ZIL_traffic_pack_def_for_russian_maps"
-      ],
+      "files": ["ZIL_traffic_pack_def_for_russian_maps"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -848,9 +731,7 @@
       "id": "mod-ets2-162-059",
       "title": "Russian Trailer Traffic Pack RU/BY only",
       "type": "mod",
-      "files": [
-        "russian_trailer_traffic_pack_ruby_only"
-      ],
+      "files": ["russian_trailer_traffic_pack_ruby_only"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -864,9 +745,7 @@
       "id": "mod-ets2-162-060",
       "title": "Ownable Trailers Megamod",
       "type": "mod",
-      "files": [
-        "Ownable Trailers Megamod"
-      ],
+      "files": ["Ownable Trailers Megamod"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -879,9 +758,7 @@
       "id": "mod-ets2-162-061",
       "title": "ETS2 Traffic Trailers Mega Pack",
       "type": "mod",
-      "files": [
-        "ETS2 Traffic Trailers Mega Pack"
-      ],
+      "files": ["ETS2 Traffic Trailers Mega Pack"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -898,9 +775,7 @@
       "image": "/img/combo-builder/97a48b72990c2bed8028d24fee982721a7f9be84d31e81b2d5d5638e5457a5b2.webp",
       "description": "Добавляет раскраску болида Red Bull Racing RB18 для Mercedes-Benz Actros.",
       "paid": false,
-      "files": [
-        "RB18_Actros_byDedan"
-      ],
+      "files": ["RB18_Actros_byDedan"],
       "requires": [],
       "dlcs": [],
       "shareIndex": 253
@@ -909,9 +784,7 @@
       "id": "mod-ets2-162-063",
       "title": "RB18trailerbydedan",
       "type": "mod",
-      "files": [
-        "RB18trailerbydedan"
-      ],
+      "files": ["RB18trailerbydedan"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -924,9 +797,7 @@
       "id": "mod-ets2-162-064",
       "title": "RB18 SCANIA byDedan",
       "type": "mod",
-      "files": [
-        "RB18 SCANIA byDedan"
-      ],
+      "files": ["RB18 SCANIA byDedan"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -939,9 +810,7 @@
       "id": "mod-ets2-162-065",
       "title": "RB18 Renaut T byDedan",
       "type": "mod",
-      "files": [
-        "RB18 Renaut T byDedan"
-      ],
+      "files": ["RB18 Renaut T byDedan"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -954,9 +823,7 @@
       "id": "mod-ets2-162-066",
       "title": "MAN TGX Pikachu by Dedan",
       "type": "mod",
-      "files": [
-        "MAN TGX Pikachu by Dedan"
-      ],
+      "files": ["MAN TGX Pikachu by Dedan"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -969,9 +836,7 @@
       "id": "mod-ets2-162-067",
       "title": "Anime DAF NGD byDedan",
       "type": "mod",
-      "files": [
-        "Anime DAF NGD byDedan"
-      ],
+      "files": ["Anime DAF NGD byDedan"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -984,9 +849,7 @@
       "id": "mod-ets2-162-068",
       "title": "GTA SA by Dedan",
       "type": "mod",
-      "files": [
-        "GTA SA by Dedan"
-      ],
+      "files": ["GTA SA by Dedan"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -999,9 +862,7 @@
       "id": "mod-ets2-162-069",
       "title": "GTA VC byDedan",
       "type": "mod",
-      "files": [
-        "GTA VC byDedan"
-      ],
+      "files": ["GTA VC byDedan"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1014,9 +875,7 @@
       "id": "mod-ets2-162-070",
       "title": "QS byDedan",
       "type": "mod",
-      "files": [
-        "QS byDedan"
-      ],
+      "files": ["QS byDedan"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1029,9 +888,7 @@
       "id": "mod-ets2-162-071",
       "title": "QS MAN TGX byDedan",
       "type": "mod",
-      "files": [
-        "QS MAN TGX byDedan"
-      ],
+      "files": ["QS MAN TGX byDedan"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1044,9 +901,7 @@
       "id": "mod-ets2-162-072",
       "title": "Trucks skins pack QS VTC",
       "type": "mod",
-      "files": [
-        "QS_trucks_skins_pack_0.0.1-a"
-      ],
+      "files": ["QS_trucks_skins_pack_0.0.1-a"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1060,9 +915,7 @@
       "id": "mod-ets2-162-073",
       "title": "ETS2 Gennadii Skins Pack v1.3.1",
       "type": "mod",
-      "files": [
-        "ETS2_Gennadii_Skins_Pack"
-      ],
+      "files": ["ETS2_Gennadii_Skins_Pack"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1076,9 +929,7 @@
       "id": "mod-ets2-162-074",
       "title": "MB AeroDynamic Trailer by AM",
       "type": "mod",
-      "files": [
-        "A-MB AeroDynamic Trailer by AM"
-      ],
+      "files": ["A-MB AeroDynamic Trailer by AM"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1092,9 +943,7 @@
       "id": "mod-ets2-162-075",
       "title": "Real country AI spawns ADD-ON - v21.8.15",
       "type": "mod",
-      "files": [
-        "Real_ai_spawns_addon_for_Jazzy_21.8.15"
-      ],
+      "files": ["Real_ai_spawns_addon_for_Jazzy_21.8.15"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1114,9 +963,7 @@
       "version": "26.0",
       "updatedAt": "2026-11-18",
       "paid": false,
-      "files": [
-        "ETS2 Flarepack"
-      ],
+      "files": ["ETS2 Flarepack"],
       "requires": [],
       "dlcs": [],
       "shareIndex": 231
@@ -1130,9 +977,7 @@
       "description": "Дополнительный мод с колёсами для прицепов из семейства EU Trailer Pack",
       "version": "3.2.1",
       "paid": false,
-      "files": [
-        "EU Trailer Pack Wheels"
-      ],
+      "files": ["EU Trailer Pack Wheels"],
       "requires": [],
       "dlcs": [],
       "shareIndex": 69
@@ -1141,9 +986,7 @@
       "id": "mod-ets2-162-078",
       "title": "Dirt tires and rims pack",
       "type": "mod",
-      "files": [
-        "Dirt tires and rims pack"
-      ],
+      "files": ["Dirt tires and rims pack"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1157,9 +1000,7 @@
       "id": "mod-ets2-162-079",
       "title": "Luminous Tires 发光轮胎",
       "type": "mod",
-      "files": [
-        "Luminous Tires"
-      ],
+      "files": ["Luminous Tires"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1179,12 +1020,8 @@
       "version": "7.2",
       "updatedAt": "2026-11-18",
       "paid": false,
-      "files": [
-        "Real Tyres Mod"
-      ],
-      "requires": [
-        "mod-ets2-162-240"
-      ],
+      "files": ["Real Tyres Mod"],
+      "requires": ["mod-ets2-162-240"],
       "dlcs": [],
       "shareIndex": 248
     },
@@ -1192,9 +1029,7 @@
       "id": "mod-ets2-162-081",
       "title": "Real Trailer Tyres Mod",
       "type": "mod",
-      "files": [
-        "real_trailer_tyres_mod_18"
-      ],
+      "files": ["real_trailer_tyres_mod_18"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1208,9 +1043,7 @@
       "id": "mod-ets2-162-082",
       "title": "No More Slippery Tires ETS2",
       "type": "mod",
-      "files": [
-        "No More Slippery Tires ETS2"
-      ],
+      "files": ["No More Slippery Tires ETS2"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1229,9 +1062,7 @@
       "description": "Добавляет новые модели колёс и дисков для грузовиков и прицепов.",
       "version": "01.10",
       "paid": false,
-      "files": [
-        "abasstreppas_wheelpack_for_truck_and_trailers"
-      ],
+      "files": ["abasstreppas_wheelpack_for_truck_and_trailers"],
       "requires": [],
       "dlcs": [],
       "shareIndex": 75
@@ -1245,12 +1076,8 @@
       "description": "Контейнерный полуприцеп для перевозки морских контейнеров. В описании набора также упоминается специальная конфигурация для SpecTransGroup.",
       "version": "3.2.1",
       "paid": true,
-      "files": [
-        "EU Trailer Pack Container Trailer"
-      ],
-      "requires": [
-        "mod-ets2-162-077"
-      ],
+      "files": ["EU Trailer Pack Container Trailer"],
+      "requires": ["mod-ets2-162-077"],
       "dlcs": [],
       "shareIndex": 76
     },
@@ -1263,12 +1090,8 @@
       "description": "Рефрижераторный полуприцеп для продуктов питания и других грузов, требующих температурного режима.",
       "version": "3.2.1",
       "paid": true,
-      "files": [
-        "EU Trailer Pack Refrigerated Trailer"
-      ],
-      "requires": [
-        "mod-ets2-162-077"
-      ],
+      "files": ["EU Trailer Pack Refrigerated Trailer"],
+      "requires": ["mod-ets2-162-077"],
       "dlcs": [],
       "shareIndex": 77
     },
@@ -1281,12 +1104,8 @@
       "description": "Пищевая цистерна для жидких пищевых продуктов, например молока и пищевых масел. Это не обычная топливная цистерна.",
       "version": "3.2.1",
       "paid": true,
-      "files": [
-        "EU Trailer Pack Food Tank Trailer"
-      ],
-      "requires": [
-        "mod-ets2-162-077"
-      ],
+      "files": ["EU Trailer Pack Food Tank Trailer"],
+      "requires": ["mod-ets2-162-077"],
       "dlcs": [],
       "shareIndex": 78
     },
@@ -1299,12 +1118,8 @@
       "description": "Шторный полуприцеп с боковыми сдвижными тентами. Подходит для перевозки палет, коробок, строительных материалов и обычных генеральных грузов.",
       "version": "3.2.1",
       "paid": true,
-      "files": [
-        "EU Trailer Pack Curtain Trailer"
-      ],
-      "requires": [
-        "mod-ets2-162-077"
-      ],
+      "files": ["EU Trailer Pack Curtain Trailer"],
+      "requires": ["mod-ets2-162-077"],
       "dlcs": [],
       "shareIndex": 79
     },
@@ -1317,12 +1132,8 @@
       "description": "Самосвальный полуприцеп для перевозки сыпучих грузов: песка, щебня и других строительных материалов.",
       "version": "3.2.1",
       "paid": true,
-      "files": [
-        "EU Trailer Pack Tipper Trailer"
-      ],
-      "requires": [
-        "mod-ets2-162-077"
-      ],
+      "files": ["EU Trailer Pack Tipper Trailer"],
+      "requires": ["mod-ets2-162-077"],
       "dlcs": [],
       "shareIndex": 80
     },
@@ -1330,9 +1141,7 @@
       "id": "mod-ets2-162-089",
       "title": "KamAZ 5460/6460/65117/65201",
       "type": "mod",
-      "files": [
-        "KamAZ_8x1"
-      ],
+      "files": ["KamAZ_8x1"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1346,9 +1155,7 @@
       "id": "mod-ets2-162-090",
       "title": "[mTG] KamAZ Pack v3.2 ETS2",
       "type": "mod",
-      "files": [
-        "KamAZ Pack v3.2 ETS2"
-      ],
+      "files": ["KamAZ Pack v3.2 ETS2"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1362,9 +1169,7 @@
       "id": "mod-ets2-162-091",
       "title": "KamAZ 5490+65206 Neo ETS2",
       "type": "mod",
-      "files": [
-        "KamAZ 5490-65206 Neo v3"
-      ],
+      "files": ["KamAZ 5490-65206 Neo v3"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1378,9 +1183,7 @@
       "id": "mod-ets2-162-092",
       "title": "MAZ 6422 (1981) ETS2",
       "type": "mod",
-      "files": [
-        "MAZ 6422 (1981) ETS2 v1.60.x"
-      ],
+      "files": ["MAZ 6422 (1981) ETS2 v1.60.x"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1394,9 +1197,7 @@
       "id": "mod-ets2-162-093",
       "title": "MAN F2000 Evo - COG Patched",
       "type": "mod",
-      "files": [
-        "MAN_F2000_xbs_kiesi"
-      ],
+      "files": ["MAN_F2000_xbs_kiesi"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1410,9 +1211,7 @@
       "id": "mod-ets2-162-094",
       "title": "scania_pgr_series_161",
       "type": "mod",
-      "files": [
-        "scania_pgr_series_161"
-      ],
+      "files": ["scania_pgr_series_161"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1425,9 +1224,7 @@
       "id": "mod-ets2-162-095",
       "title": "RJL Scania G, R & Streamline",
       "type": "mod",
-      "files": [
-        "RJL Scania G, R, R 4-series & Streamline"
-      ],
+      "files": ["RJL Scania G, R, R 4-series & Streamline"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1441,9 +1238,7 @@
       "id": "mod-ets2-162-096",
       "title": "actros_mp2_159",
       "type": "mod",
-      "files": [
-        "actros_mp2_159"
-      ],
+      "files": ["actros_mp2_159"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1457,9 +1252,7 @@
       "id": "mod-ets2-162-097",
       "title": "actros_mp3_159",
       "type": "mod",
-      "files": [
-        "actros_mp3_159"
-      ],
+      "files": ["actros_mp3_159"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1473,9 +1266,7 @@
       "id": "mod-ets2-162-098",
       "title": "Actros 2019",
       "type": "mod",
-      "files": [
-        "HW - Actros 2019 - 2021"
-      ],
+      "files": ["HW - Actros 2019 - 2021"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1494,12 +1285,8 @@
       "description": "Добавляет дополнительные варианты и аксессуары для Mercedes-Benz Actros 2023.",
       "version": "1.0",
       "paid": false,
-      "files": [
-        "HW - ACTROS L 2023 - Addon"
-      ],
-      "requires": [
-        "mod-ets2-162-098"
-      ],
+      "files": ["HW - ACTROS L 2023 - Addon"],
+      "requires": ["mod-ets2-162-098"],
       "dlcs": [],
       "shareIndex": 91
     },
@@ -1513,9 +1300,7 @@
       "version": "1.62",
       "updatedAt": "2026-11-18",
       "paid": false,
-      "files": [
-        "Ford Trucks F-MAX v1.62"
-      ],
+      "files": ["Ford Trucks F-MAX v1.62"],
       "requires": [],
       "dlcs": [],
       "shareIndex": 243
@@ -1529,9 +1314,7 @@
       "version": "4.2",
       "updatedAt": "2026-11-18",
       "paid": true,
-      "files": [
-        "Torpedo NextGen"
-      ],
+      "files": ["Torpedo NextGen"],
       "requires": [],
       "dlcs": [],
       "shareIndex": 232
@@ -1546,12 +1329,8 @@
       "version": "4.2",
       "updatedAt": "2026-11-18",
       "paid": true,
-      "files": [
-        "Torpedo NextGen Trailer"
-      ],
-      "requires": [
-        "mod-ets2-162-101"
-      ],
+      "files": ["Torpedo NextGen Trailer"],
+      "requires": ["mod-ets2-162-101"],
       "dlcs": [],
       "shareIndex": 233
     },
@@ -1563,10 +1342,7 @@
       "description": "Добавляет туристический автобус Neoplan New Cityliner с реалистичным интерьером, звуками и настройками.",
       "version": "1.0",
       "paid": false,
-      "files": [
-        "HVT_Neoplan_Cityliner_DEF",
-        "HVT_Neoplan_Cityliner_BASE"
-      ],
+      "files": ["HVT_Neoplan_Cityliner_DEF", "HVT_Neoplan_Cityliner_BASE"],
       "requires": [],
       "dlcs": [],
       "link": "https://heavyvehiclesturkey.com.tr/modlar/neoplan-new-cityliner",
@@ -1580,10 +1356,7 @@
       "description": "Добавляет туристический автобус Temsa Safir Plus / HD 13 с реалистичным интерьером, звуками и настройками.",
       "version": "1.0",
       "paid": false,
-      "files": [
-        "HVT_Temsa_Safir_Plus_DEF",
-        "HVT_Temsa_Safir_Plus_BASE"
-      ],
+      "files": ["HVT_Temsa_Safir_Plus_DEF", "HVT_Temsa_Safir_Plus_BASE"],
       "requires": [],
       "dlcs": [],
       "link": "https://heavyvehiclesturkey.com.tr/modlar/temsa-safir-plus-hd-13",
@@ -1597,10 +1370,7 @@
       "description": "Добавляет туристический автобус Temsa Safir II VIP с реалистичным интерьером, звуками и настройками.",
       "version": "1.0",
       "paid": false,
-      "files": [
-        "HVT_Temsa_Safir_II_DEF",
-        "HVT_Temsa_Safir_II_BASE"
-      ],
+      "files": ["HVT_Temsa_Safir_II_DEF", "HVT_Temsa_Safir_II_BASE"],
       "requires": [],
       "dlcs": [],
       "link": "https://heavyvehiclesturkey.com.tr/modlar/temsa-safir-ii-vip",
@@ -1614,10 +1384,7 @@
       "description": "Добавляет туристический автобус Mercedes-Benz New Travego 15 SHD с реалистичным интерьером, звуками и настройками.",
       "version": "1.0",
       "paid": false,
-      "files": [
-        "HVT_MB_New_Travego_15_DEF",
-        "HVT_MB_New_Travego_15_BASE"
-      ],
+      "files": ["HVT_MB_New_Travego_15_DEF", "HVT_MB_New_Travego_15_BASE"],
       "requires": [],
       "dlcs": [],
       "link": "https://heavyvehiclesturkey.com.tr/modlar/mercedes-benz-new-travego-15shd",
@@ -1631,10 +1398,7 @@
       "description": "Добавляет туристический автобус Neoplan New Tourliner с реалистичным интерьером, звуками и настройками.",
       "version": "1.0",
       "paid": false,
-      "files": [
-        "HVT_Neoplan_Tourliner_DEF",
-        "HVT_Neoplan_Tourliner_BASE"
-      ],
+      "files": ["HVT_Neoplan_Tourliner_DEF", "HVT_Neoplan_Tourliner_BASE"],
       "requires": [],
       "dlcs": [],
       "link": "https://heavyvehiclesturkey.com.tr/modlar/neoplan-new-tourliner",
@@ -1648,10 +1412,7 @@
       "description": "Добавляет туристический автобус MAN Lion’s Coach третьего поколения с реалистичным интерьером, звуками и настройками.",
       "version": "1.0",
       "paid": false,
-      "files": [
-        "HVT_Gen3_DEF",
-        "HVT_Gen3_BASE"
-      ],
+      "files": ["HVT_Gen3_DEF", "HVT_Gen3_BASE"],
       "requires": [],
       "dlcs": [],
       "link": "https://heavyvehiclesturkey.com.tr/modlar/man-lions-coach-3rd-gen",
@@ -1665,10 +1426,7 @@
       "description": "Добавляет туристический автобус Temsa Maraton 13 VIP с реалистичным интерьером, звуками и настройками.",
       "version": "1.0",
       "paid": false,
-      "files": [
-        "HVT_Temsa_Maraton_DEF",
-        "HVT_Temsa_Maraton_BASE"
-      ],
+      "files": ["HVT_Temsa_Maraton_DEF", "HVT_Temsa_Maraton_BASE"],
       "requires": [],
       "dlcs": [],
       "link": "https://heavyvehiclesturkey.com.tr/modlar/temsa-maraton-13-vip",
@@ -1678,9 +1436,7 @@
       "id": "mod-ets2-162-117",
       "title": "Carbon and Steel skins",
       "type": "mod",
-      "files": [
-        "Carbon and Steel skins"
-      ],
+      "files": ["Carbon and Steel skins"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1694,9 +1450,7 @@
       "id": "mod-ets2-162-118",
       "title": "Crayon Metallic Paint Job Mod",
       "type": "mod",
-      "files": [
-        "Metallic Crayon Paint Jobs - 120 Different Brilliant Colors"
-      ],
+      "files": ["Metallic Crayon Paint Jobs - 120 Different Brilliant Colors"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1710,9 +1464,7 @@
       "id": "mod-ets2-162-119",
       "title": "Crayon Pearl Paint Job Mod",
       "type": "mod",
-      "files": [
-        "Pearl Crayon Paint Jobs - 120 Different Brilliant Colors"
-      ],
+      "files": ["Pearl Crayon Paint Jobs - 120 Different Brilliant Colors"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1726,9 +1478,7 @@
       "id": "mod-ets2-162-120",
       "title": "Crayon Gel Paint Job Mod",
       "type": "mod",
-      "files": [
-        "Gel Crayon Paint Jobs - 120 Different Brilliant Colors"
-      ],
+      "files": ["Gel Crayon Paint Jobs - 120 Different Brilliant Colors"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1742,9 +1492,7 @@
       "id": "mod-ets2-162-121",
       "title": "Animated LED Window Eyes",
       "type": "mod",
-      "files": [
-        "Animated LED Window Eyes"
-      ],
+      "files": ["Animated LED Window Eyes"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1758,9 +1506,7 @@
       "id": "mod-ets2-162-122",
       "title": "A_W_LED_Panel",
       "type": "mod",
-      "files": [
-        "A_W_LED_Panel"
-      ],
+      "files": ["A_W_LED_Panel"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1774,9 +1520,7 @@
       "id": "mod-ets2-162-123",
       "title": "scs_trailer_tuning_pack",
       "type": "mod",
-      "files": [
-        "scs_trailer_tuning_pack"
-      ],
+      "files": ["scs_trailer_tuning_pack"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1790,9 +1534,7 @@
       "id": "mod-ets2-162-124",
       "title": "SGD TRUCK TUNING PACK",
       "type": "mod",
-      "files": [
-        "sgd_tuning_pack"
-      ],
+      "files": ["sgd_tuning_pack"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1806,9 +1548,7 @@
       "id": "mod-ets2-162-125",
       "title": "Trailer light",
       "type": "mod",
-      "files": [
-        "Trailer light"
-      ],
+      "files": ["Trailer light"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1822,9 +1562,7 @@
       "id": "mod-ets2-162-126",
       "title": "Strands Ambassador 9'' [1.1]",
       "type": "mod",
-      "files": [
-        "Strands_Ambassador"
-      ],
+      "files": ["Strands_Ambassador"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1838,9 +1576,7 @@
       "id": "mod-ets2-162-127",
       "title": "Virotic LED Package",
       "type": "mod",
-      "files": [
-        "Virotic LED Package"
-      ],
+      "files": ["Virotic LED Package"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1854,9 +1590,7 @@
       "id": "mod-ets2-162-128",
       "title": "hella_rallye_3000_v17_obelihnio",
       "type": "mod",
-      "files": [
-        "hella_rallye_3000_v17_obelihnio"
-      ],
+      "files": ["hella_rallye_3000_v17_obelihnio"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1870,9 +1604,7 @@
       "id": "mod-ets2-162-129",
       "title": "obel_bore_led_v19",
       "type": "mod",
-      "files": [
-        "obel_bore_led_v19"
-      ],
+      "files": ["obel_bore_led_v19"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1886,9 +1618,7 @@
       "id": "mod-ets2-162-130",
       "title": "lightpack",
       "type": "mod",
-      "files": [
-        "lightpack"
-      ],
+      "files": ["lightpack"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1901,9 +1631,7 @@
       "id": "mod-ets2-162-131",
       "title": "NkD LED & AUX LIGHT 4.3",
       "type": "mod",
-      "files": [
-        "NkD LED & AUX LIGHT 4.3"
-      ],
+      "files": ["NkD LED & AUX LIGHT 4.3"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1923,9 +1651,7 @@
       "version": "1.6",
       "updatedAt": "2026-11-18",
       "paid": false,
-      "files": [
-        "Truck_Underglow_v1.6"
-      ],
+      "files": ["Truck_Underglow_v1.6"],
       "requires": [],
       "dlcs": [],
       "shareIndex": 240
@@ -1934,9 +1660,7 @@
       "id": "mod-ets2-162-133",
       "title": "彩虹劈叉分八瓣(colorful ambient lights)",
       "type": "mod",
-      "files": [
-        "colorful ambient lights"
-      ],
+      "files": ["colorful ambient lights"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1950,9 +1674,7 @@
       "id": "mod-ets2-162-134",
       "title": "可以发光的前格栅",
       "type": "mod",
-      "files": [
-        "Front grille light"
-      ],
+      "files": ["Front grille light"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1966,9 +1688,7 @@
       "id": "mod-ets2-162-135",
       "title": "炫彩氛围灯",
       "type": "mod",
-      "files": [
-        "Ambient Lights"
-      ],
+      "files": ["Ambient Lights"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1982,9 +1702,7 @@
       "id": "mod-ets2-162-136",
       "title": "Meteor Ambient Light",
       "type": "mod",
-      "files": [
-        "Meteor Ambient Light"
-      ],
+      "files": ["Meteor Ambient Light"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -1998,9 +1716,7 @@
       "id": "mod-ets2-162-137",
       "title": "Kelsa Packs",
       "type": "mod",
-      "files": [
-        "Kelsa Addon Packs"
-      ],
+      "files": ["Kelsa Addon Packs"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2014,9 +1730,7 @@
       "id": "mod-ets2-162-138",
       "title": "kelsa_daf_v20_obelihnio",
       "type": "mod",
-      "files": [
-        "kelsa_daf_v20_obelihnio"
-      ],
+      "files": ["kelsa_daf_v20_obelihnio"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2030,9 +1744,7 @@
       "id": "mod-ets2-162-139",
       "title": "kelsa_mb_act_v13_obelihnio",
       "type": "mod",
-      "files": [
-        "kelsa_mb_act_v13_obelihnio"
-      ],
+      "files": ["kelsa_mb_act_v13_obelihnio"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2051,12 +1763,8 @@
       "description": "Добавляет дополнительные световые балки Kelsa для Mercedes-Benz Actros 2019.",
       "version": "1.2",
       "paid": false,
-      "files": [
-        "HW - ACTROS 2019 - 2023 - Lightbar by  obelihnio [DEF]"
-      ],
-      "requires": [
-        "mod-ets2-162-139"
-      ],
+      "files": ["HW - ACTROS 2019 - 2023 - Lightbar by  obelihnio [DEF]"],
+      "requires": ["mod-ets2-162-139"],
       "dlcs": [],
       "shareIndex": 254
     },
@@ -2064,9 +1772,7 @@
       "id": "mod-ets2-162-141",
       "title": "Actros Plus: New Actros MP4 Cabin Overhaul",
       "type": "mod",
-      "files": [
-        "actros_plus_new_actros_mp4_cabin_overhaul_v1.2.4"
-      ],
+      "files": ["actros_plus_new_actros_mp4_cabin_overhaul_v1.2.4"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2080,9 +1786,7 @@
       "id": "mod-ets2-162-142",
       "title": "Actros Plus: Accessory-Addon",
       "type": "mod",
-      "files": [
-        "actros_plus_new_actros_mp4_cabin_overhaul_accessory_addon_dlc_and_mods"
-      ],
+      "files": ["actros_plus_new_actros_mp4_cabin_overhaul_accessory_addon_dlc_and_mods"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2096,9 +1800,7 @@
       "id": "mod-ets2-162-143",
       "title": "Cabin ACC for Trucks",
       "type": "mod",
-      "files": [
-        "HW - Cabin ACC"
-      ],
+      "files": ["HW - Cabin ACC"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2112,9 +1814,7 @@
       "id": "mod-ets2-162-144",
       "title": "Venus Scania Badge",
       "type": "mod",
-      "files": [
-        "Venus Scania Badge"
-      ],
+      "files": ["Venus Scania Badge"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2128,9 +1828,7 @@
       "id": "mod-ets2-162-145",
       "title": "Venus Scania NG Parts",
       "type": "mod",
-      "files": [
-        "Venus Scania NG Parts"
-      ],
+      "files": ["Venus Scania NG Parts"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2144,9 +1842,7 @@
       "id": "mod-ets2-162-146",
       "title": "BC-Collection Exterior tuning Belka accessory",
       "type": "mod",
-      "files": [
-        "BC-Collection Exterior Belka accessory"
-      ],
+      "files": ["BC-Collection Exterior Belka accessory"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2160,9 +1856,7 @@
       "id": "mod-ets2-162-147",
       "title": "DigiCam - Iveco Hi-Way",
       "type": "mod",
-      "files": [
-        "DigiCam_Iveco_HiWay_1.0.0"
-      ],
+      "files": ["DigiCam_Iveco_HiWay_1.0.0"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2176,9 +1870,7 @@
       "id": "mod-ets2-162-148",
       "title": "DigiCam - Mercedes-Benz Actros",
       "type": "mod",
-      "files": [
-        "DigiCam_Mercedes_Actros_1.0.0"
-      ],
+      "files": ["DigiCam_Mercedes_Actros_1.0.0"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2192,9 +1884,7 @@
       "id": "mod-ets2-162-149",
       "title": "DigiCam - Scania",
       "type": "mod",
-      "files": [
-        "DigiCam_Scania_1.0.0"
-      ],
+      "files": ["DigiCam_Scania_1.0.0"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2208,9 +1898,7 @@
       "id": "mod-ets2-162-150",
       "title": "DigiCam - Volvo FH Series 3, 4 and 5",
       "type": "mod",
-      "files": [
-        "DigiCam_Volvo_FH3_FH4_FH5_1.0.0"
-      ],
+      "files": ["DigiCam_Volvo_FH3_FH4_FH5_1.0.0"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2224,9 +1912,7 @@
       "id": "mod-ets2-162-151",
       "title": "DigiCam - Renault",
       "type": "mod",
-      "files": [
-        "DigiCam_Renault_1.0.0"
-      ],
+      "files": ["DigiCam_Renault_1.0.0"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2240,9 +1926,7 @@
       "id": "mod-ets2-162-152",
       "title": "DigiCam - DAF XF Euro 6",
       "type": "mod",
-      "files": [
-        "DigiCam_DAF_XF_Euro6_1.0.0"
-      ],
+      "files": ["DigiCam_DAF_XF_Euro6_1.0.0"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2256,9 +1940,7 @@
       "id": "mod-ets2-162-153",
       "title": "DigiCam - MAN TGX Euro 6",
       "type": "mod",
-      "files": [
-        "DigiCam_MAN_TGX_Euro6_1.0.0"
-      ],
+      "files": ["DigiCam_MAN_TGX_Euro6_1.0.0"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2272,9 +1954,7 @@
       "id": "mod-ets2-162-154",
       "title": "Lots of slots",
       "type": "mod",
-      "files": [
-        "Lots of slots"
-      ],
+      "files": ["Lots of slots"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2288,9 +1968,7 @@
       "id": "mod-ets2-162-155",
       "title": "SiSL's Mega Pack",
       "type": "mod",
-      "files": [
-        "SiSL_Mega_Pack"
-      ],
+      "files": ["SiSL_Mega_Pack"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2310,12 +1988,8 @@
       "version": "4.2",
       "updatedAt": "2026-11-18",
       "paid": false,
-      "files": [
-        "Torpedo NextGen DLC Accessories Compatibility"
-      ],
-      "requires": [
-        "mod-ets2-162-101"
-      ],
+      "files": ["Torpedo NextGen DLC Accessories Compatibility"],
+      "requires": ["mod-ets2-162-101"],
       "dlcs": [],
       "shareIndex": 230
     },
@@ -2323,9 +1997,7 @@
       "id": "mod-ets2-162-158",
       "title": "just_clutter_revisited",
       "type": "mod",
-      "files": [
-        "just_clutter_revisited"
-      ],
+      "files": ["just_clutter_revisited"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2339,9 +2011,7 @@
       "id": "mod-ets2-162-159",
       "title": "RaudUlfur's Cabin Accessories",
       "type": "mod",
-      "files": [
-        "RaudUlfur_Cabin_Accessories"
-      ],
+      "files": ["RaudUlfur_Cabin_Accessories"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2355,9 +2025,7 @@
       "id": "mod-ets2-162-160",
       "title": "Knight Kitty Interior Toy",
       "type": "mod",
-      "files": [
-        "Knight Kitty Interior Toy"
-      ],
+      "files": ["Knight Kitty Interior Toy"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2371,9 +2039,7 @@
       "id": "mod-ets2-162-161",
       "title": "ETS2 QS Cube Accessories (Optional)",
       "type": "mod",
-      "files": [
-        "ETS2 QS Cubes Accessories"
-      ],
+      "files": ["ETS2 QS Cubes Accessories"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2387,9 +2053,7 @@
       "id": "mod-ets2-162-162",
       "title": "Logo QS Wheel",
       "type": "mod",
-      "files": [
-        "Logo QS Wheel"
-      ],
+      "files": ["Logo QS Wheel"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2408,13 +2072,8 @@
       "description": "Новый салон для Mercedes Actros 2019, фикс багов мода Actros 2019.\nДобавляет аксесуары, GPS, Бортовой компьютер и Электронные зеркала",
       "version": "0.7",
       "paid": false,
-      "files": [
-        "Actros_Edition1_Prestige"
-      ],
-      "requires": [
-        "mod-ets2-162-098",
-        "mod-ets2-162-099"
-      ],
+      "files": ["Actros_Edition1_Prestige"],
+      "requires": ["mod-ets2-162-098", "mod-ets2-162-099"],
       "dlcs": [],
       "shareIndex": 147
     },
@@ -2422,9 +2081,7 @@
       "id": "mod-ets2-162-164",
       "title": "Truck Accessory Pack",
       "type": "mod",
-      "files": [
-        "Truck Accessory Pack"
-      ],
+      "files": ["Truck Accessory Pack"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2438,9 +2095,7 @@
       "id": "mod-ets2-162-165",
       "title": "Scania S&R Interiors",
       "type": "mod",
-      "files": [
-        "Scania S&R Interiors"
-      ],
+      "files": ["Scania S&R Interiors"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2454,9 +2109,7 @@
       "id": "mod-ets2-162-166",
       "title": "Scania NG Addon Packs",
       "type": "mod",
-      "files": [
-        "Scania NG Addon Pack"
-      ],
+      "files": ["Scania NG Addon Pack"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2470,9 +2123,7 @@
       "id": "mod-ets2-162-167",
       "title": "daf addon pack",
       "type": "mod",
-      "files": [
-        "Daf Addon Pack"
-      ],
+      "files": ["Daf Addon Pack"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2486,9 +2137,7 @@
       "id": "mod-ets2-162-168",
       "title": "Man Addon Pack",
       "type": "mod",
-      "files": [
-        "Man Addon Pack"
-      ],
+      "files": ["Man Addon Pack"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2502,9 +2151,7 @@
       "id": "mod-ets2-162-169",
       "title": "YTHQ GPS",
       "type": "mod",
-      "files": [
-        "YTHQ GPS"
-      ],
+      "files": ["YTHQ GPS"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2523,12 +2170,8 @@
       "description": "Расширяет совместимость GPS-мода YTHQ GPS, добавляя навигацию и элементы приборной панели для дополнительных моделей грузовиков.",
       "version": "1.0",
       "paid": false,
-      "files": [
-        "YTHQ GPS Expand"
-      ],
-      "requires": [
-        "mod-ets2-162-169"
-      ],
+      "files": ["YTHQ GPS Expand"],
+      "requires": ["mod-ets2-162-169"],
       "dlcs": [],
       "shareIndex": 154
     },
@@ -2542,9 +2185,7 @@
       "version": "1.62.1",
       "updatedAt": "2026-11-18",
       "paid": false,
-      "files": [
-        "Tjs HD GPS Mod"
-      ],
+      "files": ["Tjs HD GPS Mod"],
       "requires": [],
       "dlcs": [],
       "shareIndex": 234
@@ -2553,9 +2194,7 @@
       "id": "mod-ets2-162-172",
       "title": "ETA and rest on GPS - SCS Trucks",
       "type": "mod",
-      "files": [
-        "ETA and rest on GPS - SCS Trucks"
-      ],
+      "files": ["ETA and rest on GPS - SCS Trucks"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2569,9 +2208,7 @@
       "id": "mod-ets2-162-173",
       "title": "GPS/PC",
       "type": "mod",
-      "files": [
-        "laser_gps"
-      ],
+      "files": ["laser_gps"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2590,12 +2227,8 @@
       "description": "Добавляет поддержку GPC/PC для модовых грузовиков из сборки",
       "version": "2026.06.13",
       "paid": false,
-      "files": [
-        "ETS2 GPS-PC TSA (Optional)"
-      ],
-      "requires": [
-        "mod-ets2-162-173"
-      ],
+      "files": ["ETS2 GPS-PC TSA (Optional)"],
+      "requires": ["mod-ets2-162-173"],
       "dlcs": [],
       "shareIndex": 158
     },
@@ -2603,9 +2236,7 @@
       "id": "mod-ets2-162-175",
       "title": "Pack of pennants of Russian regions",
       "type": "mod",
-      "files": [
-        "pennants"
-      ],
+      "files": ["pennants"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2619,9 +2250,7 @@
       "id": "mod-ets2-162-176",
       "title": "Pack of pennants of Belarusian regions",
       "type": "mod",
-      "files": [
-        "belarus"
-      ],
+      "files": ["belarus"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2635,9 +2264,7 @@
       "id": "mod-ets2-162-177",
       "title": "Pack of pennants of EPL",
       "type": "mod",
-      "files": [
-        "pennants_epl"
-      ],
+      "files": ["pennants_epl"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2651,9 +2278,7 @@
       "id": "mod-ets2-162-178",
       "title": "Pack of pennants of RPL",
       "type": "mod",
-      "files": [
-        "pennants_rpl"
-      ],
+      "files": ["pennants_rpl"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2667,9 +2292,7 @@
       "id": "mod-ets2-162-179",
       "title": "Pack of pennants of KHL 25/26",
       "type": "mod",
-      "files": [
-        "pen_khl"
-      ],
+      "files": ["pen_khl"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2683,9 +2306,7 @@
       "id": "mod-ets2-162-180",
       "title": "Pack of pennants of truck companies",
       "type": "mod",
-      "files": [
-        "truckpennant"
-      ],
+      "files": ["truckpennant"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2699,9 +2320,7 @@
       "id": "mod-ets2-162-181",
       "title": "Int accessory rus rock",
       "type": "mod",
-      "files": [
-        "pennants_rock"
-      ],
+      "files": ["pennants_rock"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2715,9 +2334,7 @@
       "id": "mod-ets2-162-182",
       "title": "Interior Cabin Lights",
       "type": "mod",
-      "files": [
-        "Interior Cabin Lights"
-      ],
+      "files": ["Interior Cabin Lights"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2731,9 +2348,7 @@
       "id": "mod-ets2-162-183",
       "title": "Quper Simulator - Illuminated Emblem",
       "type": "mod",
-      "files": [
-        "Quper_Simulator_Emblem"
-      ],
+      "files": ["Quper_Simulator_Emblem"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2747,9 +2362,7 @@
       "id": "mod-ets2-162-184",
       "title": "Interior Light & Emblems Part 1",
       "type": "mod",
-      "files": [
-        "Interior Light & Emblems Part 1"
-      ],
+      "files": ["Interior Light & Emblems Part 1"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2763,9 +2376,7 @@
       "id": "mod-ets2-162-185",
       "title": "Interior Light & Emblems Part 2",
       "type": "mod",
-      "files": [
-        "Interior Light & Emblems Part 2"
-      ],
+      "files": ["Interior Light & Emblems Part 2"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2779,9 +2390,7 @@
       "id": "mod-ets2-162-186",
       "title": "Interior Light & Emblems beacon add-on",
       "type": "mod",
-      "files": [
-        "Interior Light & Emblems beacon add-on"
-      ],
+      "files": ["Interior Light & Emblems beacon add-on"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2795,9 +2404,7 @@
       "id": "mod-ets2-162-187",
       "title": "Animated Co-Driver Pack Optional 21.02.26",
       "type": "mod",
-      "files": [
-        "Animated Co-Driver Pack"
-      ],
+      "files": ["Animated Co-Driver Pack"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2811,9 +2418,7 @@
       "id": "mod-ets2-162-188",
       "title": "Mercedes-Benz Actros MP3 Improved Dashboard",
       "type": "mod",
-      "files": [
-        "Mercedes-Benz Actros MP3 Improved Dashboard"
-      ],
+      "files": ["Mercedes-Benz Actros MP3 Improved Dashboard"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2827,9 +2432,7 @@
       "id": "mod-ets2-162-189",
       "title": "Mercedes-Benz Actros MP4 Improved Dashboard",
       "type": "mod",
-      "files": [
-        "Mercedes-Benz Actros MP4 Improved Dashboard"
-      ],
+      "files": ["Mercedes-Benz Actros MP4 Improved Dashboard"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2843,9 +2446,7 @@
       "id": "mod-ets2-162-190",
       "title": "IVECO S-Way Improved Dashboard",
       "type": "mod",
-      "files": [
-        "IVECO S-Way Improved Dashboard"
-      ],
+      "files": ["IVECO S-Way Improved Dashboard"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2859,9 +2460,7 @@
       "id": "mod-ets2-162-191",
       "title": "Volvo FH3 Improved Dashboard",
       "type": "mod",
-      "files": [
-        "Volvo FH3 Improved Dashboard"
-      ],
+      "files": ["Volvo FH3 Improved Dashboard"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2875,9 +2474,7 @@
       "id": "mod-ets2-162-192",
       "title": "Volvo FH4 Improved Dashboard",
       "type": "mod",
-      "files": [
-        "Volvo FH4 Improved Dashboard"
-      ],
+      "files": ["Volvo FH4 Improved Dashboard"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2891,9 +2488,7 @@
       "id": "mod-ets2-162-193",
       "title": "Volvo FH5 Improved Dashboard",
       "type": "mod",
-      "files": [
-        "Volvo FH5 Improved Dashboard"
-      ],
+      "files": ["Volvo FH5 Improved Dashboard"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2907,9 +2502,7 @@
       "id": "mod-ets2-162-194",
       "title": "Volvo FH6 Improved Dashboard",
       "type": "mod",
-      "files": [
-        "Volvo FH6 Improved Dashboard"
-      ],
+      "files": ["Volvo FH6 Improved Dashboard"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2923,9 +2516,7 @@
       "id": "mod-ets2-162-195",
       "title": "DAF XF 105 Custom Dashboard",
       "type": "mod",
-      "files": [
-        "DAF XF 105 Custom Dashboard"
-      ],
+      "files": ["DAF XF 105 Custom Dashboard"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2939,9 +2530,7 @@
       "id": "mod-ets2-162-196",
       "title": "Daf XF Euro6 more readable display",
       "type": "mod",
-      "files": [
-        "Daf XF Euro 6 more readable dashboard"
-      ],
+      "files": ["Daf XF Euro 6 more readable dashboard"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2955,9 +2544,7 @@
       "id": "mod-ets2-162-197",
       "title": "DAF 2021 Needle Dashboard",
       "type": "mod",
-      "files": [
-        "DAF 2021 Needle Dashboard"
-      ],
+      "files": ["DAF 2021 Needle Dashboard"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2971,9 +2558,7 @@
       "id": "mod-ets2-162-198",
       "title": "Scania R 2009 and Streamline Improved Dashboard",
       "type": "mod",
-      "files": [
-        "Scania R 2009 and Streamline Improved Dashboard"
-      ],
+      "files": ["Scania R 2009 and Streamline Improved Dashboard"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -2987,9 +2572,7 @@
       "id": "mod-ets2-162-199",
       "title": "Scania NG Improved Dashboard",
       "type": "mod",
-      "files": [
-        "Scania NG Improved Dashboard"
-      ],
+      "files": ["Scania NG Improved Dashboard"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -3003,9 +2586,7 @@
       "id": "mod-ets2-162-200",
       "title": "Scania Smart Dash Improved Dashboard",
       "type": "mod",
-      "files": [
-        "Scania Smart Dash Improved Dashboard"
-      ],
+      "files": ["Scania Smart Dash Improved Dashboard"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -3019,9 +2600,7 @@
       "id": "mod-ets2-162-201",
       "title": "Scania PGR-Series 2004-2008 Improved Dashboard",
       "type": "mod",
-      "files": [
-        "Scania PGR-Series 2004-2008 Improved Dashboard"
-      ],
+      "files": ["Scania PGR-Series 2004-2008 Improved Dashboard"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -3041,9 +2620,7 @@
       "version": "2.01",
       "updatedAt": "2026-11-18",
       "paid": false,
-      "files": [
-        "Scania Dashboard Add-on - Trucks + Coaches"
-      ],
+      "files": ["Scania Dashboard Add-on - Trucks + Coaches"],
       "requires": [],
       "dlcs": [],
       "shareIndex": 236
@@ -3052,9 +2629,7 @@
       "id": "mod-ets2-162-203",
       "title": "Volvo Dashboard Add-on - Trucks + Coaches",
       "type": "mod",
-      "files": [
-        "Volvo Dashboard Add-on - Trucks + Coaches"
-      ],
+      "files": ["Volvo Dashboard Add-on - Trucks + Coaches"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -3068,9 +2643,7 @@
       "id": "mod-ets2-162-204",
       "title": "MAN Dashboard Add-on - Trucks + Coaches",
       "type": "mod",
-      "files": [
-        "MAN Dashboard Add-on - Trucks + Coaches"
-      ],
+      "files": ["MAN Dashboard Add-on - Trucks + Coaches"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -3089,9 +2662,7 @@
       "description": "Перерабатывает отображение приборной панели Renault T.",
       "version": "1.00",
       "paid": false,
-      "files": [
-        "Renault T Dashboard Add-on"
-      ],
+      "files": ["Renault T Dashboard Add-on"],
       "requires": [],
       "dlcs": [],
       "shareIndex": 252
@@ -3100,9 +2671,7 @@
       "id": "mod-ets2-162-206",
       "title": "DAF NGD Dashboard Add-on",
       "type": "mod",
-      "files": [
-        "DAF NGD Dashboard Add-on"
-      ],
+      "files": ["DAF NGD Dashboard Add-on"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -3116,9 +2685,7 @@
       "id": "mod-ets2-162-207",
       "title": "MAN TGX 2020 Improved Dashboard",
       "type": "mod",
-      "files": [
-        "MAN TGX 2020 Improved Dashboard"
-      ],
+      "files": ["MAN TGX 2020 Improved Dashboard"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -3132,9 +2699,7 @@
       "id": "mod-ets2-162-208",
       "title": "renaultT 2024 +visible Dashboard",
       "type": "mod",
-      "files": [
-        "Renault T 2024 + visible dashboard"
-      ],
+      "files": ["Renault T 2024 + visible dashboard"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -3148,9 +2713,7 @@
       "id": "mod-ets2-162-209",
       "title": "Real European Companies V1",
       "type": "mod",
-      "files": [
-        "Real European Companies"
-      ],
+      "files": ["Real European Companies"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -3164,9 +2727,7 @@
       "id": "mod-ets2-162-210",
       "title": "Ru_Advert_Rework_By10avoid_3.0",
       "type": "mod",
-      "files": [
-        "addon_ru_adv_sum_3"
-      ],
+      "files": ["addon_ru_adv_sum_3"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -3180,9 +2741,7 @@
       "id": "mod-ets2-162-211",
       "title": "Reflective Road Markings",
       "type": "mod",
-      "files": [
-        "reflective_road_markings_v6.2"
-      ],
+      "files": ["reflective_road_markings_v6.2"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -3196,9 +2755,7 @@
       "id": "mod-ets2-162-212",
       "title": "Real Icons Trucks + Coaches",
       "type": "mod",
-      "files": [
-        "Real Icons Trucks + Coaches"
-      ],
+      "files": ["Real Icons Trucks + Coaches"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -3212,9 +2769,7 @@
       "id": "mod-ets2-162-213",
       "title": "QS Company",
       "type": "mod",
-      "files": [
-        "QS_Company"
-      ],
+      "files": ["QS_Company"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -3232,12 +2787,8 @@
       "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-216.jpg",
       "version": "1.4",
       "paid": true,
-      "files": [
-        "PNG_PE_WEATHER_CLASSIC_FOGGY"
-      ],
-      "requires": [
-        "mod-ets2-162-001"
-      ],
+      "files": ["PNG_PE_WEATHER_CLASSIC_FOGGY"],
+      "requires": ["mod-ets2-162-001"],
       "dlcs": [],
       "shareIndex": 198
     },
@@ -3249,12 +2800,8 @@
       "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-217.jpg",
       "version": "0511",
       "paid": true,
-      "files": [
-        "zPNG_NORTH_EXPERIENCE"
-      ],
-      "requires": [
-        "mod-ets2-162-001"
-      ],
+      "files": ["zPNG_NORTH_EXPERIENCE"],
+      "requires": ["mod-ets2-162-001"],
       "dlcs": [],
       "shareIndex": 199
     },
@@ -3266,12 +2813,8 @@
       "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-218.jpg",
       "version": "1.5",
       "paid": true,
-      "files": [
-        "zPNG_PE_RAIN"
-      ],
-      "requires": [
-        "mod-ets2-162-001"
-      ],
+      "files": ["zPNG_PE_RAIN"],
+      "requires": ["mod-ets2-162-001"],
       "dlcs": [],
       "shareIndex": 200
     },
@@ -3284,12 +2827,8 @@
       "description": "Улучшает графику игры, обновляя текстуры дорог, растительности и окружения, а также перерабатывая освещение и погодные эффекты.",
       "version": "1.4",
       "paid": true,
-      "files": [
-        "zPNG_PE_AUTUMN"
-      ],
-      "requires": [
-        "mod-ets2-162-001"
-      ],
+      "files": ["zPNG_PE_AUTUMN"],
+      "requires": ["mod-ets2-162-001"],
       "dlcs": [],
       "shareIndex": 201
     },
@@ -3302,9 +2841,7 @@
       "description": "Улучшает свет от уличных фонарей",
       "version": "1.2",
       "paid": false,
-      "files": [
-        "zzPNG_StreetLamps_[FreeAddon]"
-      ],
+      "files": ["zzPNG_StreetLamps_[FreeAddon]"],
       "requires": [],
       "dlcs": [],
       "shareIndex": 251
@@ -3318,9 +2855,7 @@
       "description": "Улучшает графику и погодные эффекты, добавляя более реалистичные текстуры дождя и капель на стёклах.",
       "version": "2.5",
       "paid": true,
-      "files": [
-        "Project_Ultimate_Weather_2.5"
-      ],
+      "files": ["Project_Ultimate_Weather_2.5"],
       "requires": [],
       "dlcs": [],
       "shareIndex": 203
@@ -3334,12 +2869,8 @@
       "description": "Двигатели и трансмиссии с реалистичными звуками",
       "version": "01.10",
       "paid": true,
-      "files": [
-        "QS_ETS2_Sound_addon"
-      ],
-      "requires": [
-        "mod-ets2-162-005"
-      ],
+      "files": ["QS_ETS2_Sound_addon"],
+      "requires": ["mod-ets2-162-005"],
       "dlcs": [],
       "shareIndex": 204
     },
@@ -3347,9 +2878,7 @@
       "id": "mod-ets2-162-223",
       "title": "Crystal Tweet Air Horn",
       "type": "mod",
-      "files": [
-        "Crystal Tweet Air Horn by Player Thurein"
-      ],
+      "files": ["Crystal Tweet Air Horn by Player Thurein"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -3363,9 +2892,7 @@
       "id": "mod-ets2-162-224",
       "title": "Physics Mod (ETS2)(Wheel)",
       "type": "mod",
-      "files": [
-        "zeemods.physics_mod_ets2_v1.0"
-      ],
+      "files": ["zeemods.physics_mod_ets2_v1.0"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -3384,12 +2911,8 @@
       "description": "Звуки интрерьера и различных эффектов для Scania (работает с фреймворком и common)",
       "version": "1.0.1-G5+",
       "paid": true,
-      "files": [
-        "zeemods.scania.ng_ie_g5_v1.0.1"
-      ],
-      "requires": [
-        "mod-ets2-162-229"
-      ],
+      "files": ["zeemods.scania.ng_ie_g5_v1.0.1"],
+      "requires": ["mod-ets2-162-229"],
       "dlcs": [],
       "shareIndex": 207
     },
@@ -3402,12 +2925,8 @@
       "description": "Улучшает звуки и визуальные эффекты дождя и грозы, включая шум дождя в кабине и звуки грома.",
       "version": "1.4.1-G5",
       "paid": false,
-      "files": [
-        "zeemods.weather.effect_g5_v1.4.1"
-      ],
-      "requires": [
-        "mod-ets2-162-229"
-      ],
+      "files": ["zeemods.weather.effect_g5_v1.4.1"],
+      "requires": ["mod-ets2-162-229"],
       "dlcs": [],
       "shareIndex": 208
     },
@@ -3415,9 +2934,7 @@
       "id": "mod-ets2-162-227",
       "title": "Wind, Tire & Trailer Effects Pack",
       "type": "mod",
-      "files": [
-        "zeemods.wind.tire.trailer_effects_g5_v1.4.6"
-      ],
+      "files": ["zeemods.wind.tire.trailer_effects_g5_v1.4.6"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -3431,9 +2948,7 @@
       "id": "mod-ets2-162-228",
       "title": "Master Reverb Mod",
       "type": "mod",
-      "files": [
-        "zeemods.master_reverb_v3.0"
-      ],
+      "files": ["zeemods.master_reverb_v3.0"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -3452,9 +2967,7 @@
       "description": "Добавляет необходимые звуковые компоненты и зависимости для работы модов Zeemod.",
       "version": "1.0.1",
       "paid": false,
-      "files": [
-        "zeemods.common_ets2_v1.0.1"
-      ],
+      "files": ["zeemods.common_ets2_v1.0.1"],
       "requires": [],
       "dlcs": [],
       "shareIndex": 211
@@ -3463,9 +2976,7 @@
       "id": "mod-ets2-162-230",
       "title": "ETS2 Sound Navigation",
       "type": "mod",
-      "files": [
-        "ETS2 Sound Navigation"
-      ],
+      "files": ["ETS2 Sound Navigation"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -3484,12 +2995,8 @@
       "description": "Двигатель для Камаза 740",
       "version": "1.5.3",
       "paid": false,
-      "files": [
-        "kamaz_740_sound"
-      ],
-      "requires": [
-        "mod-ets2-162-089"
-      ],
+      "files": ["kamaz_740_sound"],
+      "requires": ["mod-ets2-162-089"],
       "dlcs": [],
       "shareIndex": 213
     },
@@ -3497,9 +3004,7 @@
       "id": "mod-ets2-162-232",
       "title": "Yandex.Navigator - All voices",
       "type": "mod",
-      "files": [
-        "All Voices from Yandex.Navigator"
-      ],
+      "files": ["All Voices from Yandex.Navigator"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -3513,9 +3018,7 @@
       "id": "mod-ets2-162-233",
       "title": "Russian Voice Navigation",
       "type": "mod",
-      "files": [
-        "aurora_borealis.ets2.russian_voice_navigation"
-      ],
+      "files": ["aurora_borealis.ets2.russian_voice_navigation"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -3529,9 +3032,7 @@
       "id": "mod-ets2-162-234",
       "title": "Realistic Soundproofing v1.0",
       "type": "mod",
-      "files": [
-        "realsoundproof"
-      ],
+      "files": ["realsoundproof"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -3545,9 +3046,7 @@
       "id": "mod-ets2-162-235",
       "title": "Real Logos for jon-ruda mods",
       "type": "mod",
-      "files": [
-        "Real Logos for jon-ruda mods ETS2"
-      ],
+      "files": ["Real Logos for jon-ruda mods ETS2"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -3561,9 +3060,7 @@
       "id": "mod-ets2-162-236",
       "title": "Immersive External Cam + Infinite Zoom v1.1",
       "type": "mod",
-      "files": [
-        "Immersive_External_Cam__Infinite_Zoom_v1.1"
-      ],
+      "files": ["Immersive_External_Cam__Infinite_Zoom_v1.1"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -3577,9 +3074,7 @@
       "id": "mod-ets2-162-237",
       "title": "Unlimited Seat Adjustment 1.15",
       "type": "mod",
-      "files": [
-        "Unlimited Seat Adjustment"
-      ],
+      "files": ["Unlimited Seat Adjustment"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -3593,9 +3088,7 @@
       "id": "mod-ets2-162-238",
       "title": "Realistic FOV Mirror Quper",
       "type": "mod",
-      "files": [
-        "RealFOVQuper"
-      ],
+      "files": ["RealFOVQuper"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -3609,9 +3102,7 @@
       "id": "mod-ets2-162-239",
       "title": "no_camera_photo_mode",
       "type": "mod",
-      "files": [
-        "no_camera_photo_mode"
-      ],
+      "files": ["no_camera_photo_mode"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -3631,9 +3122,7 @@
       "version": "1.62.4",
       "updatedAt": "2026-11-18",
       "paid": false,
-      "files": [
-        "RealisticEconomyQuper"
-      ],
+      "files": ["RealisticEconomyQuper"],
       "requires": [],
       "dlcs": [],
       "shareIndex": 235
@@ -3642,9 +3131,7 @@
       "id": "mod-ets2-162-241",
       "title": "Remover Ferries by Quper",
       "type": "mod",
-      "files": [
-        "RealisticAddonFerryQuper"
-      ],
+      "files": ["RealisticAddonFerryQuper"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -3658,9 +3145,7 @@
       "id": "mod-ets2-162-242",
       "title": "ETS2 Global Background Map",
       "type": "mod",
-      "files": [
-        "ETS2 Global Background Map"
-      ],
+      "files": ["ETS2 Global Background Map"],
       "requires": [],
       "requiresAny": [],
       "dlcs": [],
@@ -3681,13 +3166,8 @@
       "addedAt": "2026-11-14",
       "updatedAt": "2026-11-18",
       "paid": true,
-      "files": [
-        "Torpedo NextGen SISL Pack Compatibility"
-      ],
-      "requires": [
-        "mod-ets2-162-155",
-        "mod-ets2-162-101"
-      ],
+      "files": ["Torpedo NextGen SISL Pack Compatibility"],
+      "requires": ["mod-ets2-162-155", "mod-ets2-162-101"],
       "dlcs": [],
       "shareIndex": 250
     },
@@ -3702,9 +3182,7 @@
       "addedAt": "2026-11-15",
       "updatedAt": "2026-11-18",
       "paid": false,
-      "files": [
-        "temp_maps"
-      ],
+      "files": ["temp_maps"],
       "requires": [],
       "dlcs": [],
       "shareIndex": 229
@@ -3720,9 +3198,7 @@
       "addedAt": "2026-11-15",
       "updatedAt": "2026-11-18",
       "paid": false,
-      "files": [
-        "ETS2 Global Background Map - Country Colours"
-      ],
+      "files": ["ETS2 Global Background Map - Country Colours"],
       "requires": [],
       "dlcs": [],
       "shareIndex": 393
@@ -3737,14 +3213,9 @@
       "version": "1.0",
       "addedAt": "2026-11-15",
       "paid": false,
-      "files": [
-        "QS_Wheelpack_Bus_Compatibility"
-      ],
+      "files": ["QS_Wheelpack_Bus_Compatibility"],
       "requires": [],
-      "requiresAny": [
-        "mod-ets2-162-077",
-        "mod-ets2-162-083"
-      ],
+      "requiresAny": ["mod-ets2-162-077", "mod-ets2-162-083"],
       "dlcs": [],
       "shareIndex": 228
     },
@@ -3757,12 +3228,8 @@
       "version": "2.5",
       "addedAt": "2026-11-18",
       "paid": false,
-      "files": [
-        "Coaches Engine Fixes Pack"
-      ],
-      "requires": [
-        "mod-ets2-162-224"
-      ],
+      "files": ["Coaches Engine Fixes Pack"],
+      "requires": ["mod-ets2-162-224"],
       "dlcs": [],
       "shareIndex": 397
     },
@@ -3774,13 +3241,9 @@
       "version": "1.0",
       "link": "https://sharemods.com/54xhqj6mmwcx/QS_Coaches_Timetable.scs.html",
       "image": "/img/combo-builder/d0dac09a9fe2664aaef4f14bbb95177eb3a2b3876da6cb63082c6d636c745df1.jpg",
-      "files": [
-        "QS_Coaches_Timetable"
-      ],
+      "files": ["QS_Coaches_Timetable"],
       "requires": [],
-      "dlcs": [
-        "Coaches"
-      ],
+      "dlcs": ["Coaches"],
       "addedAt": "2026-11-26",
       "shareIndex": 255
     },
@@ -3792,9 +3255,7 @@
       "version": "7.3.1",
       "link": "https://sharemods.com/dwcynlirlh7g/QS_Map_Final_Fix.scs.html",
       "image": "/img/combo-builder/abe982b7481af7afa5c4b0ae00c05682be2403ed50e82bb575c673681590d973.jpg",
-      "files": [
-        "QS_Map_Final_Fix"
-      ],
+      "files": ["QS_Map_Final_Fix"],
       "requires": [],
       "dlcs": [],
       "addedAt": "2026-11-26",
@@ -3812,9 +3273,7 @@
       "addedAt": "2026-11-26",
       "updatedAt": "2026-11-27",
       "paid": false,
-      "files": [
-        "QS_Beyond_Combo_Fix"
-      ],
+      "files": ["QS_Beyond_Combo_Fix"],
       "requires": [
         "promods-eu-def-v285",
         "gmc-pm-tgs-beyond-rc-unof",
@@ -3837,12 +3296,8 @@
       "addedAt": "2026-11-26",
       "updatedAt": "2026-11-27",
       "paid": false,
-      "files": [
-        "QS_ProMods_FLD_Combo_Fix"
-      ],
-      "requires": [
-        "promods-eu-def-v285"
-      ],
+      "files": ["QS_ProMods_FLD_Combo_Fix"],
+      "requires": ["promods-eu-def-v285"],
       "dlcs": [],
       "shareIndex": 445
     },
@@ -3857,9 +3312,7 @@
       "addedAt": "2026-11-26",
       "updatedAt": "2026-11-27",
       "paid": false,
-      "files": [
-        "hmaofix"
-      ],
+      "files": ["hmaofix"],
       "requires": [
         "4-in-1-northern-open-spaces-connector",
         "hmaomap1-0",
@@ -3876,9 +3329,7 @@
       "version": "1.0",
       "link": "https://sharemods.com/83aohgiu2my7/QS_ProjectRussia_NOS_RC_Fix.scs.html",
       "image": "/img/combo-builder/8e656cf8e9d928c4b19830b6a91f9f484d3a4152a0159c9dcd39c0d177f260a6.jpg",
-      "files": [
-        "QS_ProjectRussia_NOS_RC_Fix"
-      ],
+      "files": ["QS_ProjectRussia_NOS_RC_Fix"],
       "requires": [
         "off-the-grid-russia-northern-open-spaces-connector",
         "northern-open-spaces-fixed-v13",
@@ -3899,18 +3350,14 @@
       "addedAt": "2026-11-26",
       "updatedAt": "2026-11-27",
       "paid": false,
-      "files": [
-        "QS_KirovMap_NOS_Coaches_Fix"
-      ],
+      "files": ["QS_KirovMap_NOS_Coaches_Fix"],
       "requires": [
         "4-in-1-northern-open-spaces-connector",
         "northern-open-spaces-fixed-v13",
         "kirovbus",
         "kirovmap-17-free"
       ],
-      "dlcs": [
-        "Coaches"
-      ],
+      "dlcs": ["Coaches"],
       "shareIndex": 413
     },
     {
@@ -3921,14 +3368,8 @@
       "version": "1.6",
       "link": "https://soramods.pl/mods.html?mod=4+in+1+Northern+Open+Spaces+RC",
       "image": "/img/combo-builder/820c2fb9f7a7758506baf6f8afd2cb16391acf1c3e9efdf5ad93178d659840f5.jpg",
-      "files": [
-        "4 in 1 Northern Open Spaces Connector"
-      ],
-      "requires": [
-        "hmaomap1-0",
-        "northern-open-spaces-fixed-v13",
-        "kirovmap-17-free"
-      ],
+      "files": ["4 in 1 Northern Open Spaces Connector"],
+      "requires": ["hmaomap1-0", "northern-open-spaces-fixed-v13", "kirovmap-17-free"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 262
@@ -3943,14 +3384,9 @@
       "version": "1.0",
       "addedAt": "2026-11-26",
       "paid": false,
-      "files": [
-        "hmaomap1.0"
-      ],
+      "files": ["hmaomap1.0"],
       "requires": [],
-      "requiresAny": [
-        "sibirmap2132fv-for162",
-        "sibirmap2132sv-for162"
-      ],
+      "requiresAny": ["sibirmap2132fv-for162", "sibirmap2132sv-for162"],
       "dlcs": [],
       "shareIndex": 483
     },
@@ -3962,13 +3398,8 @@
       "version": "1.8",
       "link": "https://soramods.pl/mods.html?mod=Off+the+Grid+Russia+-+Northern+Open+Spaces+Connector",
       "image": "/img/combo-builder/d4699abaf56cacfa3df6659c1f4d293787bdee3f68e627c8d1cb14f69bddd28b.jpg",
-      "files": [
-        "Off the Grid Russia - Northern Open Spaces Connector"
-      ],
-      "requires": [
-        "northern-open-spaces-fixed-v13",
-        "projectrussia"
-      ],
+      "files": ["Off the Grid Russia - Northern Open Spaces Connector"],
+      "requires": ["northern-open-spaces-fixed-v13", "projectrussia"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 264
@@ -3981,13 +3412,9 @@
       "version": "13",
       "link": "https://sharemods.com/iy7sdwegm9wa/Northern_Open_Spaces_fixed_v13.scs.html",
       "image": "/img/combo-builder/0675cfe5d9429c584cf51b2a44a7842a30edc962a261d169d5e34131f736020d.jpg",
-      "files": [
-        "Northern_Open_Spaces_fixed_v13"
-      ],
+      "files": ["Northern_Open_Spaces_fixed_v13"],
       "requires": [],
-      "dlcs": [
-        "Going East!"
-      ],
+      "dlcs": ["Going East!"],
       "addedAt": "2026-11-26",
       "shareIndex": 265
     },
@@ -3999,15 +3426,9 @@
       "version": "1.0",
       "link": "https://sharemods.com/asvz7bcvhlqn/QS_Ural_SibirMap_RC_Fix.scs.html",
       "image": "/img/combo-builder/ee3039581b26c8fe296589dad7a915471a1c57e35d4649695e8234f3bb9dbe3d.jpg",
-      "files": [
-        "QS_Ural_SibirMap_RC_Fix"
-      ],
-      "requires": [
-        "ural-sibir-map-rc"
-      ],
-      "dlcs": [
-        "Coaches"
-      ],
+      "files": ["QS_Ural_SibirMap_RC_Fix"],
+      "requires": ["ural-sibir-map-rc"],
+      "dlcs": ["Coaches"],
       "addedAt": "2026-11-26",
       "shareIndex": 266
     },
@@ -4021,16 +3442,9 @@
       "version": "1.5",
       "addedAt": "2026-11-26",
       "paid": false,
-      "files": [
-        "Ural - Sibir map rc"
-      ],
-      "requires": [
-        "uralmap-18"
-      ],
-      "requiresAny": [
-        "sibirmap2132sv-for162",
-        "sibirmap2132fv-for162"
-      ],
+      "files": ["Ural - Sibir map rc"],
+      "requires": ["uralmap-18"],
+      "requiresAny": ["sibirmap2132sv-for162", "sibirmap2132fv-for162"],
       "dlcs": [],
       "shareIndex": 469
     },
@@ -4042,13 +3456,8 @@
       "version": "1.55-1.1",
       "link": "https://truckymods.io/euro-truck-simulator-2/map-patches/ural-map-russian-federation-extended-rc-193806",
       "image": "/img/combo-builder/86dc0e96f7f8c727162979d6b1ff274f1bc3b27094a995578756a84dc43441ff.jpg",
-      "files": [
-        "rxx.ural_mrm_rc"
-      ],
-      "requires": [
-        "uralmap-18",
-        "rfex"
-      ],
+      "files": ["rxx.ural_mrm_rc"],
+      "requires": ["uralmap-18", "rfex"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 268
@@ -4061,9 +3470,7 @@
       "version": "1.8",
       "link": "https://truckymods.io/euro-truck-simulator-2/maps/ural-map",
       "image": "/img/combo-builder/5573e4754f4e0fd19987917a212977e593b8508bd76f720ae348f4394719f220.jpg",
-      "files": [
-        "uralmap_18"
-      ],
+      "files": ["uralmap_18"],
       "requires": [],
       "dlcs": [],
       "addedAt": "2026-11-26",
@@ -4077,17 +3484,9 @@
       "version": "1.0",
       "link": "https://sharemods.com/quyl5mor295x/QS_VolgaMap_Ulyanovsk_Coaches_Fix.scs.html",
       "image": "/img/combo-builder/e141160a002499ad204003a9cb31db86bff48d9afa0c92bc19527fda40fdc92f.jpg",
-      "files": [
-        "QS_VolgaMap_Ulyanovsk_Coaches_Fix"
-      ],
-      "requires": [
-        "ulmap10",
-        "volgabusstops",
-        "volgamap-1-5-3"
-      ],
-      "dlcs": [
-        "Coaches"
-      ],
+      "files": ["QS_VolgaMap_Ulyanovsk_Coaches_Fix"],
+      "requires": ["ulmap10", "volgabusstops", "volgamap-1-5-3"],
+      "dlcs": ["Coaches"],
       "addedAt": "2026-11-26",
       "shareIndex": 270
     },
@@ -4099,17 +3498,9 @@
       "version": "1.0",
       "link": "https://sharemods.com/5vmatx0ly570/QS_NNmap_Ulyanovsk_Coaches_Fix.scs.html",
       "image": "/img/combo-builder/cad8832ba19762a0a86c5dc7f70ea12d91c9ed08db7cc4778908c0ca295428ee.jpg",
-      "files": [
-        "QS_NNmap_Ulyanovsk_Coaches_Fix"
-      ],
-      "requires": [
-        "ulmap10",
-        "nnbus",
-        "nnmap130"
-      ],
-      "dlcs": [
-        "Coaches"
-      ],
+      "files": ["QS_NNmap_Ulyanovsk_Coaches_Fix"],
+      "requires": ["ulmap10", "nnbus", "nnmap130"],
+      "dlcs": ["Coaches"],
       "addedAt": "2026-11-26",
       "shareIndex": 271
     },
@@ -4121,9 +3512,7 @@
       "version": "1.0",
       "link": "https://truckymods.io/euro-truck-simulator-2/maps/ulyanovsk-map-10-787330",
       "image": "/img/combo-builder/0a508a71535a9d23711c8bd4f89055d8ecbc91def286e6cc29b8c721e2722c34.jpg",
-      "files": [
-        "ulmap10"
-      ],
+      "files": ["ulmap10"],
       "requires": [],
       "dlcs": [],
       "addedAt": "2026-11-26",
@@ -4140,16 +3529,9 @@
       "addedAt": "2026-11-26",
       "updatedAt": "2026-11-27",
       "paid": false,
-      "files": [
-        "QS_KirovMap_RusCentry_Coaches_Fix"
-      ],
-      "requires": [
-        "ruscentrymap-kirov-map-sibirmap-rc",
-        "kirovbus"
-      ],
-      "dlcs": [
-        "Coaches"
-      ],
+      "files": ["QS_KirovMap_RusCentry_Coaches_Fix"],
+      "requires": ["ruscentrymap-kirov-map-sibirmap-rc", "kirovbus"],
+      "dlcs": ["Coaches"],
       "shareIndex": 414
     },
     {
@@ -4162,17 +3544,9 @@
       "version": "2.0",
       "addedAt": "2026-11-26",
       "paid": false,
-      "files": [
-        "RusCentryMap - Kirov Map - SibirMap RC"
-      ],
-      "requires": [
-        "ruscentrymap-1-8-1",
-        "kirovmap-17-free"
-      ],
-      "requiresAny": [
-        "sibirmap2132sv-for162",
-        "sibirmap2132fv-for162"
-      ],
+      "files": ["RusCentryMap - Kirov Map - SibirMap RC"],
+      "requires": ["ruscentrymap-1-8-1", "kirovmap-17-free"],
+      "requiresAny": ["sibirmap2132sv-for162", "sibirmap2132fv-for162"],
       "dlcs": [],
       "shareIndex": 470
     },
@@ -4184,9 +3558,7 @@
       "version": "1.8.1",
       "link": "https://kieqw.github.io/kieqwmods.github.io/ruscentrymap.html",
       "image": "/img/combo-builder/b6406125635850a05e39fa6041dda487bccf85e44e901613fd23d83cef348c34.png",
-      "files": [
-        "RusCentryMap_1.8.1"
-      ],
+      "files": ["RusCentryMap_1.8.1"],
       "requires": [],
       "dlcs": [],
       "addedAt": "2026-11-26",
@@ -4200,13 +3572,8 @@
       "version": "1.58.1",
       "link": "https://wdfiles.ru/2QI7l",
       "image": "/img/combo-builder/285df17f2e5d542d888a754bbda002fb1ad425be2b95261df6ac92d6f3041dad.jpg",
-      "files": [
-        "Segezha_RusMap_VK-Severodvinsk_ProjectRussia_RC_1.58"
-      ],
-      "requires": [
-        "rusmap-def-v2-55-unofficial",
-        "projectrussia"
-      ],
+      "files": ["Segezha_RusMap_VK-Severodvinsk_ProjectRussia_RC_1.58"],
+      "requires": ["rusmap-def-v2-55-unofficial", "projectrussia"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 276
@@ -4219,16 +3586,9 @@
       "version": "1.1",
       "link": "https://sharemods.com/krwfpmiqhd4y/QS_KirovMap_ProjectRussia_Coaches_Fix.scs.html",
       "image": "/img/combo-builder/f88756604b9a687bc3bfb5f91575c85dc10b0fed73a0fcc113bc84fd23ede600.jpg",
-      "files": [
-        "QS_KirovMap_ProjectRussia_Coaches_Fix"
-      ],
-      "requires": [
-        "projectrussia-kirovmap-rc-1-58",
-        "kirovbus"
-      ],
-      "dlcs": [
-        "Coaches"
-      ],
+      "files": ["QS_KirovMap_ProjectRussia_Coaches_Fix"],
+      "requires": ["projectrussia-kirovmap-rc-1-58", "kirovbus"],
+      "dlcs": ["Coaches"],
       "addedAt": "2026-11-26",
       "shareIndex": 277
     },
@@ -4240,13 +3600,8 @@
       "version": "1.58",
       "link": "https://wdfiles.ru/3wFxd",
       "image": "/img/combo-builder/dca794e635d59b8db96e998132cd0405f1d23427a2ea58b6b8a700b2fa01ddcc.jpg",
-      "files": [
-        "ProjectRussia_Kirovmap_RC_1.58"
-      ],
-      "requires": [
-        "projectrussia",
-        "kirovmap-17-free"
-      ],
+      "files": ["ProjectRussia_Kirovmap_RC_1.58"],
+      "requires": ["projectrussia", "kirovmap-17-free"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 278
@@ -4255,16 +3610,14 @@
       "id": "qs-donbass-projectrussia-chernozemye-rc",
       "title": "QS Donbass RC Extension – Project Russia & Chernozemye",
       "type": "connector",
-      "link": "https://sharemods.com/xganux9c0w9u/QS_Donbass_ProjectRussia_Chernozemye_RC.scs.html",
+      "link": "https://sharemods.com/kfunm3jdmqq2/QS_Donbass_ProjectRussia_Chernozemye_RC.scs.html",
       "image": "/img/combo-builder/c97f3626fce2cf9dc6d114c8cccdea4936131da444c147b26f02abf5a13883d2.jpg",
       "description": "Соединяет Донбасс с Project Russia и Project Chernozemye. Возвращает Коломну и остановки в Рязани и Воронеже, исправляет конфликты компаний, растительности, моделей АЗС и трафика.",
       "version": "1.23",
       "addedAt": "2026-11-26",
       "updatedAt": "2026-11-27",
       "paid": false,
-      "files": [
-        "QS_Donbass_ProjectRussia_Chernozemye_RC"
-      ],
+      "files": ["QS_Donbass_ProjectRussia_Chernozemye_RC"],
       "requires": [
         "project-chernozemye-project-russia-official-rc",
         "projectrussia",
@@ -4289,13 +3642,8 @@
       "version": "1.3",
       "link": "https://truckymods.io/euro-truck-simulator-2/maps/tambovmap",
       "image": "/img/combo-builder/d329829d53cfc2698943795107eb143cbc63d5605ccf03b2cc79e1edbc99dd52.jpg",
-      "files": [
-        "Project Chernozemye - Project Russia Official RC"
-      ],
-      "requires": [
-        "project-chernozemye-2-1-3",
-        "projectrussia"
-      ],
+      "files": ["Project Chernozemye - Project Russia Official RC"],
+      "requires": ["project-chernozemye-2-1-3", "projectrussia"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 280
@@ -4308,9 +3656,7 @@
       "version": "5.7.2",
       "link": "https://truckymods.io/euro-truck-simulator-2/maps/project-russia",
       "image": "/img/combo-builder/087a3322e20df3faae3bc834e7f3537df82b54d502ed0af79df1ae104f11dded.jpg",
-      "files": [
-        "ProjectRussia"
-      ],
+      "files": ["ProjectRussia"],
       "requires": [],
       "dlcs": [],
       "addedAt": "2026-11-26",
@@ -4324,9 +3670,7 @@
       "version": "1.1.3",
       "link": "https://wdfiles.ru/2aI06",
       "image": "/img/combo-builder/6bf9907f96b13bae37e43e4c38311f97439da14f30c6943e433f69cd65f36225.jpg",
-      "files": [
-        "projectsaratov113"
-      ],
+      "files": ["projectsaratov113"],
       "requires": [],
       "dlcs": [],
       "addedAt": "2026-11-26",
@@ -4340,13 +3684,8 @@
       "version": "158.0",
       "link": "https://wdfiles.ru/4cA7v",
       "image": "/img/combo-builder/f0b27d692b675789e0e5fa29d97f1e0fb1d84adf2c33fab73483b8014ee40f65.jpg",
-      "files": [
-        "Project Chernozemye - DonbassMap Unofficial RC2"
-      ],
-      "requires": [
-        "project-chernozemye-2-1-3",
-        "donbassmap-159"
-      ],
+      "files": ["Project Chernozemye - DonbassMap Unofficial RC2"],
+      "requires": ["project-chernozemye-2-1-3", "donbassmap-159"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 283
@@ -4359,15 +3698,9 @@
       "version": "1.3",
       "link": "https://sharemods.com/pd07i5j8eyff/QS_RFEX_SibirMap_Coaches_Fix.scs.html",
       "image": "/img/combo-builder/2e26bf76ef69952bf720fa571db49efa456e7bbd912bc06e6be64674adda1d68.jpg",
-      "files": [
-        "QS_RFEX_SibirMap_Coaches_Fix"
-      ],
-      "requires": [
-        "rfex-connector-sibirmap"
-      ],
-      "dlcs": [
-        "Coaches"
-      ],
+      "files": ["QS_RFEX_SibirMap_Coaches_Fix"],
+      "requires": ["rfex-connector-sibirmap"],
+      "dlcs": ["Coaches"],
       "addedAt": "2026-11-26",
       "shareIndex": 284
     },
@@ -4381,16 +3714,9 @@
       "version": "1.1",
       "addedAt": "2026-11-26",
       "paid": false,
-      "files": [
-        "rfex_connector_sibirmap"
-      ],
-      "requires": [
-        "rfex"
-      ],
-      "requiresAny": [
-        "sibirmap2132sv-for162",
-        "sibirmap2132fv-for162"
-      ],
+      "files": ["rfex_connector_sibirmap"],
+      "requires": ["rfex"],
+      "requiresAny": ["sibirmap2132sv-for162", "sibirmap2132fv-for162"],
       "dlcs": [],
       "shareIndex": 471
     },
@@ -4402,15 +3728,9 @@
       "version": "1.62",
       "link": "https://modsfire.com/u7Tj464SawTMolB",
       "image": "/img/combo-builder/a945588939d7a88fd0571da33bf08a89bd0a48c0f9e47c850bc2ec9c573757a0.jpg",
-      "files": [
-        "NNrfex"
-      ],
-      "requires": [
-        "rfex-connector-nnmap"
-      ],
-      "dlcs": [
-        "Coaches"
-      ],
+      "files": ["NNrfex"],
+      "requires": ["rfex-connector-nnmap"],
+      "dlcs": ["Coaches"],
       "addedAt": "2026-11-26",
       "shareIndex": 286
     },
@@ -4422,13 +3742,8 @@
       "version": "1.5",
       "link": "https://truckymods.io/euro-truck-simulator-2/maps/m5-ural-highway",
       "image": "/img/combo-builder/c79817fdffc6690e19cda6c285557c46774735f6774e5ba70f102d3e5c9651cb.jpg",
-      "files": [
-        "rfex_connector_nnmap"
-      ],
-      "requires": [
-        "rfex",
-        "nnmap130"
-      ],
+      "files": ["rfex_connector_nnmap"],
+      "requires": ["rfex", "nnmap130"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 287
@@ -4443,9 +3758,7 @@
       "version": "5.1.5",
       "addedAt": "2026-11-26",
       "paid": false,
-      "files": [
-        "rfex"
-      ],
+      "files": ["rfex"],
       "requires": [],
       "dlcs": [],
       "shareIndex": 402
@@ -4458,17 +3771,9 @@
       "version": "1.1",
       "link": "https://sharemods.com/bdwbdfsm2vwu/QS_M12_NNmap_Coaches_Fix.scs.html",
       "image": "/img/combo-builder/648d9f62a241ed6a5391e21fe7090111ad4431b96f8c2da228e19e2501c1c09f.jpg",
-      "files": [
-        "QS_M12_NNmap_Coaches_Fix"
-      ],
-      "requires": [
-        "m12-nnmap-rc",
-        "busm12",
-        "nnbus"
-      ],
-      "dlcs": [
-        "Coaches"
-      ],
+      "files": ["QS_M12_NNmap_Coaches_Fix"],
+      "requires": ["m12-nnmap-rc", "busm12", "nnbus"],
+      "dlcs": ["Coaches"],
       "addedAt": "2026-11-26",
       "shareIndex": 289
     },
@@ -4480,13 +3785,8 @@
       "version": "1.0",
       "link": "https://modsfire.com/73kY3qd5nA0L4Lp",
       "image": "/img/combo-builder/6356019cd8cda6dffbad73528269c8b5afe524efb483d2f8d1177b82ace09ba6.jpg",
-      "files": [
-        "M12_NNmap_rc"
-      ],
-      "requires": [
-        "m12-vostok-v-3-0",
-        "nnmap130"
-      ],
+      "files": ["M12_NNmap_rc"],
+      "requires": ["m12-vostok-v-3-0", "nnmap130"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 290
@@ -4502,15 +3802,9 @@
       "addedAt": "2026-11-26",
       "updatedAt": "2026-11-28",
       "paid": false,
-      "files": [
-        "QS_M12_SibirMap_Coaches_Fix"
-      ],
-      "requires": [
-        "m12-sibirmap-rc"
-      ],
-      "dlcs": [
-        "Coaches"
-      ],
+      "files": ["QS_M12_SibirMap_Coaches_Fix"],
+      "requires": ["m12-sibirmap-rc"],
+      "dlcs": ["Coaches"],
       "shareIndex": 451
     },
     {
@@ -4523,16 +3817,9 @@
       "version": "1.0",
       "addedAt": "2026-11-26",
       "paid": false,
-      "files": [
-        "M12_Sibirmap_rc"
-      ],
-      "requires": [
-        "m12-vostok-v-3-0"
-      ],
-      "requiresAny": [
-        "sibirmap2132sv-for162",
-        "sibirmap2132fv-for162"
-      ],
+      "files": ["M12_Sibirmap_rc"],
+      "requires": ["m12-vostok-v-3-0"],
+      "requiresAny": ["sibirmap2132sv-for162", "sibirmap2132fv-for162"],
       "dlcs": [],
       "shareIndex": 472
     },
@@ -4544,15 +3831,9 @@
       "version": "1.62",
       "link": "https://modsfire.com/P3021EKeE1Q7s53",
       "image": "/img/combo-builder/58b2f130e32aceae42f83b5b7929b95d7f74ebf257b19d271a080164b8b03d45.jpg",
-      "files": [
-        "busM12"
-      ],
-      "requires": [
-        "m12-vostok-v-3-0"
-      ],
-      "dlcs": [
-        "Coaches"
-      ],
+      "files": ["busM12"],
+      "requires": ["m12-vostok-v-3-0"],
+      "dlcs": ["Coaches"],
       "addedAt": "2026-11-26",
       "shareIndex": 293
     },
@@ -4564,9 +3845,7 @@
       "version": "3.0",
       "link": "https://sharemods.com/oj0gdljkcah5/M12_vostok_V.3.0.rar.html",
       "image": "/img/combo-builder/d31d016031e4773f1c7883fbce377c81c11dc9c6ed80670f279626a867274c9d.jpg",
-      "files": [
-        "M12_vostok_V.3.0"
-      ],
+      "files": ["M12_vostok_V.3.0"],
       "requires": [],
       "dlcs": [],
       "addedAt": "2026-11-26",
@@ -4580,15 +3859,9 @@
       "version": "1.62",
       "link": "https://modsfire.com/AvDKrPr0Z6RUJQt",
       "image": "/img/combo-builder/36bba44b3cf758ca61cb8b1d26d2d05042fbe0a85a8b6e34dd07777e1d628721.jpg",
-      "files": [
-        "NNbus"
-      ],
-      "requires": [
-        "nnmap130"
-      ],
-      "dlcs": [
-        "Coaches"
-      ],
+      "files": ["NNbus"],
+      "requires": ["nnmap130"],
+      "dlcs": ["Coaches"],
       "addedAt": "2026-11-26",
       "shareIndex": 295
     },
@@ -4600,9 +3873,7 @@
       "version": "1.3.0",
       "link": "https://sharemods.com/dbutxetvwwbj/nnmap130.scs.html",
       "image": "/img/combo-builder/67475e45187ac499cc5e0b4755dcc340b66021443fc06b0b25706c4cde24faed.jpg",
-      "files": [
-        "nnmap130"
-      ],
+      "files": ["nnmap130"],
       "requires": [],
       "dlcs": [],
       "addedAt": "2026-11-26",
@@ -4616,9 +3887,7 @@
       "version": "2.1.3",
       "link": "https://truckymods.io/euro-truck-simulator-2/maps/tambovmap",
       "image": "/img/combo-builder/466301ddbeb6001673938ad54dcae2bcdf548806000ad1ac9c9fbe69cf8f73d2.jpg",
-      "files": [
-        "Project Chernozemye 2.1.3"
-      ],
+      "files": ["Project Chernozemye 2.1.3"],
       "requires": [],
       "dlcs": [],
       "addedAt": "2026-11-26",
@@ -4632,9 +3901,7 @@
       "version": "1.0.0U",
       "link": "https://wdfiles.ru/2QG9m",
       "image": "/img/combo-builder/1938b73fd2c3a97c8fb34e71f687445ac658d03db607d572f627dc7ed9cce1a4.jpg",
-      "files": [
-        "Northern_Region_Map_1.0.0U"
-      ],
+      "files": ["Northern_Region_Map_1.0.0U"],
       "requires": [],
       "dlcs": [],
       "addedAt": "2026-11-26",
@@ -4648,15 +3915,9 @@
       "version": "1.62",
       "link": "https://truckymods.io/euro-truck-simulator-2/maps/kirovmapbus-285573",
       "image": "/img/combo-builder/4788e041451b82a0659ba0208917a2c537c834ac9a997d141c1ff00a67298d5f.jpg",
-      "files": [
-        "KirovBus"
-      ],
-      "requires": [
-        "kirovmap-17-free"
-      ],
-      "dlcs": [
-        "Coaches"
-      ],
+      "files": ["KirovBus"],
+      "requires": ["kirovmap-17-free"],
+      "dlcs": ["Coaches"],
       "addedAt": "2026-11-26",
       "shareIndex": 299
     },
@@ -4668,9 +3929,7 @@
       "version": "1.58",
       "link": "https://sharemods.com/xvgia5x2iqqs/KirovMap_17_FREE.scs.html",
       "image": "/img/combo-builder/9f2497db03eecef4c3e62e7a602ba22ccfb85ce83e3283a65b149ca2733af47b.jpg",
-      "files": [
-        "KirovMap_17_FREE"
-      ],
+      "files": ["KirovMap_17_FREE"],
       "requires": [],
       "dlcs": [],
       "addedAt": "2026-11-26",
@@ -4684,13 +3943,8 @@
       "version": "2.2",
       "link": "https://drive.google.com/file/d/1b2xe4ZABrtsnZkTljJjv1RaZAEmIQ2tI/view?usp=drive_link",
       "image": "/img/combo-builder/3c541d52da28e055b49995972ccd4b40544b76c2564078e91653ec7e4ef8199b.jpg",
-      "files": [
-        "RTC RusMap RC v.2.2 unof"
-      ],
-      "requires": [
-        "rtc-v-3-1",
-        "rusmap-def-v2-55-unofficial"
-      ],
+      "files": ["RTC RusMap RC v.2.2 unof"],
+      "requires": ["rtc-v-3-1", "rusmap-def-v2-55-unofficial"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 301
@@ -4706,16 +3960,9 @@
       "addedAt": "2026-11-26",
       "updatedAt": "2026-11-27",
       "paid": false,
-      "files": [
-        "QS_Ukraine_Expansion_ProMods_ROEX_Coaches_Fix"
-      ],
-      "requires": [
-        "ukrexp-roex-rc",
-        "cnx-pm-eu-v284-rm-v259-roex-v53"
-      ],
-      "dlcs": [
-        "Coaches"
-      ],
+      "files": ["QS_Ukraine_Expansion_ProMods_ROEX_Coaches_Fix"],
+      "requires": ["ukrexp-roex-rc", "cnx-pm-eu-v284-rm-v259-roex-v53"],
+      "dlcs": ["Coaches"],
       "shareIndex": 419
     },
     {
@@ -4726,19 +3973,12 @@
       "version": "1.4",
       "link": "https://drive.google.com/file/d/1oHpdqc-zBTjqZHctwkCCZgOAIUEK9rh1/view?usp=drive_link",
       "image": "/img/combo-builder/9d788a756160a09d1dd9185ba59670006cfe98c1962ee40ec40f6be0cb9f38a3.jpg",
-      "files": [
-        "ukrexp - ROEX RC"
-      ],
-      "requires": [
-        "ukraine-expansion-v0-13"
-      ],
+      "files": ["ukrexp - ROEX RC"],
+      "requires": ["ukraine-expansion-v0-13"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 303,
-      "requiresAny": [
-        "roex54core",
-        "roex-54-free"
-      ]
+      "requiresAny": ["roex54core", "roex-54-free"]
     },
     {
       "id": "qs-pm-rusmap-roex-donbass-rc",
@@ -4751,9 +3991,7 @@
       "addedAt": "2026-11-26",
       "updatedAt": "2026-11-27",
       "paid": false,
-      "files": [
-        "QS_PM_RusMap_ROEX_Donbass_RC"
-      ],
+      "files": ["QS_PM_RusMap_ROEX_Donbass_RC"],
       "requires": [
         "cnx-pm-eu-v284-rm-v259-roex-v53",
         "rusmap-def-v2-55-unofficial",
@@ -4773,20 +4011,12 @@
       "version": "1.61.1",
       "link": "https://soramods.pl/mods.html?mod=ProMods+RusMap+Roextended+Connector+(ProMods+priority+version)",
       "image": "/img/combo-builder/ad77b2126c46d6c432648e15a23c022f204054ead6d921b355ce6cd2f1c3ebd9.jpg",
-      "files": [
-        "cnx-pm-eu-v284-rm-v259-roex-v53"
-      ],
-      "requires": [
-        "promods-eu-def-v285",
-        "rusmap-def-v2-55-unofficial"
-      ],
+      "files": ["cnx-pm-eu-v284-rm-v259-roex-v53"],
+      "requires": ["promods-eu-def-v285", "rusmap-def-v2-55-unofficial"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 305,
-      "requiresAny": [
-        "roex54core",
-        "roex-54-free"
-      ]
+      "requiresAny": ["roex54core", "roex-54-free"]
     },
     {
       "id": "qs-promods-rusmap-coaches-tourist-fix",
@@ -4796,16 +4026,9 @@
       "version": "1.2",
       "link": "https://sharemods.com/1s0x092lnlys/QS_ProMods_RusMap_Coaches_Tourist_Fix.scs.html",
       "image": "/img/combo-builder/f388e3c81a46bdd5cc00aed8cf62aafce584ab4133cd858579924fb1af202bc3.jpg",
-      "files": [
-        "QS_ProMods_RusMap_Coaches_Tourist_Fix"
-      ],
-      "requires": [
-        "promods-eu-def-v285",
-        "rusmap-def-v2-55-unofficial"
-      ],
-      "dlcs": [
-        "Coaches"
-      ],
+      "files": ["QS_ProMods_RusMap_Coaches_Tourist_Fix"],
+      "requires": ["promods-eu-def-v285", "rusmap-def-v2-55-unofficial"],
+      "dlcs": ["Coaches"],
       "addedAt": "2026-11-26",
       "shareIndex": 306
     },
@@ -4817,13 +4040,8 @@
       "version": "1.1",
       "link": "https://sharemods.com/un18fibymo2s/QS_Beyond_RusMap_Compatibility_Fix.scs.html",
       "image": "/img/combo-builder/077cd3b11c7d06a38bc5de3d79236f9541d86bde495f78a92d5223029b35e260.jpg",
-      "files": [
-        "QS_Beyond_RusMap_Compatibility_Fix"
-      ],
-      "requires": [
-        "beyond-by-terramaps-1",
-        "rusmap-def-v2-55-unofficial"
-      ],
+      "files": ["QS_Beyond_RusMap_Compatibility_Fix"],
+      "requires": ["beyond-by-terramaps-1", "rusmap-def-v2-55-unofficial"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 307
@@ -4854,14 +4072,8 @@
       "version": "1.6",
       "link": "https://sharemods.com/ln373n1kugqt/QS_Fix-RC_Egyptian-Libyan-Tunisa.scs.html",
       "image": "/img/combo-builder/fc452284cc128a4ffa3156aaccb45c32d61371b1196e7a7d714823da6da61a12.jpg",
-      "files": [
-        "QS_Fix-RC_Egyptian-Libyan-Tunisa"
-      ],
-      "requires": [
-        "egyptian-libyan-gateway-v1-6",
-        "bxprctunlyb156",
-        "promods-me-defmap-v285"
-      ],
+      "files": ["QS_Fix-RC_Egyptian-Libyan-Tunisa"],
+      "requires": ["egyptian-libyan-gateway-v1-6", "bxprctunlyb156", "promods-me-defmap-v285"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 309
@@ -4876,13 +4088,8 @@
       "version": "1.6",
       "addedAt": "2026-11-26",
       "paid": false,
-      "files": [
-        "Egyptian-Libyan_Gateway_v1.6"
-      ],
-      "requires": [
-        "promods-me-defmap-v285",
-        "beyond-by-terramaps-1"
-      ],
+      "files": ["Egyptian-Libyan_Gateway_v1.6"],
+      "requires": ["promods-me-defmap-v285", "beyond-by-terramaps-1"],
       "dlcs": [],
       "shareIndex": 405
     },
@@ -4894,12 +4101,8 @@
       "version": "1.4",
       "link": "https://sharemods.com/v8pyac3tc3na/QS_Maghreb_BXPTunisia_RC.scs.html",
       "image": "/img/combo-builder/bec98f04ae421b55a0351e95a442683abc393e47c4897e0548828ce73e7c0168.jpg",
-      "files": [
-        "QS_Maghreb_BXPTunisia_RC"
-      ],
-      "requires": [
-        "eurafrica-bxp-tunisia-rc"
-      ],
+      "files": ["QS_Maghreb_BXPTunisia_RC"],
+      "requires": ["eurafrica-bxp-tunisia-rc"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 312
@@ -4912,13 +4115,8 @@
       "version": "4.0-159",
       "link": "https://modsfire.com/4s2z0xS9yxY3T7q",
       "image": "/img/combo-builder/a52b1e90a0000294a8115d8f94e76a9c28b14d285c8cb01419d4c2bddb14e339.jpg",
-      "files": [
-        "Eurafrica - BXP Tunisia RC"
-      ],
-      "requires": [
-        "maghreb",
-        "bxpscstunisia162"
-      ],
+      "files": ["Eurafrica - BXP Tunisia RC"],
+      "requires": ["maghreb", "bxpscstunisia162"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 313
@@ -4931,14 +4129,8 @@
       "version": "1.4",
       "link": "https://sharemods.com/hisvtlnvb078/QS_North_Africa_Combo_Fix.scs.html",
       "image": "/img/combo-builder/6c40a90490db2e7d12dadea40b8b514f6587103750d3b3bf2b9ce42665b3560c.jpg",
-      "files": [
-        "QS_North_Africa_Combo_Fix"
-      ],
-      "requires": [
-        "maghreb",
-        "beyond-by-terramaps-1",
-        "promods-eu-def-v285"
-      ],
+      "files": ["QS_North_Africa_Combo_Fix"],
+      "requires": ["maghreb", "beyond-by-terramaps-1", "promods-eu-def-v285"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 314
@@ -4951,13 +4143,8 @@
       "version": "4.0",
       "link": "https://discord.gg/urVrukfVRE",
       "image": "/img/combo-builder/71ee6497f03aff0d0ce8c34482366a625e179632fe41bb8078e4fcf674d50d4e.jpg",
-      "files": [
-        "_Eurafrica_RC_Beyond"
-      ],
-      "requires": [
-        "maghreb",
-        "beyond-by-terramaps-1"
-      ],
+      "files": ["_Eurafrica_RC_Beyond"],
+      "requires": ["maghreb", "beyond-by-terramaps-1"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 315
@@ -4970,12 +4157,8 @@
       "version": "1.0",
       "link": "https://sharemods.com/5m9rxigxmeyn/QS_Maghreb_Gate_Fix.scs.html",
       "image": "/img/combo-builder/79b58f4d6a1ea87676772aabcf924346a0a1679414162674e959b37837bf0444.jpg",
-      "files": [
-        "QS_Maghreb_Gate_Fix"
-      ],
-      "requires": [
-        "maghreb"
-      ],
+      "files": ["QS_Maghreb_Gate_Fix"],
+      "requires": ["maghreb"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 316
@@ -4990,9 +4173,7 @@
       "version": "1.1",
       "addedAt": "2026-11-26",
       "paid": true,
-      "files": [
-        "Maghreb"
-      ],
+      "files": ["Maghreb"],
       "requires": [],
       "dlcs": [],
       "shareIndex": 394
@@ -5005,13 +4186,8 @@
       "version": "156",
       "link": "https://mods.to/BF6g69061ab046fba",
       "image": "/img/combo-builder/1bccc618a905c0a7aff2485c7b3240dab004d8576523c87e6a6366242f77d230.jpg",
-      "files": [
-        "BXPrcTunLyb156"
-      ],
-      "requires": [
-        "bxpscstunisia162",
-        "beyond-by-terramaps-1"
-      ],
+      "files": ["BXPrcTunLyb156"],
+      "requires": ["bxpscstunisia162", "beyond-by-terramaps-1"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 318
@@ -5024,9 +4200,7 @@
       "version": "BXP",
       "link": "https://mods.to/dPPI6af1d1faa7f9e",
       "image": "/img/combo-builder/6f429eadd2eae3dae68b15f5966e988471599bb2d5e40afff178b06b89022822.jpg",
-      "files": [
-        "BXPscsTunisia162"
-      ],
+      "files": ["BXPscsTunisia162"],
       "requires": [],
       "dlcs": [],
       "addedAt": "2026-11-26",
@@ -5040,16 +4214,9 @@
       "version": "1.1",
       "link": "https://sharemods.com/k78ngb2r23lm/QS_Ukraine_Expansion_ProMods_Coaches_Fix.scs.html",
       "image": "/img/combo-builder/78c1494aa07b3854295f805c590e9fc7e07645666d0b09e45ecad7aad6d3ce8d.jpg",
-      "files": [
-        "QS_Ukraine_Expansion_ProMods_Coaches_Fix"
-      ],
-      "requires": [
-        "ukraine-expansion-fix",
-        "promods-eu-def-v285"
-      ],
-      "dlcs": [
-        "Coaches"
-      ],
+      "files": ["QS_Ukraine_Expansion_ProMods_Coaches_Fix"],
+      "requires": ["ukraine-expansion-fix", "promods-eu-def-v285"],
+      "dlcs": ["Coaches"],
       "addedAt": "2026-11-26",
       "shareIndex": 320
     },
@@ -5061,12 +4228,8 @@
       "version": "1.7",
       "link": "https://soramods.pl/mods.html?mod=Ukraine+Expansion+FIX",
       "image": "/img/combo-builder/0d32901023b0ba6d63257e6610a2ab075a9dd64c136d789242372e3e7cbae074.jpg",
-      "files": [
-        "Ukraine Expansion FIX"
-      ],
-      "requires": [
-        "ukraine-expansion-v0-13"
-      ],
+      "files": ["Ukraine Expansion FIX"],
+      "requires": ["ukraine-expansion-v0-13"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 321
@@ -5079,12 +4242,8 @@
       "version": "0.13",
       "link": "https://drive.google.com/file/d/1AHhVXSpl1zepqnEIeK8_qCeuG_ozbdvt/view?usp=drive_link",
       "image": "/img/combo-builder/3a6d768b335093a6a03b5f2aef459eb09fa74075799993619e0d58b86dd72081.jpg",
-      "files": [
-        "Ukraine_Expansion_v0.13"
-      ],
-      "requires": [
-        "promods-eu-def-v285"
-      ],
+      "files": ["Ukraine_Expansion_v0.13"],
+      "requires": ["promods-eu-def-v285"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 322
@@ -5100,15 +4259,9 @@
       "addedAt": "2026-11-26",
       "updatedAt": "2026-11-27",
       "paid": false,
-      "files": [
-        "QS_Barcelona_EXP_Coaches_Fix"
-      ],
-      "requires": [
-        "pmbarcelonaexp"
-      ],
-      "dlcs": [
-        "Coaches"
-      ],
+      "files": ["QS_Barcelona_EXP_Coaches_Fix"],
+      "requires": ["pmbarcelonaexp"],
+      "dlcs": ["Coaches"],
       "shareIndex": 408
     },
     {
@@ -5119,12 +4272,8 @@
       "version": "2.3",
       "link": "https://modsfire.com/u9b1MZp1sl5RlZ0",
       "image": "/img/combo-builder/43d7f3003185420e90907d07f1ba02cde92fbd84b6d160465114148837dc7eb6.jpg",
-      "files": [
-        "PmBarcelonaExp"
-      ],
-      "requires": [
-        "promods-eu-def-v285"
-      ],
+      "files": ["PmBarcelonaExp"],
+      "requires": ["promods-eu-def-v285"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 324
@@ -5137,15 +4286,9 @@
       "version": "1.4",
       "link": "https://sharemods.com/lmwmod7vtova/QS_Iberia_RW_Fix.scs.html",
       "image": "/img/combo-builder/c2a87e01a637c25c337d9f58f8e0fbc3b14714c70ec16d503201c4461c0b3223.jpg",
-      "files": [
-        "QS_Iberia_RW_Fix"
-      ],
-      "requires": [
-        "promods-eu-285-ib-rw-162-v141"
-      ],
-      "dlcs": [
-        "Coaches"
-      ],
+      "files": ["QS_Iberia_RW_Fix"],
+      "requires": ["promods-eu-285-ib-rw-162-v141"],
+      "dlcs": ["Coaches"],
       "addedAt": "2026-11-26",
       "shareIndex": 325
     },
@@ -5157,12 +4300,8 @@
       "version": "1.41",
       "link": "https://truckymods.io/euro-truck-simulator-2/maps/wip-addon-promods-iberia-rework-v10-146-relase-date-14022023",
       "image": "/img/combo-builder/7f8fdc44b29d85af15ef9785b4f1a0b7274483e1bff2067958507094978e71c5.jpg",
-      "files": [
-        "promods_eu_285_ib_rw_162_v141"
-      ],
-      "requires": [
-        "promods-eu-def-v285"
-      ],
+      "files": ["promods_eu_285_ib_rw_162_v141"],
+      "requires": ["promods-eu-def-v285"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 326
@@ -5175,13 +4314,8 @@
       "version": "2.85",
       "link": "https://promods.net/setup.php?game=me",
       "image": "/img/combo-builder/71de51e66898de1b5be046a5f7e69f31684b144ce0d0cf0ad851551cdf511ea4.jpg",
-      "files": [
-        "promods-me-defmap-v285",
-        "promods-me-assets-v285"
-      ],
-      "requires": [
-        "promods-eu-def-v285"
-      ],
+      "files": ["promods-me-defmap-v285", "promods-me-assets-v285"],
+      "requires": ["promods-eu-def-v285"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 327
@@ -5194,12 +4328,8 @@
       "version": "1.0",
       "link": "https://sharemods.com/j1lgp1pdnl8g/QS_Abkhazia_Fix.scs.html",
       "image": "/img/combo-builder/b4daa3fa549e33a70675c3bc7f286f2c0365705828f6f3890a3717c8c972fce5.jpg",
-      "files": [
-        "QS_Abkhazia_Fix"
-      ],
-      "requires": [
-        "abkh-map-v-2-0"
-      ],
+      "files": ["QS_Abkhazia_Fix"],
+      "requires": ["abkh-map-v-2-0"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 328
@@ -5214,12 +4344,8 @@
       "version": "2.0",
       "addedAt": "2026-11-26",
       "paid": false,
-      "files": [
-        "Abkh Map v.2.0"
-      ],
-      "requires": [
-        "promods-eu-def-v285"
-      ],
+      "files": ["Abkh Map v.2.0"],
+      "requires": ["promods-eu-def-v285"],
       "dlcs": [],
       "shareIndex": 404
     },
@@ -5231,12 +4357,8 @@
       "version": "1.0",
       "link": "https://sharemods.com/i7390f4zqikv/QS_RTC_ProMods_Tbilisi_Travel_Fix.scs.html",
       "image": "/img/combo-builder/385ae06eb85404539fc1a2acc70a8ab240aba765fa5803946de572cf67f080f4.jpg",
-      "files": [
-        "QS_RTC_ProMods_Tbilisi_Travel_Fix"
-      ],
-      "requires": [
-        "rtc-prmds-rc-v-2-2"
-      ],
+      "files": ["QS_RTC_ProMods_Tbilisi_Travel_Fix"],
+      "requires": ["rtc-prmds-rc-v-2-2"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 330
@@ -5249,13 +4371,8 @@
       "version": "2.2",
       "link": "https://truckymods.io/euro-truck-simulator-2/maps/road-to-caucasus-promods-road-connector",
       "image": "/img/combo-builder/d0ee1f089ed2fcf121ac59a2f097c39b9f0835aa7e8f6cc41ab44f46ede52b3b.jpg",
-      "files": [
-        "RTC PRMDS RC v.2.2"
-      ],
-      "requires": [
-        "rtc-v-3-1",
-        "promods-eu-def-v285"
-      ],
+      "files": ["RTC PRMDS RC v.2.2"],
+      "requires": ["rtc-v-3-1", "promods-eu-def-v285"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 331
@@ -5302,12 +4419,8 @@
       "version": "1.0",
       "link": "https://sharemods.com/n97hwt5cmh79/QS_TGS_Beyond_RC_Fix.scs.html",
       "image": "/img/combo-builder/b5f458de610650457201ed50d3472a91e61e32bdeca272cc6a1b81c2f07f08c2.jpg",
-      "files": [
-        "QS_TGS_Beyond_RC_Fix"
-      ],
-      "requires": [
-        "gmc-pm-tgs-beyond-rc-unof"
-      ],
+      "files": ["QS_TGS_Beyond_RC_Fix"],
+      "requires": ["gmc-pm-tgs-beyond-rc-unof"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 333
@@ -5320,13 +4433,8 @@
       "version": "1.61-1.0.0 unof",
       "link": "https://drive.google.com/file/d/1HVpCq_BxGdkcAUMHIL2MzK859zIU4s_z/view?usp=drive_link",
       "image": "/img/combo-builder/49919d893c709363e33626e269901576f65e6fbc774f72224a1a78f880aa4ce3.jpg",
-      "files": [
-        "gmc.pm_tgs.beyond.rc.unof"
-      ],
-      "requires": [
-        "promods-tgs-defmap-v171",
-        "beyond-by-terramaps-1"
-      ],
+      "files": ["gmc.pm_tgs.beyond.rc.unof"],
+      "requires": ["promods-tgs-defmap-v171", "beyond-by-terramaps-1"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 334
@@ -5339,12 +4447,8 @@
       "version": "1.0",
       "link": "https://sharemods.com/df3zsf7h9q8w/QS_Trans_Siberian_Beyond_RC_Fix.scs.html",
       "image": "/img/combo-builder/cb1306ab292db5d6a9ff62635c41c2f2a0c200f814f08f87fd72da3a7b38a351.jpg",
-      "files": [
-        "QS_Trans_Siberian_Beyond_RC_Fix"
-      ],
-      "requires": [
-        "trans-siberia-beyond-rc"
-      ],
+      "files": ["QS_Trans_Siberian_Beyond_RC_Fix"],
+      "requires": ["trans-siberia-beyond-rc"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 335
@@ -5357,13 +4461,8 @@
       "version": "3.3",
       "link": "https://www.leobmods.net/mod?id=trans-siberian-truckway-beyond-rc",
       "image": "/img/combo-builder/91517d34b741e6a95fa728f46a9f20d0c767f7fb15ef5747782bc11ea317a6b0.jpg",
-      "files": [
-        "Trans-Siberia_Beyond_RC"
-      ],
-      "requires": [
-        "trans-siberian-truckway",
-        "beyond-by-terramaps-1"
-      ],
+      "files": ["Trans-Siberia_Beyond_RC"],
+      "requires": ["trans-siberian-truckway", "beyond-by-terramaps-1"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 336
@@ -5379,12 +4478,8 @@
       "addedAt": "2026-11-26",
       "updatedAt": "2026-11-27",
       "paid": false,
-      "files": [
-        "QS_FIX_SevenRiversMap_Beyond_Kazakhstan_RC"
-      ],
-      "requires": [
-        "seven-rivers-map-beyond-kazakhstan-rc"
-      ],
+      "files": ["QS_FIX_SevenRiversMap_Beyond_Kazakhstan_RC"],
+      "requires": ["seven-rivers-map-beyond-kazakhstan-rc"],
       "dlcs": [],
       "shareIndex": 412
     },
@@ -5396,9 +4491,7 @@
       "version": "1.0.1-1.0",
       "link": "https://modsfire.com/2msx714U1H1n8HS",
       "image": "/img/combo-builder/a179519036d51fe60f42f4e4b107c20d8cfc2ba6e6e8fb3dfc0bdf2ece4b5317.jpg",
-      "files": [
-        "Seven Rivers Map - Beyond - Kazakhstan RC"
-      ],
+      "files": ["Seven Rivers Map - Beyond - Kazakhstan RC"],
       "requires": [
         "ntrl71-seven-rivers-map",
         "beyond-by-terramaps-1",
@@ -5416,13 +4509,8 @@
       "version": "1.5",
       "link": "https://modsfire.com/8r0553lr2Bn7tik",
       "image": "/img/combo-builder/0ef40aacb064bcbacfedccd528d616608db3ab8fdba1d3b1c70bd1d19843035c.jpg",
-      "files": [
-        "Kazakhstan-BeyondRC"
-      ],
-      "requires": [
-        "republic-of-kazakhstan-fix",
-        "beyond-by-terramaps-1"
-      ],
+      "files": ["Kazakhstan-BeyondRC"],
+      "requires": ["republic-of-kazakhstan-fix", "beyond-by-terramaps-1"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 339
@@ -5435,9 +4523,7 @@
       "version": "1.0.3",
       "link": "https://truckymods.io/euro-truck-simulator-2/maps/seven-rivers-map-306309",
       "image": "/img/combo-builder/153772bf6aebba2b3f0fa244b81c2267bffbdbfaf2c6f31cc171293a7cadd0d9.jpg",
-      "files": [
-        "ntrl71_seven_rivers_map"
-      ],
+      "files": ["ntrl71_seven_rivers_map"],
       "requires": [],
       "dlcs": [],
       "addedAt": "2026-11-26",
@@ -5454,12 +4540,8 @@
       "addedAt": "2026-11-26",
       "updatedAt": "2026-11-27",
       "paid": false,
-      "files": [
-        "QS_Beyond_Company_Fix"
-      ],
-      "requires": [
-        "beyond-by-terramaps-1"
-      ],
+      "files": ["QS_Beyond_Company_Fix"],
+      "requires": ["beyond-by-terramaps-1"],
       "dlcs": [],
       "shareIndex": 410
     },
@@ -5494,12 +4576,8 @@
       "addedAt": "2026-11-26",
       "updatedAt": "2026-11-28",
       "paid": false,
-      "files": [
-        "QS_RTC_TGS_Traffic_Fix"
-      ],
-      "requires": [
-        "rtc-tgs-rc-v-2-3"
-      ],
+      "files": ["QS_RTC_TGS_Traffic_Fix"],
+      "requires": ["rtc-tgs-rc-v-2-3"],
       "dlcs": [],
       "shareIndex": 452
     },
@@ -5511,13 +4589,8 @@
       "version": "2.3",
       "link": "https://truckymods.io/euro-truck-simulator-2/maps/road-to-caucasus-promods-the-great-steppe-road-connector",
       "image": "/img/combo-builder/2b758084c5e89dcbe07554530d961bbdcf8827a72861593dc19f85aba2933ddb.jpg",
-      "files": [
-        "RTC TGS RC v.2.3"
-      ],
-      "requires": [
-        "rtc-v-3-1",
-        "promods-tgs-defmap-v171"
-      ],
+      "files": ["RTC TGS RC v.2.3"],
+      "requires": ["rtc-v-3-1", "promods-tgs-defmap-v171"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 344
@@ -5530,9 +4603,7 @@
       "version": "3.1",
       "link": "https://truckymods.io/euro-truck-simulator-2/maps/road-to-caucasus",
       "image": "/img/combo-builder/2e1400bc6adbe47631bb0b43b5d4a5772b49b58e7c174a891a50ce0f5129e77b.jpg",
-      "files": [
-        "RTC v.3.1"
-      ],
+      "files": ["RTC v.3.1"],
       "requires": [],
       "dlcs": [],
       "addedAt": "2026-11-26",
@@ -5546,12 +4617,8 @@
       "version": "1.1",
       "link": "https://sharemods.com/u0ozs8v3fhhd/QS_Donbass_SRMap_Compatibility_Fix.scs.html",
       "image": "/img/combo-builder/114851a1f028fcbdd07eceaf7e4a69a36728986cbcf94b13fa7616d41f19e7a4.jpg",
-      "files": [
-        "QS_Donbass_SRMap_Compatibility_Fix"
-      ],
-      "requires": [
-        "db-srfix-159u"
-      ],
+      "files": ["QS_Donbass_SRMap_Compatibility_Fix"],
+      "requires": ["db-srfix-159u"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 346
@@ -5566,13 +4633,8 @@
       "version": "1.59",
       "addedAt": "2026-11-26",
       "paid": false,
-      "files": [
-        "db_SRfix_159U"
-      ],
-      "requires": [
-        "donbassmap-159",
-        "srmod-v13-1"
-      ],
+      "files": ["db_SRfix_159U"],
+      "requires": ["donbassmap-159", "srmod-v13-1"],
       "dlcs": [],
       "shareIndex": 401
     },
@@ -5584,19 +4646,12 @@
       "version": "1.62",
       "link": "https://sharemods.com/i280ory5dtgu/ROEX54SR131.scs.html",
       "image": "/img/combo-builder/801949c4cac04574fb9c4a80e7aeb467e54d9105e085f91b082f88c5cf4c1a9c.jpg",
-      "files": [
-        "ROEX54SR131"
-      ],
-      "requires": [
-        "srmod-v13-1"
-      ],
+      "files": ["ROEX54SR131"],
+      "requires": ["srmod-v13-1"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 348,
-      "requiresAny": [
-        "roex54core",
-        "roex-54-free"
-      ]
+      "requiresAny": ["roex54core", "roex-54-free"]
     },
     {
       "id": "qs-donbass-roex-rc",
@@ -5606,19 +4661,12 @@
       "version": "1.14",
       "link": "https://sharemods.com/zc4lyi8cv3k9/QS_Donbass_ROEX_RC.scs.html",
       "image": "/img/combo-builder/ee0bdc7cda10cbbc18da0f09d6b1bad692bf3fcab8469637acf72aed3196d690.jpg",
-      "files": [
-        "QS_Donbass_ROEX_RC"
-      ],
-      "requires": [
-        "donbassmap-159"
-      ],
+      "files": ["QS_Donbass_ROEX_RC"],
+      "requires": ["donbassmap-159"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 349,
-      "requiresAny": [
-        "roex54core",
-        "roex-54-free"
-      ]
+      "requiresAny": ["roex54core", "roex-54-free"]
     },
     {
       "id": "roex54core",
@@ -5630,13 +4678,7 @@
       "version": "5.4",
       "addedAt": "2026-11-26",
       "paid": true,
-      "files": [
-        "ROEX54core",
-        "ROEX54main1",
-        "ROEX54main2",
-        "ROEX54main3",
-        "ROEX54main4"
-      ],
+      "files": ["ROEX54core", "ROEX54main1", "ROEX54main2", "ROEX54main3", "ROEX54main4"],
       "requires": [],
       "dlcs": [],
       "shareIndex": 395,
@@ -5655,15 +4697,9 @@
       "addedAt": "2026-11-26",
       "updatedAt": "2026-11-27",
       "paid": false,
-      "files": [
-        "QS_Trans_Siberian_Altai_Coaches_Fix"
-      ],
-      "requires": [
-        "trans-siberia-altai-map-rc"
-      ],
-      "dlcs": [
-        "Coaches"
-      ],
+      "files": ["QS_Trans_Siberian_Altai_Coaches_Fix"],
+      "requires": ["trans-siberia-altai-map-rc"],
+      "dlcs": ["Coaches"],
       "shareIndex": 417
     },
     {
@@ -5676,13 +4712,8 @@
       "version": "3.3",
       "addedAt": "2026-11-26",
       "paid": false,
-      "files": [
-        "Trans-Siberia_Altai_Map_RC"
-      ],
-      "requires": [
-        "trans-siberian-truckway",
-        "altai-map-1-7-3"
-      ],
+      "files": ["Trans-Siberia_Altai_Map_RC"],
+      "requires": ["trans-siberian-truckway", "altai-map-1-7-3"],
       "dlcs": [],
       "shareIndex": 400
     },
@@ -5694,15 +4725,9 @@
       "version": "1.0",
       "link": "https://sharemods.com/tq1j585hn368/QS_Trans_Siberian_Amur_Coaches_Fix.scs.html",
       "image": "/img/combo-builder/561e3686dc33557b2cb891049d1d2e9e2b93573f0f29acbaf248ed1bb9d6fcf7.jpg",
-      "files": [
-        "QS_Trans_Siberian_Amur_Coaches_Fix"
-      ],
-      "requires": [
-        "trans-siberia-amur-map-rc"
-      ],
-      "dlcs": [
-        "Coaches"
-      ],
+      "files": ["QS_Trans_Siberian_Amur_Coaches_Fix"],
+      "requires": ["trans-siberia-amur-map-rc"],
+      "dlcs": ["Coaches"],
       "addedAt": "2026-11-26",
       "shareIndex": 353
     },
@@ -5714,13 +4739,8 @@
       "version": "3.4",
       "link": "https://www.leobmods.net/mod?id=trans-siberian-truckway-amur-map-rc",
       "image": "/img/combo-builder/91517d34b741e6a95fa728f46a9f20d0c767f7fb15ef5747782bc11ea317a6b0.jpg",
-      "files": [
-        "Trans-Siberia Amur Map RC"
-      ],
-      "requires": [
-        "trans-siberian-truckway",
-        "amurmap102b"
-      ],
+      "files": ["Trans-Siberia Amur Map RC"],
+      "requires": ["trans-siberian-truckway", "amurmap102b"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 354
@@ -5733,9 +4753,7 @@
       "version": "1.0.2.b",
       "link": "https://sharemods.com/6if3crwb2zeh/amurmap102b.scs.html",
       "image": "/img/combo-builder/25d5fa4232d45dd171453db0056c8e690520ae79dae170216f176cf1b178f6a8.jpg",
-      "files": [
-        "amurmap102b"
-      ],
+      "files": ["amurmap102b"],
       "requires": [],
       "dlcs": [],
       "addedAt": "2026-11-26",
@@ -5749,15 +4767,9 @@
       "version": "1.0",
       "link": "https://sharemods.com/98n0lepm1bp6/QS_Trans_Siberian_SibirMap_Coaches_Fix.scs.html",
       "image": "/img/combo-builder/310a217ac339c15ef18f5ad5869d1241fc856b9a1ee0af0080ed3704833bcf22.jpg",
-      "files": [
-        "QS_Trans_Siberian_SibirMap_Coaches_Fix"
-      ],
-      "requires": [
-        "trans-siberia-sibirmap-rc"
-      ],
-      "dlcs": [
-        "Coaches"
-      ],
+      "files": ["QS_Trans_Siberian_SibirMap_Coaches_Fix"],
+      "requires": ["trans-siberia-sibirmap-rc"],
+      "dlcs": ["Coaches"],
       "addedAt": "2026-11-26",
       "shareIndex": 356
     },
@@ -5771,16 +4783,9 @@
       "version": "3.5",
       "addedAt": "2026-11-26",
       "paid": false,
-      "files": [
-        "Trans-Siberia SibirMap RC"
-      ],
-      "requires": [
-        "trans-siberian-truckway"
-      ],
-      "requiresAny": [
-        "sibirmap2132sv-for162",
-        "sibirmap2132fv-for162"
-      ],
+      "files": ["Trans-Siberia SibirMap RC"],
+      "requires": ["trans-siberian-truckway"],
+      "requiresAny": ["sibirmap2132sv-for162", "sibirmap2132fv-for162"],
       "dlcs": [],
       "shareIndex": 473
     },
@@ -5795,12 +4800,8 @@
       "addedAt": "2026-11-26",
       "updatedAt": "2026-11-27",
       "paid": false,
-      "files": [
-        "QS_Trans_Siberian_Truckway_Fix"
-      ],
-      "requires": [
-        "trans-siberian-truckway"
-      ],
+      "files": ["QS_Trans_Siberian_Truckway_Fix"],
+      "requires": ["trans-siberian-truckway"],
       "dlcs": [],
       "shareIndex": 418
     },
@@ -5812,9 +4813,7 @@
       "version": "3.5",
       "link": "https://www.leobmods.net/mod?id=trans-siberian-truckway",
       "image": "/img/combo-builder/91517d34b741e6a95fa728f46a9f20d0c767f7fb15ef5747782bc11ea317a6b0.jpg",
-      "files": [
-        "Trans-Siberian Truckway"
-      ],
+      "files": ["Trans-Siberian Truckway"],
       "requires": [],
       "dlcs": [],
       "addedAt": "2026-11-26",
@@ -5828,16 +4827,9 @@
       "version": "1.1",
       "link": "https://sharemods.com/kx4zooy9xuja/QS_VolgaMap_TGS_Coaches_Fix.scs.html",
       "image": "/img/combo-builder/dc20e7a0d174b0ec340b433231f7b0d8e63af5a270ca7457375581282a33d11a.jpg",
-      "files": [
-        "QS_VolgaMap_TGS_Coaches_Fix"
-      ],
-      "requires": [
-        "volgamap-pmtgs-rc",
-        "volgabusstops"
-      ],
-      "dlcs": [
-        "Coaches"
-      ],
+      "files": ["QS_VolgaMap_TGS_Coaches_Fix"],
+      "requires": ["volgamap-pmtgs-rc", "volgabusstops"],
+      "dlcs": ["Coaches"],
       "addedAt": "2026-11-26",
       "shareIndex": 360
     },
@@ -5849,13 +4841,8 @@
       "version": "1.6",
       "link": "https://modsfire.com/lO6u4rBaaK19VEb",
       "image": "/img/combo-builder/e623321a4343fc4c8cb371882943577c9bf047c882c01dd961835579bef98dd9.jpg",
-      "files": [
-        "VolgaMap-PmTGS-RC"
-      ],
-      "requires": [
-        "volgamap-1-5-3",
-        "promods-tgs-defmap-v171"
-      ],
+      "files": ["VolgaMap-PmTGS-RC"],
+      "requires": ["volgamap-1-5-3", "promods-tgs-defmap-v171"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 361
@@ -5868,12 +4855,8 @@
       "version": "1.0",
       "link": "https://sharemods.com/ro7fncj94u8l/QS_Kazakhstan_TGS_RC_Fix.scs.html",
       "image": "/img/combo-builder/5a2dd929f94474d022b7ee06c6e3bf77692629593c8fe48a1c0d1c077fc1f9e4.jpg",
-      "files": [
-        "QS_Kazakhstan_TGS_RC_Fix"
-      ],
-      "requires": [
-        "kazakhstantgsrc"
-      ],
+      "files": ["QS_Kazakhstan_TGS_RC_Fix"],
+      "requires": ["kazakhstantgsrc"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 362
@@ -5886,13 +4869,8 @@
       "version": "0.8",
       "link": "https://modsfire.com/j25Sv4N18EGZ0RW",
       "image": "/img/combo-builder/1646afedd585cc764400585a4353d3eb9ee17448ca59f3811d952059b1134d3b.jpg",
-      "files": [
-        "KazakhstanTgsRC"
-      ],
-      "requires": [
-        "promods-tgs-defmap-v171",
-        "republic-of-kazakhstan-fix"
-      ],
+      "files": ["KazakhstanTgsRC"],
+      "requires": ["promods-tgs-defmap-v171", "republic-of-kazakhstan-fix"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 363
@@ -5905,15 +4883,9 @@
       "version": "1.0",
       "link": "https://sharemods.com/8n5zcq7hq3aj/QS_Kazakhstan_SibirMap_RC_Fix.scs.html",
       "image": "/img/combo-builder/09b3de98c1ec1dc4209519fe22e8bab76d7a2472b076167649db5c1f4694cef5.jpg",
-      "files": [
-        "QS_Kazakhstan_SibirMap_RC_Fix"
-      ],
-      "requires": [
-        "kazakhstan-sibirrc"
-      ],
-      "dlcs": [
-        "Coaches"
-      ],
+      "files": ["QS_Kazakhstan_SibirMap_RC_Fix"],
+      "requires": ["kazakhstan-sibirrc"],
+      "dlcs": ["Coaches"],
       "addedAt": "2026-11-26",
       "shareIndex": 364
     },
@@ -5925,13 +4897,8 @@
       "version": "1.6",
       "link": "https://modsfire.com/V8WqmOh8a9JR2QE",
       "image": "/img/combo-builder/ed9cf76bd24c8258bb90c6b06d73a75b48e945d8fecda73020b3df1ebca82245.jpg",
-      "files": [
-        "Kazakhstan-SibirRC"
-      ],
-      "requires": [
-        "republic-of-kazakhstan-fix",
-        "sibirmap2132fv-for162"
-      ],
+      "files": ["Kazakhstan-SibirRC"],
+      "requires": ["republic-of-kazakhstan-fix", "sibirmap2132fv-for162"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 365
@@ -5946,15 +4913,9 @@
       "version": "1.62",
       "addedAt": "2026-11-26",
       "paid": false,
-      "files": [
-        "VolgaBusStops"
-      ],
-      "requires": [
-        "volgamap-1-5-3"
-      ],
-      "dlcs": [
-        "Coaches"
-      ],
+      "files": ["VolgaBusStops"],
+      "requires": ["volgamap-1-5-3"],
+      "dlcs": ["Coaches"],
       "shareIndex": 403
     },
     {
@@ -5965,9 +4926,7 @@
       "version": "1.5.3",
       "link": "https://sharemods.com/t6apnjzlg9fb/VolgaMap_1_5_3.scs.html",
       "image": "/img/combo-builder/ef85363366d4adc16e87b44c92fb9bca5e24a59aec4a579c4bf458f622e95248.jpg",
-      "files": [
-        "VolgaMap_1_5_3"
-      ],
+      "files": ["VolgaMap_1_5_3"],
       "requires": [],
       "dlcs": [],
       "addedAt": "2026-11-26",
@@ -5984,14 +4943,9 @@
       "addedAt": "2026-11-26",
       "updatedAt": "2026-11-28",
       "paid": false,
-      "files": [
-        "QS_SibirMap_Fix"
-      ],
+      "files": ["QS_SibirMap_Fix"],
       "requires": [],
-      "requiresAny": [
-        "sibirmap2132sv-for162",
-        "sibirmap2132fv-for162"
-      ],
+      "requiresAny": ["sibirmap2132sv-for162", "sibirmap2132fv-for162"],
       "dlcs": [],
       "shareIndex": 475
     },
@@ -6003,9 +4957,7 @@
       "version": "2.13.2 FV",
       "link": "https://modsfire.com/PUl1L2MPAt9TC7h",
       "image": "/img/combo-builder/3271421087e5462b91131fcc5b66f431d34ce176b7e90e5017583b23945da3f9.jpg",
-      "files": [
-        "sibirmap2132fv_for162"
-      ],
+      "files": ["sibirmap2132fv_for162"],
       "requires": [],
       "dlcs": [],
       "addedAt": "2026-11-26",
@@ -6024,12 +4976,8 @@
       "addedAt": "2026-11-26",
       "updatedAt": "2026-11-28",
       "paid": false,
-      "files": [
-        "QS_The_Great_Steppe_Fix"
-      ],
-      "requires": [
-        "promods-tgs-defmap-v171"
-      ],
+      "files": ["QS_The_Great_Steppe_Fix"],
+      "requires": ["promods-tgs-defmap-v171"],
       "dlcs": [],
       "shareIndex": 455
     },
@@ -6041,10 +4989,7 @@
       "version": "1.7.1",
       "link": "https://promods.net/setup.php?game=tgs",
       "image": "/img/combo-builder/0e4aaa0d561db01453368001a911c921ca4dc78bb0ef7a1ac341b79c7a1b8665.jpg",
-      "files": [
-        "promods-tgs-defmap-v171",
-        "promods-tgs-assets-v171"
-      ],
+      "files": ["promods-tgs-defmap-v171", "promods-tgs-assets-v171"],
       "requires": [],
       "dlcs": [],
       "addedAt": "2026-11-26",
@@ -6061,12 +5006,8 @@
       "addedAt": "2026-11-26",
       "updatedAt": "2026-11-28",
       "paid": false,
-      "files": [
-        "QS_Donbass_Fix"
-      ],
-      "requires": [
-        "donbassmap-159"
-      ],
+      "files": ["QS_Donbass_Fix"],
+      "requires": ["donbassmap-159"],
       "dlcs": [],
       "shareIndex": 449
     },
@@ -6078,10 +5019,7 @@
       "version": "1.59",
       "link": "https://truckymods.io/euro-truck-simulator-2/maps/donbass-map-461295",
       "image": "/img/combo-builder/fff59e90b68ef342dc1e965c8453d05bebe66172b4b36e95040d968f52644627.jpg",
-      "files": [
-        "donbassmap_159",
-        "db_model159"
-      ],
+      "files": ["donbassmap_159", "db_model159"],
       "requires": [],
       "dlcs": [],
       "addedAt": "2026-11-26",
@@ -6098,12 +5036,8 @@
       "addedAt": "2026-11-26",
       "updatedAt": "2026-11-28",
       "paid": false,
-      "files": [
-        "QS_SRMap_Fix"
-      ],
-      "requires": [
-        "srmod-v13-1"
-      ],
+      "files": ["QS_SRMap_Fix"],
+      "requires": ["srmod-v13-1"],
       "dlcs": [],
       "shareIndex": 454
     },
@@ -6115,9 +5049,7 @@
       "version": "13.1",
       "link": "https://modsfire.com/6Hd64rb873NhhlF",
       "image": "/img/combo-builder/9e25409d627d50400ebbce84e5a739a207b800e394649fd47f3e4a26de482152.jpg",
-      "files": [
-        "SRMod_v13_1"
-      ],
+      "files": ["SRMod_v13_1"],
       "requires": [],
       "dlcs": [],
       "addedAt": "2026-11-26",
@@ -6131,12 +5063,8 @@
       "version": "1.1",
       "link": "https://sharemods.com/y66z20mu0r76/QS_Kazakhstan_Altai_RC_Fix.scs.html",
       "image": "/img/combo-builder/2e9910fb145b673af25019364ac6744ff91e3e9b60d81bc2049a64d3af005c65.jpg",
-      "files": [
-        "QS_Kazakhstan_Altai_RC_Fix"
-      ],
-      "requires": [
-        "kazakhstanaltairc"
-      ],
+      "files": ["QS_Kazakhstan_Altai_RC_Fix"],
+      "requires": ["kazakhstanaltairc"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 376
@@ -6149,13 +5077,8 @@
       "version": "1.1",
       "link": "https://modsfire.com/hIN80QYU2pfmnJc",
       "image": "/img/combo-builder/b8456023f1edf4faec386bb786f7568b13f35649a813b65d260d070a689da9e8.jpg",
-      "files": [
-        "KazakhstanAltaiRC"
-      ],
-      "requires": [
-        "republic-of-kazakhstan-fix",
-        "altai-map-1-7-3"
-      ],
+      "files": ["KazakhstanAltaiRC"],
+      "requires": ["republic-of-kazakhstan-fix", "altai-map-1-7-3"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 377
@@ -6171,12 +5094,8 @@
       "addedAt": "2026-11-26",
       "updatedAt": "2026-11-27",
       "paid": false,
-      "files": [
-        "QS_Altai_Fix"
-      ],
-      "requires": [
-        "altai-map-1-7-3"
-      ],
+      "files": ["QS_Altai_Fix"],
+      "requires": ["altai-map-1-7-3"],
       "dlcs": [],
       "shareIndex": 407
     },
@@ -6188,9 +5107,7 @@
       "version": "1.7.3",
       "link": "https://sharemods.com/mx3nvhph35bx/Altai_Map_1.7.3.scs.html",
       "image": "/img/combo-builder/d802efdc64dd49c2dcd6eba8f468db556179e95e78c2935bc53054850d52a6c6.jpg",
-      "files": [
-        "Altai_Map 1.7.3"
-      ],
+      "files": ["Altai_Map 1.7.3"],
       "requires": [],
       "dlcs": [],
       "addedAt": "2026-11-26",
@@ -6206,12 +5123,8 @@
       "version": "1.7",
       "addedAt": "2026-11-26",
       "paid": false,
-      "files": [
-        "QS_Fix_Republic_of_Kazakhstan_FIX"
-      ],
-      "requires": [
-        "republic-of-kazakhstan-fix"
-      ],
+      "files": ["QS_Fix_Republic_of_Kazakhstan_FIX"],
+      "requires": ["republic-of-kazakhstan-fix"],
       "dlcs": [],
       "shareIndex": 447
     },
@@ -6223,12 +5136,8 @@
       "version": "1.9",
       "link": "https://soramods.pl/mods/?mod=Republic+of+Kazakhstan+FIX",
       "image": "/img/combo-builder/05ea786ef8cbad2baa1d1aaba6c9a486ec5166a0d14a3ec1d3c7f8803c7ff33d.jpg",
-      "files": [
-        "Republic of Kazakhstan FIX"
-      ],
-      "requires": [
-        "kaz-def"
-      ],
+      "files": ["Republic of Kazakhstan FIX"],
+      "requires": ["kaz-def"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 381
@@ -6240,10 +5149,7 @@
       "description": "Добавляет города и дороги Казахстана. В комплект входят определения и модели.",
       "link": "https://sharemods.com/gmrogvge2nby/Map_of_the_Republic_of_Kazakhstan_v_0.8.7z.html",
       "image": "/img/combo-builder/3efaec865f507d8d744141daca492b041fd74e98dfe2d6218c7798c49dba2e60.jpg",
-      "files": [
-        "kaz def",
-        "kaz model"
-      ],
+      "files": ["kaz def", "kaz model"],
       "requires": [],
       "dlcs": [],
       "addedAt": "2026-11-26",
@@ -6257,13 +5163,9 @@
       "version": "1.1",
       "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=3838583969",
       "image": "/img/combo-builder/0c188f04a07f5f83183aa9ee1719d45c44571134edaffa0915f30ae855806744.jpg",
-      "files": [
-        "Real Coaches Companies HD Plus Custom Parts"
-      ],
+      "files": ["Real Coaches Companies HD Plus Custom Parts"],
       "requires": [],
-      "dlcs": [
-        "Coaches"
-      ],
+      "dlcs": ["Coaches"],
       "addedAt": "2026-11-26",
       "shareIndex": 383
     },
@@ -6275,13 +5177,9 @@
       "version": "1.9",
       "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=3839694823",
       "image": "/img/combo-builder/2cc010cb10d3ba0ff1158da268a488aeda4799d6cedde13387d5a90364b20a7a.jpg",
-      "files": [
-        "Full Bus Passengers - Coaches Realism"
-      ],
+      "files": ["Full Bus Passengers - Coaches Realism"],
       "requires": [],
-      "dlcs": [
-        "Coaches"
-      ],
+      "dlcs": ["Coaches"],
       "addedAt": "2026-11-26",
       "shareIndex": 384
     },
@@ -6293,9 +5191,7 @@
       "version": "2.04.15.",
       "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=2933731468",
       "image": "/img/combo-builder/524bd40e74f0c265bf449ac5ebfdd5cd2c91bd8e1b2c055a3fe0cdee4180fa0f.jpg",
-      "files": [
-        "Real companies & gas stations"
-      ],
+      "files": ["Real companies & gas stations"],
       "requires": [],
       "dlcs": [],
       "addedAt": "2026-11-26",
@@ -6313,12 +5209,7 @@
       "paid": false,
       "family": "roex",
       "variant": "free",
-      "files": [
-        "54RXF1",
-        "54RXF2",
-        "54RXF3",
-        "54RXF4"
-      ],
+      "files": ["54RXF1", "54RXF2", "54RXF3", "54RXF4"],
       "requires": [],
       "dlcs": [],
       "shareIndex": 396
@@ -6332,13 +5223,8 @@
       "version": "3.6",
       "addedAt": "2026-11-27",
       "paid": false,
-      "files": [
-        "Trans-Siberia Project Russia RC"
-      ],
-      "requires": [
-        "projectrussia",
-        "trans-siberian-truckway"
-      ],
+      "files": ["Trans-Siberia Project Russia RC"],
+      "requires": ["projectrussia", "trans-siberian-truckway"],
       "dlcs": [],
       "shareIndex": 422
     },
@@ -6351,12 +5237,8 @@
       "version": "1.62",
       "addedAt": "2026-11-27",
       "paid": false,
-      "files": [
-        "Ivalo Garage 1.62"
-      ],
-      "requires": [
-        "promods-eu-def-v285"
-      ],
+      "files": ["Ivalo Garage 1.62"],
+      "requires": ["promods-eu-def-v285"],
       "dlcs": [],
       "shareIndex": 421
     },
@@ -6369,13 +5251,8 @@
       "version": "1.62-Unof",
       "addedAt": "2026-11-27",
       "paid": false,
-      "files": [
-        "gmc.red_sea_map.beyond_pmme_rc.beyond_pm_rc_fix"
-      ],
-      "requires": [
-        "promods-me-defmap-v285",
-        "beyond-by-terramaps-1"
-      ],
+      "files": ["gmc.red_sea_map.beyond_pmme_rc.beyond_pm_rc_fix"],
+      "requires": ["promods-me-defmap-v285", "beyond-by-terramaps-1"],
       "dlcs": [],
       "shareIndex": 423
     },
@@ -6388,12 +5265,8 @@
       "version": "1.0",
       "addedAt": "2026-11-28",
       "paid": false,
-      "files": [
-        "QS_BXP_Tunisia_Libya_RC_Fix"
-      ],
-      "requires": [
-        "bxprctunlyb156"
-      ],
+      "files": ["QS_BXP_Tunisia_Libya_RC_Fix"],
+      "requires": ["bxprctunlyb156"],
       "dlcs": [],
       "shareIndex": 439
     },
@@ -6407,12 +5280,8 @@
       "addedAt": "2026-11-28",
       "updatedAt": "2026-11-28",
       "paid": false,
-      "files": [
-        "QS_Chernozemye_Fix"
-      ],
-      "requires": [
-        "project-chernozemye-2-1-3"
-      ],
+      "files": ["QS_Chernozemye_Fix"],
+      "requires": ["project-chernozemye-2-1-3"],
       "dlcs": [],
       "shareIndex": 448
     },
@@ -6425,12 +5294,8 @@
       "version": "1.1",
       "addedAt": "2026-11-28",
       "paid": false,
-      "files": [
-        "QS_Egyptian_Libyan_Gateway_Service_Fix"
-      ],
-      "requires": [
-        "egyptian-libyan-gateway-v1-6"
-      ],
+      "files": ["QS_Egyptian_Libyan_Gateway_Service_Fix"],
+      "requires": ["egyptian-libyan-gateway-v1-6"],
       "dlcs": [],
       "shareIndex": 433
     },
@@ -6444,13 +5309,8 @@
       "addedAt": "2026-11-28",
       "updatedAt": "2026-11-28",
       "paid": false,
-      "files": [
-        "QS_M12_Saratov_Signs_Fix"
-      ],
-      "requires": [
-        "projectsaratov113",
-        "m12-vostok-v-3-0"
-      ],
+      "files": ["QS_M12_Saratov_Signs_Fix"],
+      "requires": ["projectsaratov113", "m12-vostok-v-3-0"],
       "dlcs": [],
       "shareIndex": 450
     },
@@ -6463,12 +5323,8 @@
       "version": "1.1",
       "addedAt": "2026-11-28",
       "paid": false,
-      "files": [
-        "QS_Red_Sea_Beyond_PMME_Company_Fix"
-      ],
-      "requires": [
-        "gmc-red-sea-map-beyond-pmme-rc-beyond-pm-rc-fix"
-      ],
+      "files": ["QS_Red_Sea_Beyond_PMME_Company_Fix"],
+      "requires": ["gmc-red-sea-map-beyond-pmme-rc-beyond-pm-rc-fix"],
       "dlcs": [],
       "shareIndex": 428
     },
@@ -6481,12 +5337,8 @@
       "version": "1.0",
       "addedAt": "2026-11-28",
       "paid": false,
-      "files": [
-        "QS_Ural_Map_Fix"
-      ],
-      "requires": [
-        "uralmap-18"
-      ],
+      "files": ["QS_Ural_Map_Fix"],
+      "requires": ["uralmap-18"],
       "dlcs": [],
       "shareIndex": 429
     },
@@ -6499,12 +5351,8 @@
       "version": "1.0",
       "addedAt": "2026-11-28",
       "paid": false,
-      "files": [
-        "QS_Trans_Siberian_ProjectRussia_RC_Fix"
-      ],
-      "requires": [
-        "trans-siberia-project-russia-rc"
-      ],
+      "files": ["QS_Trans_Siberian_ProjectRussia_RC_Fix"],
+      "requires": ["trans-siberia-project-russia-rc"],
       "dlcs": [],
       "shareIndex": 436
     },
@@ -6517,12 +5365,8 @@
       "version": "1.1",
       "addedAt": "2026-11-28",
       "paid": false,
-      "files": [
-        "QS_Ural_RFEX_RC_Fix"
-      ],
-      "requires": [
-        "rxx-ural-mrm-rc"
-      ],
+      "files": ["QS_Ural_RFEX_RC_Fix"],
+      "requires": ["rxx-ural-mrm-rc"],
       "dlcs": [],
       "shareIndex": 441
     },
@@ -6535,17 +5379,9 @@
       "version": "1.2",
       "addedAt": "2026-11-28",
       "paid": false,
-      "files": [
-        "Project Chernozemye - DonbassMap Official RC"
-      ],
-      "requires": [
-        "project-chernozemye-2-1-3",
-        "donbassmap-159"
-      ],
-      "disabledByMaps": [
-        "roex-54-free",
-        "roex54core"
-      ],
+      "files": ["Project Chernozemye - DonbassMap Official RC"],
+      "requires": ["project-chernozemye-2-1-3", "donbassmap-159"],
+      "disabledByMaps": ["roex-54-free", "roex54core"],
       "dlcs": [],
       "shareIndex": 458
     },
@@ -6558,19 +5394,10 @@
       "version": "1.0.1U(1.60)",
       "addedAt": "2026-11-28",
       "paid": false,
-      "files": [
-        "Sibir2.13_AltaiMap1.7.2_RC_1.60U"
-      ],
-      "requires": [
-        "altai-map-1-7-3"
-      ],
-      "requiresAny": [
-        "sibirmap2132sv-for162",
-        "sibirmap2132fv-for162"
-      ],
-      "disabledByMaps": [
-        "trans-siberian-truckway"
-      ],
+      "files": ["Sibir2.13_AltaiMap1.7.2_RC_1.60U"],
+      "requires": ["altai-map-1-7-3"],
+      "requiresAny": ["sibirmap2132sv-for162", "sibirmap2132fv-for162"],
+      "disabledByMaps": ["trans-siberian-truckway"],
       "dlcs": [],
       "shareIndex": 474
     },
@@ -6583,15 +5410,9 @@
       "version": "1.2(1.61)",
       "addedAt": "2026-11-28",
       "paid": false,
-      "files": [
-        "nhSCS-rmVK-rc-1.61"
-      ],
-      "requires": [
-        "rusmap-def-v2-55-unofficial"
-      ],
-      "disabledByMaps": [
-        "promods-eu-def-v285"
-      ],
+      "files": ["nhSCS-rmVK-rc-1.61"],
+      "requires": ["rusmap-def-v2-55-unofficial"],
+      "disabledByMaps": ["promods-eu-def-v285"],
       "dlcs": [],
       "shareIndex": 463
     },
@@ -6604,18 +5425,13 @@
       "version": "1.0",
       "addedAt": "2026-11-28",
       "paid": false,
-      "files": [
-        "QS_Chernozemye_ProjectRussia_RC_Fix"
-      ],
+      "files": ["QS_Chernozemye_ProjectRussia_RC_Fix"],
       "requires": [
         "project-chernozemye-project-russia-official-rc",
         "projectrussia",
         "project-chernozemye-2-1-3"
       ],
-      "disabledByMaps": [
-        "roex-54-free",
-        "roex54core"
-      ],
+      "disabledByMaps": ["roex-54-free", "roex54core"],
       "dlcs": [],
       "shareIndex": 467
     },
@@ -6629,9 +5445,7 @@
       "version": "1.2",
       "addedAt": "2026-11-28",
       "paid": false,
-      "files": [
-        "QS_Gold_Russia_Combo_Fix"
-      ],
+      "files": ["QS_Gold_Russia_Combo_Fix"],
       "requires": [],
       "disabledByMaps": [
         "promods-eu-def-v285",
@@ -6651,9 +5465,7 @@
       "version": "2.13.2 SV",
       "addedAt": "2026-11-28",
       "paid": true,
-      "files": [
-        "sibirmap2132sv_for162"
-      ],
+      "files": ["sibirmap2132sv_for162"],
       "requires": [],
       "dlcs": [],
       "shareIndex": 482,
@@ -6670,13 +5482,8 @@
       "version": "1.2",
       "addedAt": "2026-11-28",
       "paid": false,
-      "files": [
-        "Kazakhstan-SibirRC-SV"
-      ],
-      "requires": [
-        "sibirmap2132sv-for162",
-        "kaz-def"
-      ],
+      "files": ["Kazakhstan-SibirRC-SV"],
+      "requires": ["sibirmap2132sv-for162", "kaz-def"],
       "dlcs": [],
       "shareIndex": 476
     },
@@ -6689,13 +5496,8 @@
       "version": "1.2",
       "addedAt": "2026-11-28",
       "paid": false,
-      "files": [
-        "VolgaMap-SibirMap-SV-RC"
-      ],
-      "requires": [
-        "volgamap-1-5-3",
-        "sibirmap2132sv-for162"
-      ],
+      "files": ["VolgaMap-SibirMap-SV-RC"],
+      "requires": ["volgamap-1-5-3", "sibirmap2132sv-for162"],
       "dlcs": [],
       "shareIndex": 481
     },
@@ -6708,12 +5510,8 @@
       "version": "1.0",
       "addedAt": "2026-11-28",
       "paid": false,
-      "files": [
-        "QS_VolgaMap_SibirMap_SV_Coaches_Fix"
-      ],
-      "requires": [
-        "volgamap-sibirmap-sv-rc"
-      ],
+      "files": ["QS_VolgaMap_SibirMap_SV_Coaches_Fix"],
+      "requires": ["volgamap-sibirmap-sv-rc"],
       "dlcs": [],
       "shareIndex": 480
     },
@@ -6726,12 +5524,8 @@
       "version": "1.0",
       "addedAt": "2026-11-28",
       "paid": false,
-      "files": [
-        "QS_Kazakhstan_SibirMap_SV_Coaches_Fix"
-      ],
-      "requires": [
-        "kazakhstan-sibirrc-sv"
-      ],
+      "files": ["QS_Kazakhstan_SibirMap_SV_Coaches_Fix"],
+      "requires": ["kazakhstan-sibirrc-sv"],
       "dlcs": [],
       "shareIndex": 479
     }
@@ -9349,24 +8143,15 @@
   ],
   "conflicts": [
     {
-      "entries": [
-        "ets2-global-background-map-country-colours",
-        "mod-ets2-162-242"
-      ],
+      "entries": ["ets2-global-background-map-country-colours", "mod-ets2-162-242"],
       "reason": "Подложки"
     },
     {
-      "entries": [
-        "roex54core",
-        "roex-54-free"
-      ],
+      "entries": ["roex54core", "roex-54-free"],
       "reason": "Выбери одну редакцию RoExtended: Premium или Free."
     },
     {
-      "entries": [
-        "sibirmap2132sv-for162",
-        "sibirmap2132fv-for162"
-      ],
+      "entries": ["sibirmap2132sv-for162", "sibirmap2132fv-for162"],
       "reason": "Выберите одну редакцию карты SibirMap"
     }
   ],
