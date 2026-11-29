@@ -6,10 +6,24 @@ const presets = import.meta.glob('../../content/combo-builder/presets/*.json', {
   import: 'default',
 });
 const catalogLoads = new Map();
+const publishedCatalogLoads = new Map();
 const comboLoads = new Map();
 
 export function loadBuilderCatalog(key) {
   if (!catalogLoads.has(key)) {
+    catalogLoads.set(key, releases[`../../content/combo-builder/${key}.json`]());
+  }
+  return catalogLoads.get(key);
+}
+
+export function loadBuilderPreset(catalog, { id, file }) {
+  const inline = catalog.presets.find((preset) => preset.id === id);
+  if (inline) return inline;
+  return presets[`../../content/combo-builder/presets/${file}`]().then(({ preset }) => preset);
+}
+
+function loadPublishedCatalog(key) {
+  if (!publishedCatalogLoads.has(key)) {
     const [game, version] = key.split('-');
     const presetLoaders = Object.entries(presets)
       .filter(
@@ -18,20 +32,20 @@ export function loadBuilderCatalog(key) {
           path.endsWith(`-${version}.json`),
       )
       .map(([, load]) => load());
-    catalogLoads.set(
+    publishedCatalogLoads.set(
       key,
-      Promise.all([releases[`../../content/combo-builder/${key}.json`](), ...presetLoaders]).then(
+      Promise.all([loadBuilderCatalog(key), ...presetLoaders]).then(
         ([catalog, ...files]) => attachPresetFiles([catalog], files)[0],
       ),
     );
   }
-  return catalogLoads.get(key);
+  return publishedCatalogLoads.get(key);
 }
 
 export function loadComboDetails(card) {
   if (!comboLoads.has(card.id)) {
     const detail = card.release
-      ? loadBuilderCatalog(card.release).then((catalog) => {
+      ? loadPublishedCatalog(card.release).then((catalog) => {
           const preset =
             catalog.presets.find(({ id }) => id === card.presetId) ||
             combinedPresetPairs(catalog).find(({ preset }) => preset.id === card.presetId)?.preset;

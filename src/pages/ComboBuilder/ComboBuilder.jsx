@@ -1,10 +1,10 @@
-import { use, useId, useMemo, useState } from 'react';
+import { use, useId, useMemo, useRef, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { useTranslation } from '../../i18n/Language';
 import ExternalLink from '../../components/ui/ExternalLink';
 import AutoProfileInstall from '../../components/AutoProfileInstall/AutoProfileInstall';
-import { releases } from '../../data/comboIndex';
-import { loadBuilderCatalog } from '../../data/comboDetails';
+import { combosByVersion, releases } from '../../data/comboIndex';
+import { loadBuilderCatalog, loadBuilderPreset } from '../../data/comboDetails';
 import {
   addToCombo,
   entryBadge,
@@ -34,6 +34,16 @@ export default function ComboBuilder() {
   const requestedRelease = releases.find((catalog) => catalogKey(catalog) === releaseParam);
   const selectedRelease = requestedRelease || releases[0];
   const release = selectedRelease && use(loadBuilderCatalog(catalogKey(selectedRelease)));
+  const presetOptions = release
+    ? (combosByVersion[release.version] || [])
+        .filter((card) => card.release === catalogKey(release))
+        .map(({ presetId, title, tags, presetFile }) => ({
+          id: presetId,
+          title,
+          tags,
+          file: presetFile,
+        }))
+    : [];
   const shared = readSharedSelection(hash, requestedRelease ? release : undefined);
   const initial =
     shared && requestedRelease
@@ -89,6 +99,8 @@ export default function ComboBuilder() {
           <Builder
             key={`${catalogKey(release)}:${hash}`}
             catalog={release}
+            presetOptions={presetOptions}
+            loadPreset={(option) => loadBuilderPreset(release, option)}
             initialSelection={initial.selection}
             share
           />
@@ -116,10 +128,18 @@ export function RemovePaidEntriesButton({ catalog, selection, active, onRemove }
   );
 }
 
-export function Builder({ catalog, initialSelection = [], share = false }) {
+export function Builder({
+  catalog,
+  initialSelection = [],
+  share = false,
+  presetOptions = catalog.presets,
+  loadPreset,
+}) {
   const { t } = useTranslation();
-  const [presetId, setPresetId] = useState('');
-  const preset = catalog.presets.find(({ id }) => id === presetId);
+  const [preset, setPreset] = useState(null);
+  const [pendingPresetId, setPendingPresetId] = useState('');
+  const [presetError, setPresetError] = useState(false);
+  const presetRequest = useRef(0);
   const [selection, setSelection] = useState(initialSelection);
   const [query, setQuery] = useState('');
   const [filter, setFilter] = useState('all');
@@ -145,21 +165,35 @@ export function Builder({ catalog, initialSelection = [], share = false }) {
     selection.length === preset.selection.length &&
     preset.selection.every((id) => selection.includes(id));
   const orderTitle = isPreset ? preset.title : 'Своя сборка';
+
+  async function choosePreset(id) {
+    const request = ++presetRequest.current;
+    setPresetError(false);
+    setPendingPresetId(id);
+    const option = presetOptions.find((item) => item.id === id);
+    try {
+      const next = option && (loadPreset ? await loadPreset(option) : option);
+      if (request !== presetRequest.current) return;
+      setPreset(next || null);
+      setSelection(next?.selection || []);
+    } catch {
+      if (request === presetRequest.current) setPresetError(true);
+    } finally {
+      if (request === presetRequest.current) setPendingPresetId('');
+    }
+  }
+
   return (
     <>
       <div className={s.toolbar}>
         <label className={s.field}>
           {t('Готовая сборка')}
           <select
-            value={presetId}
-            onChange={(event) => {
-              const id = event.target.value;
-              setPresetId(id);
-              setSelection(catalog.presets.find((item) => item.id === id)?.selection || []);
-            }}
+            value={pendingPresetId || preset?.id || ''}
+            onChange={(event) => choosePreset(event.target.value)}
           >
             <option value="">{t('Своя сборка')}</option>
-            {catalog.presets
+            {presetOptions
               .filter((item) => !item.tags?.includes('server'))
               .map(({ id, title }) => (
                 <option key={id} value={id}>
@@ -168,6 +202,12 @@ export function Builder({ catalog, initialSelection = [], share = false }) {
               ))}
           </select>
         </label>
+        {pendingPresetId && <p role="status">{t('Загружаем состав сборки…')}</p>}
+        {presetError && (
+          <p role="alert" className={s.reason}>
+            {t('Не удалось загрузить список модов сборки. Попробуй ещё раз.')}
+          </p>
+        )}
         {preset?.boosty && (
           <ExternalLink className="button button-boosty" href={preset.boosty}>
             {t(isPreset ? 'Сборка на Boosty' : 'Исходная сборка на Boosty')}

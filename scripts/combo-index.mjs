@@ -6,6 +6,7 @@ import {
   catalogKey,
   combinedPresetPairs,
   presetCombo,
+  presetFileName,
 } from '../src/lib/presetCombos.js';
 
 const directories = ['content/combos', 'content/combo-builder', 'content/combo-builder/presets'];
@@ -75,7 +76,10 @@ export async function readComboIndex(root = '.', watch) {
   const combined = [];
   for (const catalog of catalogs) {
     for (const preset of catalog.presets) {
-      (published[catalog.version] ??= []).push(comboCard(presetCombo(catalog, preset)));
+      (published[catalog.version] ??= []).push({
+        ...comboCard(presetCombo(catalog, preset)),
+        presetFile: presetFileName(catalog, preset),
+      });
     }
     for (const { preset } of combinedPresetPairs(catalog)) {
       if (!resolveCombo(catalog, preset.selection).conflicts.length) {
