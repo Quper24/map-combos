@@ -17,6 +17,8 @@ export const isSelectable = (entry) =>
   (entry.type === 'map' || entry.type === 'mod' || (entry.type === 'fix' && entry.manualSelection));
 export const isAutoWithAllMaps = (entry, active) =>
   Boolean(entry.autoWithAllMaps?.length && entry.autoWithAllMaps.every((id) => active.has(id)));
+const matchesActivation = (rule, active) =>
+  rule && rule.all.every((id) => active.has(id)) && rule.any.some((id) => active.has(id));
 
 export function ensureShareIndexes(catalog) {
   const entries = catalog?.entries;
@@ -106,6 +108,10 @@ export function resolveCombo(catalog, selection, { server = false } = {}) {
         include(entry.id, entry.autoWithAllMaps);
       }
       if (!isFixOrConnector(entry.type) || entry.manualSelection) continue;
+      if (matchesActivation(entry.activateWith, active)) {
+        const { all, any } = entry.activateWith;
+        include(entry.id, [...all, ...any.filter((id) => active.has(id))]);
+      }
       const required = entry.requires || [];
       const alternatives = entry.requiresAny || [];
       if (!required.length && !alternatives.length) continue;
@@ -605,6 +611,7 @@ export function validateCatalog(catalog, draft = false, { linkPresets = catalog?
       autoWithMaps,
       autoWithAllMaps = [],
       manualSelection,
+      activateWith,
       link,
       image,
       description,
@@ -647,6 +654,20 @@ export function validateCatalog(catalog, draft = false, { linkPresets = catalog?
         (!manualSelection || (type === 'fix' && !autoWithMaps && !requiresAny.length)),
       `Invalid manual fix selection rule: ${id}`,
     );
+    if (activateWith !== undefined) {
+      const { all, any } = activateWith ?? {};
+      const validTrigger = (dep) => dep !== id && known(dep, byId);
+      check(
+        isFixOrConnector(type) &&
+          !manualSelection &&
+          !autoWithMaps &&
+          uniqueList(all, validTrigger) &&
+          all.length &&
+          uniqueList(any, (dep) => validTrigger(dep) && !all.includes(dep)) &&
+          any.length,
+        `Invalid conditional activation rule: ${id}`,
+      );
+    }
     check(
       (description === undefined || text(description)) &&
         (modVersion === undefined || text(modVersion)),
@@ -734,6 +755,7 @@ export function validateCatalog(catalog, draft = false, { linkPresets = catalog?
       replaces = [],
       disabledByMaps = [],
       autoWithAllMaps = [],
+      activateWith,
     } = byId.get(id);
     for (const dependency of [
       ...requires,
@@ -741,6 +763,8 @@ export function validateCatalog(catalog, draft = false, { linkPresets = catalog?
       ...replaces,
       ...disabledByMaps,
       ...autoWithAllMaps,
+      ...(activateWith?.all || []),
+      ...(activateWith?.any || []),
     ]) {
       visit(dependency);
     }

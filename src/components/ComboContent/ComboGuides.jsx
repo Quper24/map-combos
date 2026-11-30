@@ -19,10 +19,10 @@ export function ServerGuideCallout() {
   );
 }
 
-export function ComboDisclosure({ title, name, children }) {
+export function ComboDisclosure({ title, name, id, ref, className = '', children }) {
   const { t } = useTranslation();
   return (
-    <details className={s.disclosure} name={name}>
+    <details className={`${s.disclosure} ${className}`} name={name} id={id} ref={ref}>
       <summary>{t(title)}</summary>
       <div className={s.detailBody}>{children}</div>
     </details>

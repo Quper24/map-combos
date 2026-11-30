@@ -4259,6 +4259,10 @@
     },
     {
       "id": "qs-donbass-projectrussia-chernozemye-rc",
+      "activateWith": {
+        "all": ["qs-donbass-roex-rc"],
+        "any": ["project-chernozemye-2-1-3", "rfex", "projectrussia"]
+      },
       "title": "QS Donbass RC Extension – Project Russia & Chernozemye",
       "type": "connector",
       "link": "https://modsfire.com/1E63Ti27xTZA0c4",
@@ -4748,6 +4752,10 @@
     },
     {
       "id": "qs-pm-rusmap-roex-donbass-rc",
+      "activateWith": {
+        "all": ["qs-donbass-roex-rc"],
+        "any": ["promods-eu-def-v285", "rusmap-def-v2-55-unofficial"]
+      },
       "title": "QS ProMods–RusMap–ROEX RC Extension – Donbass",
       "type": "connector",
       "link": "https://modsfire.com/3x592F8b5bG6XkT",
@@ -6385,7 +6393,7 @@
     {
       "id": "gmc-red-sea-map-beyond-pmme-rc-beyond-pm-rc-fix",
       "title": "Red Sea Map + Beyond - PMME RC + Beyond - PM RC & Fix Unof",
-      "type": "map",
+      "type": "fix",
       "link": "https://drive.google.com/file/d/1Hm1K2aaGwr6AWWl1y0L30CiqhQgQ8v9T/view?usp=drive_link",
       "image": "/img/combo-builder/89a6802ce7897b6bb06998d655f0ba875daac69b309355328fbab7e26628ba07.webp",
       "version": "1.62-Unof",
@@ -6395,6 +6403,7 @@
         "gmc.red_sea_map.beyond_pmme_rc.beyond_pm_rc_fix"
       ],
       "requires": [
+        "promods-eu-def-v285",
         "promods-me-defmap-v285",
         "beyond-by-terramaps-1"
       ],
@@ -7304,7 +7313,6 @@
         "beyond-by-terramaps-1"
       ],
       "disabledByMaps": [
-        "gmc-red-sea-map-beyond-pmme-rc-beyond-pm-rc-fix",
         "promods-me-defmap-v285"
       ],
       "dlcs": [],

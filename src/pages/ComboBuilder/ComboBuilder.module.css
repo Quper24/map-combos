@@ -11,6 +11,14 @@
   margin-block: 12px 24px;
 }
 
+.historyButton svg {
+  transform: rotate(90deg);
+}
+
+.releaseHistory {
+  scroll-margin-block-start: 112px;
+}
+
 .field {
   display: grid;
   gap: 4px;
@@ -264,6 +272,13 @@
 
 .orderTitle > :is(strong, code, small) {
   display: block;
+}
+
+.orderFilename {
+  margin-block-start: 4px;
+  font-size: var(--type-label);
+  line-height: 1.4;
+  overflow-wrap: anywhere;
 }
 
 .orderTitle > strong {

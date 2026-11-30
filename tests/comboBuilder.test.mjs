@@ -683,6 +683,49 @@ test('conflicts block adding in both directions without clearing the selected ma
   );
 });
 
+test('Donbass extensions pull in dependencies with either ROEX edition', () => {
+  const release = JSON.parse(
+    readFileSync(new URL('../content/combo-builder/ets2-1.62.json', import.meta.url), 'utf8'),
+  );
+  const basic = 'qs-donbass-roex-rc';
+  const extended = 'qs-pm-rusmap-roex-donbass-rc';
+  const regional = 'qs-donbass-projectrussia-chernozemye-rc';
+  const europe = 'promods-eu-def-v285';
+  const rusmap = 'rusmap-def-v2-55-unofficial';
+  const donbass = 'donbassmap-159';
+  const chernozemye = 'project-chernozemye-2-1-3';
+  const projectRussia = 'projectrussia';
+  const regionalTriggers = [chernozemye, 'rfex', projectRussia];
+  const connect = (selection, id) => {
+    const next = addToCombo(release, selection, id, { replaceConflicts: true });
+    assert.deepEqual(next.conflicts, []);
+    return resolveCombo(release, next.selection);
+  };
+  for (const roex of ['roex-54-free', 'roex54core']) {
+    const base = [donbass, roex];
+    const { active } = resolveCombo(release, base);
+    assert.ok(active.has(basic));
+    assert.ok(!active.has(extended) && !active.has(regional));
+    for (const id of [europe, rusmap]) {
+      const { active } = connect(base, id);
+      assert.ok(
+        [roex, basic, extended, europe, rusmap, 'srmod-v13-1'].every((key) => active.has(key)),
+      );
+      assert.ok(!active.has(regional));
+      const withoutDonbass = resolveCombo(release, [roex, id]);
+      assert.ok(!withoutDonbass.active.has(extended));
+    }
+    for (const id of regionalTriggers) {
+      const { active } = connect(base, id);
+      assert.ok(
+        [roex, extended, regional, chernozemye, projectRussia, id].every((key) => active.has(key)),
+      );
+      const withoutRoex = resolveCombo(release, [donbass, id]);
+      assert.ok(!withoutRoex.active.has(regional));
+    }
+  }
+});
+
 test('adding ProMods to Gold replaces the Gold fixes with QS Map Final Fix', () => {
   const load = (file) =>
     JSON.parse(readFileSync(new URL(`../content/combo-builder/${file}`, import.meta.url), 'utf8'));
@@ -690,8 +733,6 @@ test('adding ProMods to Gold replaces the Gold fixes with QS Map Final Fix', () 
   const { preset } = load('presets/ets2-gold-russia-combo-1.62.json');
   const europe = 'promods-eu-def-v285';
   const middleEast = 'promods-me-defmap-v285';
-  const beyond = 'beyond-by-terramaps-1';
-  const redSea = 'gmc-red-sea-map-beyond-pmme-rc-beyond-pm-rc-fix';
   const rusmap = 'rusmap-def-v2-55-unofficial';
   const finalFix = 'qs-map-final-fix';
   assert.equal(release.entries.find(({ id }) => id === finalFix).type, 'fix');
@@ -700,7 +741,10 @@ test('adding ProMods to Gold replaces the Gold fixes with QS Map Final Fix', () 
 
   assert.equal(goldComboFix.type, 'fix');
   assert.ok(gold.every((id) => resolveCombo(release, preset.selection).active.has(id)));
-  const custom = resolveCombo(release, preset.selection.filter((id) => id !== goldComboFix.id));
+  const custom = resolveCombo(
+    release,
+    preset.selection.filter((id) => id !== goldComboFix.id),
+  );
   assert.ok(gold.every((id) => !custom.active.has(id)));
   for (const selection of [[], [europe], [rusmap]]) {
     assert.ok(!resolveCombo(release, selection).active.has(finalFix));
@@ -713,7 +757,6 @@ test('adding ProMods to Gold replaces the Gold fixes with QS Map Final Fix', () 
   for (const [id, dependencies] of [
     [europe, []],
     [middleEast, [europe]],
-    [redSea, [europe, middleEast, beyond]],
   ]) {
     const next = addToCombo(release, preset.selection, id, { replaceConflicts: true });
     const result = resolveCombo(release, next.selection);
@@ -722,6 +765,27 @@ test('adding ProMods to Gold replaces the Gold fixes with QS Map Final Fix', () 
     assert.ok([id, ...dependencies, rusmap, finalFix].every((item) => result.active.has(item)));
     assert.deepEqual(result.reasons.get(finalFix), [rusmap, europe]);
     assert.ok(gold.every((item) => next.alsoDisabled.includes(item)));
+  }
+});
+
+test('Red Sea fix activates when both ProMods packages and Beyond are active', () => {
+  const load = (file) =>
+    JSON.parse(readFileSync(new URL(`../content/combo-builder/${file}`, import.meta.url), 'utf8'));
+  const release = load('ets2-1.62.json');
+  const redSea = 'gmc-red-sea-map-beyond-pmme-rc-beyond-pm-rc-fix';
+  const europe = 'promods-eu-def-v285';
+  const middleEast = 'promods-me-defmap-v285';
+  const beyond = 'beyond-by-terramaps-1';
+  const entry = release.entries.find(({ id }) => id === redSea);
+  assert.equal(entry.type, 'fix');
+  assert.ok(!isSelectable(entry));
+  assert.ok(!resolveCombo(release, [europe, beyond]).active.has(redSea));
+  assert.ok(!resolveCombo(release, [europe, middleEast]).active.has(redSea));
+  assert.ok(resolveCombo(release, [middleEast, beyond]).active.has(redSea));
+  for (const name of ['quper-map-combo-ets2', 'quper-and-mods']) {
+    const { preset } = load(`presets/ets2-${name}-1.62.json`);
+    assert.ok(!preset.selection.includes(redSea));
+    assert.ok(resolveCombo(release, preset.selection).active.has(redSea));
   }
 });
 

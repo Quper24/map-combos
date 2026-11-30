@@ -1054,6 +1054,25 @@ function EntryActivationFields({ entry, dependencies }) {
           items={dependencies.filter((item) => isFixOrConnector(item.type))}
         />
       )}
+      {isFixOrConnector(type) && !autoEnabled && !manualEnabled && (
+        <details open={entry?.activateWith ? true : undefined}>
+          <summary>{t('Автоподключение вместе с зависимостями')}</summary>
+          <Choices
+            label="Должны быть включены все эти позиции"
+            name="activateWithAll"
+            showSelectedFilter
+            selected={entry?.activateWith?.all}
+            items={dependencies}
+          />
+          <Choices
+            label="Также нужна хотя бы одна из этих позиций"
+            name="activateWithAny"
+            showSelectedFilter
+            selected={entry?.activateWith?.any}
+            items={dependencies}
+          />
+        </details>
+      )}
       <Choices
         label="Отключать при подключении любой из этих карт"
         name="disabledByMaps"
@@ -1178,6 +1197,8 @@ function EntryEditor({ catalog, commit, request, unassigned, onError }) {
           const replacementsForFix = form.getAll('replaces');
           const disabledByMaps = form.getAll('disabledByMaps');
           const autoWithAllMaps = form.getAll('autoWithAllMaps');
+          const activateWithAll = form.getAll('activateWithAll');
+          const activateWithAny = form.getAll('activateWithAny');
           const markUpdate =
             entry &&
             (replacements.size ||
@@ -1190,6 +1211,10 @@ function EntryEditor({ catalog, commit, request, unassigned, onError }) {
             autoWithMaps: form.has('autoWithMaps') || undefined,
             manualSelection: form.has('manualSelection') || undefined,
             autoWithAllMaps: autoWithAllMaps.length ? autoWithAllMaps : undefined,
+            activateWith:
+              activateWithAll.length || activateWithAny.length
+                ? { all: activateWithAll, any: activateWithAny }
+                : undefined,
             link: valueOf(form, 'link'),
             image: valueOf(form, 'image'),
             description: valueOf(form, 'description'),

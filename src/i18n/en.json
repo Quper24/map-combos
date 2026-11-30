@@ -1,4 +1,7 @@
 {
+  "Автоподключение вместе с зависимостями": "Auto-enable with dependencies",
+  "Должны быть включены все эти позиции": "All of these items must be active",
+  "Также нужна хотя бы одна из этих позиций": "At least one of these items must also be active",
   "Подключать вручную или через готовую сборку": "Enable manually or through a preset",
   "Уточняет российские номерные знаки, ограничения скорости и состав трафика. Восстанавливает шрифты дорожных знаков и белорусских номеров. Обязателен в Quper Map Combo и Mega Map Combo. В ETS2 1.62.x автоматически подключается при совместном использовании RusMap и ProMods Europe. В других сборках его можно подключить вручную, в том числе без карт и дополнительных DLC. Отключите оба Gold-фикса.": "Adjusts Russian license plates, speed limits and traffic. Restores road sign fonts and Belarusian license plates. Required in Quper Map Combo and Mega Map Combo. Automatically enabled in ETS2 1.62.x when RusMap and ProMods Europe are both active. Can be enabled manually in other combos, including those without maps or additional DLC. Disable both Gold fixes.",
   "Подключать автоматически, когда выбраны все эти карты": "Enable automatically when all these maps are active",

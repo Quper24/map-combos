@@ -479,9 +479,9 @@ export function OrderList({
                   <EntryBadge entry={file.entry} />
                   {file.entry.paid && <span className={s.paid}>{t('Платная')}</span>}
                 </div>
+                <code className={s.orderFilename}>{file.filename || file.key}</code>
                 {!compact && (
                   <>
-                    <code>{file.filename || file.key}</code>
                     <small>
                       {t(entryTypeLabels[file.entry.type])} · {t(file.entry.title)}
                     </small>

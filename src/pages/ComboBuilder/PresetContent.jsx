@@ -1,4 +1,4 @@
-import { useId, useMemo, useState } from 'react';
+import { useId, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from '../../i18n/Language';
 import {
@@ -8,6 +8,7 @@ import {
   ServerGuideCallout,
 } from '../../components/ComboContent/ComboGuides';
 import ExternalLink from '../../components/ui/ExternalLink';
+import Icon from '../../components/ui/Icon';
 import Video from '../../components/Video/Video';
 import {
   addToCombo,
@@ -42,6 +43,9 @@ export default function PresetContent({ catalog, preset, share = true }) {
   const { t } = useTranslation();
   const heading = useId();
   const accordion = `combo-info-${heading}`;
+  const historyId = `combo-history-${heading}`;
+  const history = useRef(null);
+  const hasHistory = Boolean(preset.releases?.length);
   const server = preset.tags?.includes('server');
   const optionalIds = new Set(server ? preset.optionalSelection || [] : []);
   const requiredSelection = preset.selection.filter((id) => !optionalIds.has(id));
@@ -103,6 +107,22 @@ export default function PresetContent({ catalog, preset, share = true }) {
                 server || activePair || original ? 'Сборка на Boosty' : 'Исходная сборка на Boosty',
               )}
             </ExternalLink>
+          )}
+          {hasHistory && (
+            <button
+              type="button"
+              className={`button ${s.historyButton}`}
+              aria-controls={historyId}
+              onClick={() => {
+                const details = history.current;
+                details.open = true;
+                details.querySelector('summary').focus({ preventScroll: true });
+                details.scrollIntoView({ block: 'start' });
+              }}
+            >
+              {t('История обновлений')}
+              <Icon name="arrow" size={16} />
+            </button>
           )}
           {server && preset.cloud && (
             <ExternalLink className="button button-secondary" href={preset.cloud}>
@@ -186,8 +206,14 @@ export default function PresetContent({ catalog, preset, share = true }) {
             />
           </ComboDisclosure>
         )}
-        {preset.releases?.length > 0 && (
-          <ComboDisclosure name={accordion} title="История обновлений">
+        {hasHistory && (
+          <ComboDisclosure
+            name={accordion}
+            id={historyId}
+            ref={history}
+            className={s.releaseHistory}
+            title="История обновлений"
+          >
             <ReleaseHistory releases={preset.releases} />
           </ComboDisclosure>
         )}
