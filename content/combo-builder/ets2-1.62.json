@@ -3772,7 +3772,7 @@
       "type": "mod",
       "description": "Увеличивает расчётное время в пути на 50% для новых обычных и туристических автобусных рейсов.",
       "version": "1.0",
-      "link": "https://sharemods.com/54xhqj6mmwcx/QS_Coaches_Timetable.scs.html",
+      "link": "https://modsfire.com/cK45l3GYkLsi7Ny",
       "image": "/img/combo-builder/d0dac09a9fe2664aaef4f14bbb95177eb3a2b3876da6cb63082c6d636c745df1.jpg",
       "files": [
         "QS_Coaches_Timetable"
@@ -3878,7 +3878,7 @@
       "type": "fix",
       "description": "Адаптирует коннектор Northern Open Spaces к Off the Grid в составе Project Russia. Восстанавливает сервис, АЗС и предприятие Газпрома в Уренгое.",
       "version": "1.0",
-      "link": "https://sharemods.com/83aohgiu2my7/QS_ProjectRussia_NOS_RC_Fix.scs.html",
+      "link": "https://modsfire.com/j4hkMO5BG04x7Qa",
       "image": "/img/combo-builder/8e656cf8e9d928c4b19830b6a91f9f484d3a4152a0159c9dcd39c0d177f260a6.jpg",
       "files": [
         "QS_ProjectRussia_NOS_RC_Fix"
@@ -3896,7 +3896,7 @@
       "id": "qs-kirovmap-nos-coaches-fix",
       "title": "QS KirovMap + Northern Open Spaces Coaches Fix",
       "type": "fix",
-      "link": "https://sharemods.com/wac2ny93iq6b/QS_KirovMap_NOS_Coaches_Fix.scs.html",
+      "link": "https://modsfire.com/cm14id7KNT5OZLg",
       "image": "/img/combo-builder/0b1a9eb0d028d9d2a3c475aa514098b5301e9907613f122154c7b2d8852c8463.jpg",
       "description": "Возвращает автобусную остановку в Сыктывкаре. Восстанавливает привязки сервиса, топливной точки и гаража к префабам коннектора.",
       "version": "1.3",
@@ -4001,7 +4001,7 @@
       "type": "connector",
       "description": "Возвращает автобусную остановку на стыке Ural Map и SibirMap и исправляет ссылки на отсутствующие файлы компаний.",
       "version": "1.0",
-      "link": "https://sharemods.com/asvz7bcvhlqn/QS_Ural_SibirMap_RC_Fix.scs.html",
+      "link": "https://modsfire.com/t1552WIeytP4VQ6",
       "image": "/img/combo-builder/ee3039581b26c8fe296589dad7a915471a1c57e35d4649695e8234f3bb9dbe3d.jpg",
       "files": [
         "QS_Ural_SibirMap_RC_Fix"
@@ -4079,7 +4079,7 @@
       "type": "fix",
       "description": "Возвращает автобусную остановку в Сызрани.",
       "version": "1.0",
-      "link": "https://sharemods.com/quyl5mor295x/QS_VolgaMap_Ulyanovsk_Coaches_Fix.scs.html",
+      "link": "https://modsfire.com/Hc0yTnqW0wvz8n4",
       "image": "/img/combo-builder/e141160a002499ad204003a9cb31db86bff48d9afa0c92bc19527fda40fdc92f.jpg",
       "files": [
         "QS_VolgaMap_Ulyanovsk_Coaches_Fix"
@@ -4101,7 +4101,7 @@
       "type": "fix",
       "description": "Возвращает автобусную остановку в Саранске.",
       "version": "1.0",
-      "link": "https://sharemods.com/5vmatx0ly570/QS_NNmap_Ulyanovsk_Coaches_Fix.scs.html",
+      "link": "https://modsfire.com/HfFhA7wv7O1NN80",
       "image": "/img/combo-builder/cad8832ba19762a0a86c5dc7f70ea12d91c9ed08db7cc4778908c0ca295428ee.jpg",
       "files": [
         "QS_NNmap_Ulyanovsk_Coaches_Fix"
@@ -4137,7 +4137,7 @@
       "id": "qs-kirovmap-ruscentry-coaches-fix",
       "title": "QS KirovMap + RusCentry Coaches Fix",
       "type": "fix",
-      "link": "https://sharemods.com/5n0x3m2j7zb0/QS_KirovMap_RusCentry_Coaches_Fix.scs.html",
+      "link": "https://modsfire.com/q6CAzBpmGO8uAK9",
       "image": "/img/combo-builder/54d34ed243baa89b9afc7b3f20edd0ab70a735f2d268026c8e99dd354614dea3.jpg",
       "description": "Возвращает автобусные остановки в Шахунье, Яранске, Йошкар-Оле, Пижанке, Советске, Уржуме и Нолинске. Восстанавливает привязки двух топливных точек и двух гаражей к префабам коннектора.",
       "version": "1.4",
@@ -4221,7 +4221,7 @@
       "type": "fix",
       "description": "Возвращает две автобусные остановки в Мантурове.",
       "version": "1.1",
-      "link": "https://sharemods.com/krwfpmiqhd4y/QS_KirovMap_ProjectRussia_Coaches_Fix.scs.html",
+      "link": "https://modsfire.com/y7r7pu4430eczUT",
       "image": "/img/combo-builder/f88756604b9a687bc3bfb5f91575c85dc10b0fed73a0fcc113bc84fd23ede600.jpg",
       "files": [
         "QS_KirovMap_ProjectRussia_Coaches_Fix"
@@ -4361,7 +4361,7 @@
       "type": "fix",
       "description": "Возвращает остановку и сцену посадки в Уфе, освобождает место у павильона и восстанавливает подъезды для навигации. Исправляет регистрацию шаблонов указателей RFEX.",
       "version": "1.3",
-      "link": "https://sharemods.com/pd07i5j8eyff/QS_RFEX_SibirMap_Coaches_Fix.scs.html",
+      "link": "https://modsfire.com/sBHiF6d9aHHIylJ",
       "image": "/img/combo-builder/2e26bf76ef69952bf720fa571db49efa456e7bbd912bc06e6be64674adda1d68.jpg",
       "files": [
         "QS_RFEX_SibirMap_Coaches_Fix"
@@ -4460,7 +4460,7 @@
       "type": "fix",
       "description": "Возвращает автобусные остановки в Шуе, Владимире и Вязниках.",
       "version": "1.1",
-      "link": "https://sharemods.com/bdwbdfsm2vwu/QS_M12_NNmap_Coaches_Fix.scs.html",
+      "link": "https://modsfire.com/qAghxPkK1S00Yh1",
       "image": "/img/combo-builder/648d9f62a241ed6a5391e21fe7090111ad4431b96f8c2da228e19e2501c1c09f.jpg",
       "files": [
         "QS_M12_NNmap_Coaches_Fix"
@@ -4499,7 +4499,7 @@
       "id": "qs-m12-sibirmap-coaches-fix",
       "title": "QS M12 + SibirMap Coaches Fix",
       "type": "fix",
-      "link": "https://sharemods.com/2957cpcms7ib/QS_M12_SibirMap_Coaches_Fix.scs.html",
+      "link": "https://modsfire.com/b1gTg3uU9RXo96h",
       "image": "/img/combo-builder/40774808ec980e0d803eb9cb1fa2ca3f2f7de06a53905fe20273dae9169e0c3c.jpg",
       "description": "Возвращает автобусную остановку SibirMap на стыке с М12 Восток.",
       "version": "1.1",
@@ -4798,7 +4798,7 @@
       "type": "fix",
       "description": "Возвращает туристические остановки и обзорные сцены в Даугавпилсе и Нарве. Переносит обычную посадку к платформе Даугавпилса и павильону RusMap в Санкт-Петербурге.",
       "version": "1.2",
-      "link": "https://sharemods.com/1s0x092lnlys/QS_ProMods_RusMap_Coaches_Tourist_Fix.scs.html",
+      "link": "https://modsfire.com/9JmyYj6KioDm9OT",
       "image": "/img/combo-builder/f388e3c81a46bdd5cc00aed8cf62aafce584ab4133cd858579924fb1af202bc3.jpg",
       "files": [
         "QS_ProMods_RusMap_Coaches_Tourist_Fix"
@@ -4819,7 +4819,7 @@
       "type": "fix",
       "description": "Устраняет дубли дорожных материалов, профилей рельефа, моделей и схем зданий между Beyond и RusMap.",
       "version": "1.1",
-      "link": "https://sharemods.com/un18fibymo2s/QS_Beyond_RusMap_Compatibility_Fix.scs.html",
+      "link": "https://modsfire.com/5ORwVmFfJ3u976o",
       "image": "/img/combo-builder/077cd3b11c7d06a38bc5de3d79236f9541d86bde495f78a92d5223029b35e260.jpg",
       "files": [
         "QS_Beyond_RusMap_Compatibility_Fix"
@@ -4856,7 +4856,7 @@
       "type": "fix",
       "description": "Исправляет дорожный стык Туниса и Egyptian-Libyan Gateway, паромы Бенгази и розовый грунт. Устраняет конфликт компаний Beyond и ProMods Middle-East, из-за которого пропадали предприятия Триполи. Восстанавливает оба рейса между Александрией и Ираклионом.",
       "version": "1.6",
-      "link": "https://sharemods.com/ln373n1kugqt/QS_Fix-RC_Egyptian-Libyan-Tunisa.scs.html",
+      "link": "https://modsfire.com/JfHN31M2BWDNc72",
       "image": "/img/combo-builder/fc452284cc128a4ffa3156aaccb45c32d61371b1196e7a7d714823da6da61a12.jpg",
       "files": [
         "QS_Fix-RC_Egyptian-Libyan-Tunisa"
@@ -4896,7 +4896,7 @@
       "type": "fix",
       "description": "Согласует определения стран и дорожный стык Maghreb и BXP Tunisia. Восстанавливает привязки гаража, сервиса и АЗС в Нафте.",
       "version": "1.4",
-      "link": "https://sharemods.com/v8pyac3tc3na/QS_Maghreb_BXPTunisia_RC.scs.html",
+      "link": "https://modsfire.com/Cx71s53xeBL091F",
       "image": "/img/combo-builder/bec98f04ae421b55a0351e95a442683abc393e47c4897e0548828ce73e7c0168.jpg",
       "files": [
         "QS_Maghreb_BXPTunisia_RC"
@@ -4933,7 +4933,7 @@
       "type": "fix",
       "description": "Устраняет конфликты стран, компаний и материалов грунта в связке Maghreb, Beyond и ProMods. Исправляет трафик Maghreb в Алжире, Ливии, Марокко и Тунисе.",
       "version": "1.4",
-      "link": "https://sharemods.com/hisvtlnvb078/QS_North_Africa_Combo_Fix.scs.html",
+      "link": "https://modsfire.com/UaW3cCeYah8J3N5",
       "image": "/img/combo-builder/6c40a90490db2e7d12dadea40b8b514f6587103750d3b3bf2b9ce42665b3560c.jpg",
       "files": [
         "QS_North_Africa_Combo_Fix"
@@ -4972,7 +4972,7 @@
       "type": "fix",
       "description": "Открывает ворота завода Coca в Марракеше.",
       "version": "1.0",
-      "link": "https://sharemods.com/5m9rxigxmeyn/QS_Maghreb_Gate_Fix.scs.html",
+      "link": "https://modsfire.com/78qan7m6jQ32500",
       "image": "/img/combo-builder/79b58f4d6a1ea87676772aabcf924346a0a1679414162674e959b37837bf0444.jpg",
       "files": [
         "QS_Maghreb_Gate_Fix"
@@ -5042,7 +5042,7 @@
       "type": "fix",
       "description": "Возвращает остановки в Михаловце и Сату-Маре. В Сату-Маре освобождает зону посадки, возвращает подъезд на навигатор и восстанавливает сцену с пассажирами.",
       "version": "1.1",
-      "link": "https://sharemods.com/k78ngb2r23lm/QS_Ukraine_Expansion_ProMods_Coaches_Fix.scs.html",
+      "link": "https://modsfire.com/4RYup1ft9r0ub5C",
       "image": "/img/combo-builder/78c1494aa07b3854295f805c590e9fc7e07645666d0b09e45ecad7aad6d3ce8d.jpg",
       "files": [
         "QS_Ukraine_Expansion_ProMods_Coaches_Fix"
@@ -5097,7 +5097,7 @@
       "id": "qs-barcelona-exp-coaches-fix",
       "title": "QS Barcelona EXP Coaches Fix",
       "type": "fix",
-      "link": "https://sharemods.com/5yij7tob9ypw/QS_Barcelona_EXP_Coaches_Fix.scs.html",
+      "link": "https://modsfire.com/3H4vYUc6gB0Ix1v",
       "image": "/img/combo-builder/462ba6c3898ed06a0ffcaf0508621bad17412526c474a77996d6241a4f89d38f.jpg",
       "description": "Возвращает вторую остановку ProMods в Барселоне и сохраняет остановку Barcelona EXP.",
       "version": "1.1",
@@ -5198,7 +5198,7 @@
       "type": "fix",
       "description": "Исправляет ссылку на чёрное такси в трафике Абхазии.",
       "version": "1.0",
-      "link": "https://sharemods.com/j1lgp1pdnl8g/QS_Abkhazia_Fix.scs.html",
+      "link": "https://modsfire.com/pH3L4Ea1P3Lo9tq",
       "image": "/img/combo-builder/b4daa3fa549e33a70675c3bc7f286f2c0365705828f6f3890a3717c8c972fce5.jpg",
       "files": [
         "QS_Abkhazia_Fix"
@@ -5235,7 +5235,7 @@
       "type": "fix",
       "description": "Исправляет быстрое перемещение в Тбилиси. Отключает точку сервиса на соединительной дороге, чтобы игра выбирала городской сервис.",
       "version": "1.0",
-      "link": "https://sharemods.com/i7390f4zqikv/QS_RTC_ProMods_Tbilisi_Travel_Fix.scs.html",
+      "link": "https://modsfire.com/PqGNR3F2T1X608A",
       "image": "/img/combo-builder/385ae06eb85404539fc1a2acc70a8ab240aba765fa5803946de572cf67f080f4.jpg",
       "files": [
         "QS_RTC_ProMods_Tbilisi_Travel_Fix"
@@ -5306,7 +5306,7 @@
       "type": "fix",
       "description": "Восстанавливает назначение грузовой базы в Кёнеургенче на стыке The Great Steppe и Beyond.",
       "version": "1.0",
-      "link": "https://sharemods.com/n97hwt5cmh79/QS_TGS_Beyond_RC_Fix.scs.html",
+      "link": "https://modsfire.com/0F0r66AcvET2725",
       "image": "/img/combo-builder/b5f458de610650457201ed50d3472a91e61e32bdeca272cc6a1b81c2f07f08c2.jpg",
       "files": [
         "QS_TGS_Beyond_RC_Fix"
@@ -5343,7 +5343,7 @@
       "type": "fix",
       "description": "Устраняет дублирование Находки и угловых элементов FLD при совместной загрузке Trans-Siberian Truckway и Beyond.",
       "version": "1.0",
-      "link": "https://sharemods.com/df3zsf7h9q8w/QS_Trans_Siberian_Beyond_RC_Fix.scs.html",
+      "link": "https://modsfire.com/v5bBnKiRBpn8nT8",
       "image": "/img/combo-builder/cb1306ab292db5d6a9ff62635c41c2f2a0c200f814f08f87fd72da3a7b38a351.jpg",
       "files": [
         "QS_Trans_Siberian_Beyond_RC_Fix"
@@ -5380,7 +5380,7 @@
       "id": "qs-fix-sevenriversmap-beyond-kazakhstan-rc",
       "title": "QS FIX Seven Rivers Beyond Kazakhstan RC",
       "type": "fix",
-      "link": "https://sharemods.com/sugiq9j21255/QS_FIX_SevenRiversMap_Beyond_Kazakhstan_RC.scs.html",
+      "link": "https://modsfire.com/699LN46Pc2tNl6M",
       "image": "/img/combo-builder/9074a7f825909b80f665a23b06229282c505b22710bb159747af249ae8a6870b.jpg",
       "description": "Исправляет построение маршрута при совместном использовании Seven Rivers Map, Beyond и карты Казахстана.",
       "version": "1.1",
@@ -5455,7 +5455,7 @@
       "id": "qs-beyond-company-fix",
       "title": "QS Beyond Company & Logs Fix",
       "type": "fix",
-      "link": "https://sharemods.com/faou4iaczj0i/QS_Beyond_Company_Fix.scs.html",
+      "link": "https://modsfire.com/3gGDnvzDjttNddz",
       "image": "/img/combo-builder/e6ba81241d85b69c191757d31db5798628b495aecbb56d30ce483ee42024acd2.jpg",
       "description": "Возвращает штатные настройки SCS для брёвен, больших и железных труб. Исправляет назначение западной базы Habib Construction Services в Дера-Исмаил-Хане.",
       "version": "1.4",
@@ -5495,7 +5495,7 @@
       "id": "qs-rtc-tgs-traffic-fix",
       "title": "QS RTC TGS Traffic Fix",
       "type": "fix",
-      "link": "https://sharemods.com/wdswdnid2br8/QS_RTC_TGS_Traffic_Fix.scs.html",
+      "link": "https://modsfire.com/bB7WrUnbNvI9gsk",
       "image": "/img/combo-builder/009ef72e4e19d722063c92c3351fbcb530af9772c929dca35903f99073d197d7.jpg",
       "description": "Согласует трафик Road to Caucasus и The Great Steppe в Казахстане. Устраняет повторную регистрацию грузовиков и прицепов КАМАЗ.",
       "version": "1.3",
@@ -5660,7 +5660,7 @@
       "id": "qs-trans-siberian-altai-coaches-fix",
       "title": "QS Trans-Siberian Truckway + Altai Coaches Fix",
       "type": "fix",
-      "link": "https://sharemods.com/ozmcsbfsm7lg/QS_Trans_Siberian_Altai_Coaches_Fix.scs.html",
+      "link": "https://modsfire.com/REV7O94lkc4ql8N",
       "image": "/img/combo-builder/ce71b74f4625a3fc895a073624f0ba5325e3402aa34e3e1e8942348797b8e09e.jpg",
       "description": "Возвращает остановку и сцену посадки в Юрге. Восстанавливает регистрацию Опарино.",
       "version": "1.1",
@@ -5704,7 +5704,7 @@
       "type": "fix",
       "description": "Возвращает остановку и сцену посадки в Хабаровске. Исправляет загрузку списка городов коннектора AmurMap.",
       "version": "1.0",
-      "link": "https://sharemods.com/tq1j585hn368/QS_Trans_Siberian_Amur_Coaches_Fix.scs.html",
+      "link": "https://modsfire.com/7UWhQQfQ7wja514",
       "image": "/img/combo-builder/561e3686dc33557b2cb891049d1d2e9e2b93573f0f29acbaf248ed1bb9d6fcf7.jpg",
       "files": [
         "QS_Trans_Siberian_Amur_Coaches_Fix"
@@ -5761,7 +5761,7 @@
       "type": "fix",
       "description": "Возвращает остановку и исходную сцену посадки в Барабинске.",
       "version": "1.0",
-      "link": "https://sharemods.com/98n0lepm1bp6/QS_Trans_Siberian_SibirMap_Coaches_Fix.scs.html",
+      "link": "https://modsfire.com/Zu9dY4ud6ugeL2v",
       "image": "/img/combo-builder/310a217ac339c15ef18f5ad5869d1241fc856b9a1ee0af0080ed3704833bcf22.jpg",
       "files": [
         "QS_Trans_Siberian_SibirMap_Coaches_Fix"
@@ -5803,7 +5803,7 @@
       "id": "qs-trans-siberian-truckway-fix",
       "title": "QS Trans-Siberian Truckway Fix",
       "type": "fix",
-      "link": "https://sharemods.com/x5fqeghtrv3c/QS_Trans_Siberian_Truckway_Fix.scs.html",
+      "link": "https://modsfire.com/R5h9jUqr4ime03Y",
       "image": "/img/combo-builder/c831d70b1459d35c36c3792b3002f8f38d38d1baeeea92148dbf7c1e8528a0ec.jpg",
       "description": "Исправляет ссылку на порт Владивостока в паромном рейсе до Вакканая и устаревшие ссылки в настройках трафика Японии.",
       "version": "1.1",
@@ -5843,7 +5843,7 @@
       "type": "fix",
       "description": "Возвращает автобусную остановку у НПС Самара и сохраняет новую остановку в Алексеевке.",
       "version": "1.1",
-      "link": "https://sharemods.com/kx4zooy9xuja/QS_VolgaMap_TGS_Coaches_Fix.scs.html",
+      "link": "https://modsfire.com/7Lwm6h8eEsAzHHT",
       "image": "/img/combo-builder/dc20e7a0d174b0ec340b433231f7b0d8e63af5a270ca7457375581282a33d11a.jpg",
       "files": [
         "QS_VolgaMap_TGS_Coaches_Fix"
@@ -5883,7 +5883,7 @@
       "type": "fix",
       "description": "Восстанавливает привязку двух сервисных точек в коннекторе Republic of Kazakhstan и The Great Steppe.",
       "version": "1.0",
-      "link": "https://sharemods.com/ro7fncj94u8l/QS_Kazakhstan_TGS_RC_Fix.scs.html",
+      "link": "https://modsfire.com/43jm62942l310lw",
       "image": "/img/combo-builder/5a2dd929f94474d022b7ee06c6e3bf77692629593c8fe48a1c0d1c077fc1f9e4.jpg",
       "files": [
         "QS_Kazakhstan_TGS_RC_Fix"
@@ -5920,7 +5920,7 @@
       "type": "fix",
       "description": "Возвращает автобусную остановку SibirMap на стыке с Казахстаном и устраняет конфликт регистрации Казахстана.",
       "version": "1.0",
-      "link": "https://sharemods.com/8n5zcq7hq3aj/QS_Kazakhstan_SibirMap_RC_Fix.scs.html",
+      "link": "https://modsfire.com/0uId7dL4aSi8Wbv",
       "image": "/img/combo-builder/09b3de98c1ec1dc4209519fe22e8bab76d7a2472b076167649db5c1f4694cef5.jpg",
       "files": [
         "QS_Kazakhstan_SibirMap_RC_Fix"
@@ -6034,7 +6034,7 @@
       "id": "qs-the-great-steppe-fix",
       "title": "QS The Great Steppe Fix",
       "type": "fix",
-      "link": "https://sharemods.com/gtuwgieet2gz/QS_The_Great_Steppe_Fix.scs.html",
+      "link": "https://modsfire.com/A03tnQ8FqT9543A",
       "image": "/img/combo-builder/bec0808fa41af112ac3590ba863fba276cd5d65a8ae3bf8bd53f8ff5c9f01b3a.jpg",
       "description": "Исправляет ссылки на машины и локомотивы в настройках трафика The Great Steppe.",
       "version": "1.2",
@@ -6146,7 +6146,7 @@
       "type": "fix",
       "description": "Устраняет дублирование Семея, объединяет трафик двух карт и восстанавливает привязку четырёх сервисных точек коннектора Казахстан–Алтай.",
       "version": "1.1",
-      "link": "https://sharemods.com/y66z20mu0r76/QS_Kazakhstan_Altai_RC_Fix.scs.html",
+      "link": "https://modsfire.com/V3d4AkXPw8Jasjv",
       "image": "/img/combo-builder/2e9910fb145b673af25019364ac6744ff91e3e9b60d81bc2049a64d3af005c65.jpg",
       "files": [
         "QS_Kazakhstan_Altai_RC_Fix"
@@ -6181,7 +6181,7 @@
       "id": "qs-altai-fix",
       "title": "QS Altai Fix",
       "type": "fix",
-      "link": "https://sharemods.com/5hr9o4fj4oa5/QS_Altai_Fix.scs.html",
+      "link": "https://modsfire.com/sk9mcXkmA4c0SxA",
       "image": "/img/combo-builder/2c134672040dad8354abb864aa0677fc885da509c66dc86f01f511f30f03a37d.jpg",
       "description": "Исправляет трафик Алтая, принадлежность Семея к стране и конфликты моделей ЛЭП. Убирает паромный рейс к отсутствующему терминалу в Уржуме.",
       "version": "1.2",
@@ -6217,7 +6217,7 @@
       "id": "qs-fix-republic-of-kazakhstan-fix",
       "title": "QS Republic of Kazakhstan FIX",
       "type": "fix",
-      "link": "https://sharemods.com/foq3dwrjpnhg/QS_Fix_Republic_of_Kazakhstan_FIX.scs.html",
+      "link": "https://modsfire.com/E533PccxjfajvR6",
       "image": "/img/combo-builder/d29358204f7667a56e2ed3355219ede9e168120732b4752c912762bedbf76677.jpg",
       "description": "Исправляет семь предприятий, АЗС, местный трафик и уровни детализации моделей в Republic of Kazakhstan. Устраняет дубли префабов FLD.",
       "version": "1.7",
@@ -6403,7 +6403,7 @@
       "id": "qs-bxp-tunisia-libya-rc-fix",
       "title": "QS BXP Tunisia + Libya RC Fix",
       "type": "fix",
-      "link": "https://sharemods.com/8cw3p9sumvj5/QS_BXP_Tunisia_Libya_RC_Fix.scs.html",
+      "link": "https://modsfire.com/yR7EQY8LMmKM9UY",
       "image": "/img/combo-builder/93104db5b169674f66ca6bc033c095edf1f45920d9a4924baba58e2344ad7998.webp",
       "version": "1.0",
       "addedAt": "2026-11-28",
@@ -6421,7 +6421,7 @@
       "id": "qs-chernozemye-fix",
       "title": "QS Chernozemye Fix",
       "type": "fix",
-      "link": "https://sharemods.com/s80bc7m17wd3/QS_Chernozemye_Fix.scs.html",
+      "link": "https://modsfire.com/L4wVrgMJ33NINFi",
       "image": "/img/combo-builder/43bdf0a03421aafb1050bc7d46f1b33948dc3560cd180880e88ceb8c6a502850.webp",
       "version": "1.1",
       "addedAt": "2026-11-28",
@@ -6440,7 +6440,7 @@
       "id": "qs-egyptian-libyan-gateway-service-fix",
       "title": "QS Egyptian-Libyan Gateway Service Fix",
       "type": "fix",
-      "link": "https://sharemods.com/d25musbgdutv/QS_Egyptian_Libyan_Gateway_Service_Fix.scs.html",
+      "link": "https://modsfire.com/5m3ANhonSk5gQ1d",
       "image": "/img/combo-builder/dc1d3eafe0d4119f9242c727b426aff391a0addd9f5187458c68525103fadb7a.webp",
       "version": "1.1",
       "addedAt": "2026-11-28",
@@ -6478,7 +6478,7 @@
       "id": "qs-red-sea-beyond-pmme-company-fix",
       "title": "QS Red Sea + Beyond + PMME Company Fix",
       "type": "fix",
-      "link": "https://sharemods.com/ladwbkoweb7v/QS_Red_Sea_Beyond_PMME_Company_Fix.scs.html",
+      "link": "https://modsfire.com/Q9QcYe36Nv92159",
       "image": "/img/combo-builder/483306316a99b504f558c1ee41096573c02f5735da2c696795074f2ceec74049.webp",
       "version": "1.1",
       "addedAt": "2026-11-28",
@@ -6496,7 +6496,7 @@
       "id": "qs-ural-map-fix",
       "title": "QS Ural Map Fix",
       "type": "fix",
-      "link": "https://sharemods.com/199m00j9mz9s/QS_Ural_Map_Fix.scs.html",
+      "link": "https://modsfire.com/P9A37d8sdyR55rp",
       "image": "/img/combo-builder/caa983980239f9a90f24fe73feb0570e20ecd4af2e36d7fdb8d68c83e7d7bcb6.webp",
       "version": "1.0",
       "addedAt": "2026-11-28",
@@ -6532,7 +6532,7 @@
       "id": "qs-ural-rfex-rc-fix",
       "title": "QS Ural + RFEX RC Fix",
       "type": "fix",
-      "link": "https://sharemods.com/9nke393wwo4x/QS_Ural_RFEX_RC_Fix.scs.html",
+      "link": "https://modsfire.com/1Q6wLdz8JzYcTCJ",
       "image": "/img/combo-builder/cf844053f2685f9ed85af6d26c1132c36454cb97f99e6e057646067b4b686d7c.webp",
       "version": "1.1",
       "addedAt": "2026-11-28",
@@ -7382,7 +7382,7 @@
       "name": "QS Republic of Kazakhstan FIX",
       "logVersion": "1.7",
       "image": "/img/combo-builder/d29358204f7667a56e2ed3355219ede9e168120732b4752c912762bedbf76677.jpg",
-      "link": "https://sharemods.com/1zlliv243k3a/QS_Fix_Republic_of_Kazakhstan_FIX.scs.html"
+      "link": "https://modsfire.com/E533PccxjfajvR6"
     },
     {
       "key": "Altai_Map 1.7.3",
@@ -7396,7 +7396,7 @@
       "name": "QS Altai Fix",
       "logVersion": "1.2",
       "image": "/img/combo-builder/2c134672040dad8354abb864aa0677fc885da509c66dc86f01f511f30f03a37d.jpg",
-      "link": "https://sharemods.com/i10a9t6xue9c/QS_Altai_Fix.scs.html"
+      "link": "https://modsfire.com/sk9mcXkmA4c0SxA"
     },
     {
       "key": "KazakhstanAltaiRC",
@@ -7410,7 +7410,7 @@
       "name": "QS Kazakhstan Altai RC Fix",
       "logVersion": "1.1",
       "image": "/img/combo-builder/2e9910fb145b673af25019364ac6744ff91e3e9b60d81bc2049a64d3af005c65.jpg",
-      "link": "https://sharemods.com/y66z20mu0r76/QS_Kazakhstan_Altai_RC_Fix.scs.html"
+      "link": "https://modsfire.com/V3d4AkXPw8Jasjv"
     },
     {
       "key": "SRMod_v13_1",
@@ -7424,7 +7424,7 @@
       "name": "QS SRMap Fix",
       "logVersion": "1.11",
       "image": "/img/combo-builder/c29feb729a524382600f9d02432dfe90ac61c37ef91c4d70e63202b661eaa953.jpg",
-      "link": "https://sharemods.com/wzfmc7tuuph8/QS_SRMap_Fix.scs.html"
+      "link": "https://modsfire.com/Vob4tx74rXGmN85"
     },
     {
       "key": "db_model159",
@@ -7444,7 +7444,7 @@
       "name": "QS Donbass Fix",
       "logVersion": "1.6",
       "image": "/img/combo-builder/06c4aac8f4760c9c5061b67c6df530611acd5cf3bb47bd5bdbe19238bd561ab9.jpg",
-      "link": "https://sharemods.com/d1lyi3l0ulpt/QS_Donbass_Fix.scs.html"
+      "link": "https://modsfire.com/abdq28mvzpoXtQz"
     },
     {
       "key": "promods-tgs-assets-v171",
@@ -7464,7 +7464,7 @@
       "name": "QS The Great Steppe Fix",
       "logVersion": "1.2",
       "image": "/img/combo-builder/bec0808fa41af112ac3590ba863fba276cd5d65a8ae3bf8bd53f8ff5c9f01b3a.jpg",
-      "link": "https://sharemods.com/1zr1km33bhq1/QS_The_Great_Steppe_Fix.scs.html"
+      "link": "https://modsfire.com/A03tnQ8FqT9543A"
     },
     {
       "key": "Road_to_Aral_2.0",
@@ -7500,7 +7500,7 @@
       "name": "QS SibirMap Fix",
       "logVersion": "1.5",
       "image": "/img/combo-builder/f229f6c1d5171b89d622446e766d7979887b40e0465ffd79569c1d08f996ff6f.jpg",
-      "link": "https://sharemods.com/8y1rr5fm8mo2/QS_SibirMap_Fix.scs.html"
+      "link": "https://modsfire.com/aV7KQBA15L8W9pV"
     },
     {
       "key": "Sibir2.13_AltaiMap1.7.2_RC_1.60U",
@@ -7526,7 +7526,7 @@
       "name": "QS Kazakhstan – SibirMap RC Fix",
       "logVersion": "1.0",
       "image": "/img/combo-builder/09b3de98c1ec1dc4209519fe22e8bab76d7a2472b076167649db5c1f4694cef5.jpg",
-      "link": "https://sharemods.com/8n5zcq7hq3aj/QS_Kazakhstan_SibirMap_RC_Fix.scs.html"
+      "link": "https://modsfire.com/0uId7dL4aSi8Wbv"
     },
     {
       "key": "Kazakhstan-SibirRC-SV",
@@ -7550,7 +7550,7 @@
       "name": "QS Kazakhstan TGS RC Fix",
       "logVersion": "1.0",
       "image": "/img/combo-builder/5a2dd929f94474d022b7ee06c6e3bf77692629593c8fe48a1c0d1c077fc1f9e4.jpg",
-      "link": "https://sharemods.com/ro7fncj94u8l/QS_Kazakhstan_TGS_RC_Fix.scs.html"
+      "link": "https://modsfire.com/43jm62942l310lw"
     },
     {
       "key": "VolgaMap-PmTGS-RC",
@@ -7564,7 +7564,7 @@
       "name": "QS VolgaMap + TGS Coaches Fix",
       "logVersion": "1.1",
       "image": "/img/combo-builder/dc20e7a0d174b0ec340b433231f7b0d8e63af5a270ca7457375581282a33d11a.jpg",
-      "link": "https://sharemods.com/kx4zooy9xuja/QS_VolgaMap_TGS_Coaches_Fix.scs.html"
+      "link": "https://modsfire.com/7Lwm6h8eEsAzHHT"
     },
     {
       "key": "VolgaMap-SibirMap-SV-RC",
@@ -7588,7 +7588,7 @@
       "name": "QS Trans-Siberian Truckway Fix",
       "logVersion": "1.1",
       "image": "/img/combo-builder/c831d70b1459d35c36c3792b3002f8f38d38d1baeeea92148dbf7c1e8528a0ec.jpg",
-      "link": "https://sharemods.com/gr8e1f5eu3v5/QS_Trans_Siberian_Truckway_Fix.scs.html"
+      "link": "https://modsfire.com/R5h9jUqr4ime03Y"
     },
     {
       "key": "Trans-Siberia SibirMap RC",
@@ -7602,7 +7602,7 @@
       "name": "QS Trans-Siberian Truckway + SibirMap Coaches Fix",
       "logVersion": "1.0",
       "image": "/img/combo-builder/310a217ac339c15ef18f5ad5869d1241fc856b9a1ee0af0080ed3704833bcf22.jpg",
-      "link": "https://sharemods.com/98n0lepm1bp6/QS_Trans_Siberian_SibirMap_Coaches_Fix.scs.html"
+      "link": "https://modsfire.com/Zu9dY4ud6ugeL2v"
     },
     {
       "key": "amurmap102b",
@@ -7623,7 +7623,7 @@
       "name": "QS Trans-Siberian Truckway + Amur Map Coaches Fix",
       "logVersion": "1.0",
       "image": "/img/combo-builder/561e3686dc33557b2cb891049d1d2e9e2b93573f0f29acbaf248ed1bb9d6fcf7.jpg",
-      "link": "https://sharemods.com/tq1j585hn368/QS_Trans_Siberian_Amur_Coaches_Fix.scs.html"
+      "link": "https://modsfire.com/7UWhQQfQ7wja514"
     },
     {
       "key": "Trans-Siberia_Altai_Map_RC",
@@ -7637,7 +7637,7 @@
       "name": "QS Trans-Siberian Truckway + Altai Coaches Fix",
       "logVersion": "1.1",
       "image": "/img/combo-builder/ce71b74f4625a3fc895a073624f0ba5325e3402aa34e3e1e8942348797b8e09e.jpg",
-      "link": "https://sharemods.com/l6s8hgmmhlsp/QS_Trans_Siberian_Altai_Coaches_Fix.scs.html"
+      "link": "https://modsfire.com/REV7O94lkc4ql8N"
     },
     {
       "key": "russiaeastaddon",
@@ -7804,7 +7804,7 @@
       "name": "QS Donbass – ROEX RC",
       "logVersion": "1.17",
       "image": "/img/combo-builder/ee0bdc7cda10cbbc18da0f09d6b1bad692bf3fcab8469637acf72aed3196d690.jpg",
-      "link": "https://sharemods.com/zc4lyi8cv3k9/QS_Donbass_ROEX_RC.scs.html"
+      "link": "https://modsfire.com/GYPxsN40vrU0RGU"
     },
     {
       "key": "ROEX54SR131",
@@ -7825,7 +7825,7 @@
       "name": "QS Donbass SRMap Compatibility Fix",
       "logVersion": "1.3",
       "image": "/img/combo-builder/114851a1f028fcbdd07eceaf7e4a69a36728986cbcf94b13fa7616d41f19e7a4.jpg",
-      "link": "https://sharemods.com/u0ozs8v3fhhd/QS_Donbass_SRMap_Compatibility_Fix.scs.html"
+      "link": "https://modsfire.com/UYCCrj9719PNijs"
     },
     {
       "key": "RTC v.3.1",
@@ -7846,7 +7846,7 @@
       "name": "QS RTC TGS Traffic Fix",
       "logVersion": "1.3",
       "image": "/img/combo-builder/009ef72e4e19d722063c92c3351fbcb530af9772c929dca35903f99073d197d7.jpg",
-      "link": "https://sharemods.com/vkjdm8fxhvv8/QS_RTC_TGS_Traffic_Fix.scs.html"
+      "link": "https://modsfire.com/bB7WrUnbNvI9gsk"
     },
     {
       "key": "Beyond_by_TerraMaps_5",
@@ -7884,7 +7884,7 @@
       "name": "QS Beyond Company & Logs Fix",
       "logVersion": "1.4",
       "image": "/img/combo-builder/e6ba81241d85b69c191757d31db5798628b495aecbb56d30ce483ee42024acd2.jpg",
-      "link": "https://sharemods.com/0to6auhf9dub/QS_Beyond_Company_Fix.scs.html"
+      "link": "https://modsfire.com/3gGDnvzDjttNddz"
     },
     {
       "key": "ntrl71_seven_rivers_map",
@@ -7912,7 +7912,7 @@
       "name": "QS FIX Seven Rivers Beyond Kazakhstan RC",
       "logVersion": "1.1",
       "image": "/img/combo-builder/9074a7f825909b80f665a23b06229282c505b22710bb159747af249ae8a6870b.jpg",
-      "link": "https://sharemods.com/wo5r9tayptl9/QS_FIX_SevenRiversMap_Beyond_Kazakhstan_RC.scs.html"
+      "link": "https://modsfire.com/699LN46Pc2tNl6M"
     },
     {
       "key": "Trans-Siberia_Beyond_RC",
@@ -7926,7 +7926,7 @@
       "name": "QS Trans-Siberian Truckway + Beyond RC Fix",
       "logVersion": "1.0",
       "image": "/img/combo-builder/cb1306ab292db5d6a9ff62635c41c2f2a0c200f814f08f87fd72da3a7b38a351.jpg",
-      "link": "https://sharemods.com/df3zsf7h9q8w/QS_Trans_Siberian_Beyond_RC_Fix.scs.html"
+      "link": "https://modsfire.com/v5bBnKiRBpn8nT8"
     },
     {
       "key": "gmc.pm_tgs.beyond.rc.unof",
@@ -7940,7 +7940,7 @@
       "name": "QS TGS Beyond RC Fix",
       "logVersion": "1.0",
       "image": "/img/combo-builder/b5f458de610650457201ed50d3472a91e61e32bdeca272cc6a1b81c2f07f08c2.jpg",
-      "link": "https://sharemods.com/n97hwt5cmh79/QS_TGS_Beyond_RC_Fix.scs.html"
+      "link": "https://modsfire.com/0F0r66AcvET2725"
     },
     {
       "key": "promods-eu-dlcsupport-v285",
@@ -8036,7 +8036,7 @@
       "name": "QS RTC + ProMods Tbilisi Travel Fix",
       "logVersion": "1.0",
       "image": "/img/combo-builder/385ae06eb85404539fc1a2acc70a8ab240aba765fa5803946de572cf67f080f4.jpg",
-      "link": "https://sharemods.com/i7390f4zqikv/QS_RTC_ProMods_Tbilisi_Travel_Fix.scs.html"
+      "link": "https://modsfire.com/PqGNR3F2T1X608A"
     },
     {
       "key": "Abkh Map v.2.0",
@@ -8050,7 +8050,7 @@
       "name": "QS Abkhazia Fix",
       "logVersion": "1.0",
       "image": "/img/combo-builder/b4daa3fa549e33a70675c3bc7f286f2c0365705828f6f3890a3717c8c972fce5.jpg",
-      "link": "https://sharemods.com/j1lgp1pdnl8g/QS_Abkhazia_Fix.scs.html"
+      "link": "https://modsfire.com/pH3L4Ea1P3Lo9tq"
     },
     {
       "key": "Ivalo Garage 1.62",
@@ -8069,7 +8069,7 @@
       "name": "QS Iberia RW Fix",
       "logVersion": "1.7",
       "image": "/img/combo-builder/c2a87e01a637c25c337d9f58f8e0fbc3b14714c70ec16d503201c4461c0b3223.jpg",
-      "link": "https://sharemods.com/lmwmod7vtova/QS_Iberia_RW_Fix.scs.html"
+      "link": "https://modsfire.com/y2cOZ0t4VSI182W"
     },
     {
       "key": "PmBarcelonaExp",
@@ -8083,7 +8083,7 @@
       "name": "QS Barcelona EXP Coaches Fix",
       "logVersion": "1.1",
       "image": "/img/combo-builder/462ba6c3898ed06a0ffcaf0508621bad17412526c474a77996d6241a4f89d38f.jpg",
-      "link": "https://sharemods.com/h29pph66yvrm/QS_Barcelona_EXP_Coaches_Fix.scs.html"
+      "link": "https://modsfire.com/3H4vYUc6gB0Ix1v"
     },
     {
       "key": "Ukraine_Expansion_v0.13",
@@ -8104,7 +8104,7 @@
       "name": "QS Ukraine Expansion + ProMods Coaches Fix",
       "logVersion": "1.1",
       "image": "/img/combo-builder/78c1494aa07b3854295f805c590e9fc7e07645666d0b09e45ecad7aad6d3ce8d.jpg",
-      "link": "https://sharemods.com/k78ngb2r23lm/QS_Ukraine_Expansion_ProMods_Coaches_Fix.scs.html"
+      "link": "https://modsfire.com/4RYup1ft9r0ub5C"
     },
     {
       "key": "BXPscsTunisia162",
@@ -8137,7 +8137,7 @@
       "name": "QS Maghreb Gate Fix",
       "logVersion": "1.0",
       "image": "/img/combo-builder/79b58f4d6a1ea87676772aabcf924346a0a1679414162674e959b37837bf0444.jpg",
-      "link": "https://sharemods.com/5m9rxigxmeyn/QS_Maghreb_Gate_Fix.scs.html"
+      "link": "https://modsfire.com/78qan7m6jQ32500"
     },
     {
       "key": "_Eurafrica_RC_Beyond",
@@ -8151,7 +8151,7 @@
       "name": "QS North Africa Combo Fix",
       "logVersion": "1.4",
       "image": "/img/combo-builder/6c40a90490db2e7d12dadea40b8b514f6587103750d3b3bf2b9ce42665b3560c.jpg",
-      "link": "https://sharemods.com/hisvtlnvb078/QS_North_Africa_Combo_Fix.scs.html"
+      "link": "https://modsfire.com/UaW3cCeYah8J3N5"
     },
     {
       "key": "Eurafrica - BXP Tunisia RC",
@@ -8165,7 +8165,7 @@
       "name": "QS Maghreb - BXP Tunisia RC Fix",
       "logVersion": "1.4",
       "image": "/img/combo-builder/bec98f04ae421b55a0351e95a442683abc393e47c4897e0548828ce73e7c0168.jpg",
-      "link": "https://sharemods.com/v8pyac3tc3na/QS_Maghreb_BXPTunisia_RC.scs.html"
+      "link": "https://modsfire.com/Cx71s53xeBL091F"
     },
     {
       "key": "Egyptian-Libyan_Gateway_v1.6",
@@ -8184,7 +8184,7 @@
       "name": "QS Tunisia - Egyptian-Libyan Gateway RC Fix",
       "logVersion": "1.6",
       "image": "/img/combo-builder/fc452284cc128a4ffa3156aaccb45c32d61371b1196e7a7d714823da6da61a12.jpg",
-      "link": "https://sharemods.com/ln373n1kugqt/QS_Fix-RC_Egyptian-Libyan-Tunisa.scs.html"
+      "link": "https://modsfire.com/JfHN31M2BWDNc72"
     },
     {
       "key": "RusMap-model_v2.55(UNOFFICIAL)",
@@ -8210,14 +8210,14 @@
       "name": "QS Beyond + RusMap Compatibility Fix",
       "logVersion": "1.1",
       "image": "/img/combo-builder/077cd3b11c7d06a38bc5de3d79236f9541d86bde495f78a92d5223029b35e260.jpg",
-      "link": "https://sharemods.com/un18fibymo2s/QS_Beyond_RusMap_Compatibility_Fix.scs.html"
+      "link": "https://modsfire.com/5ORwVmFfJ3u976o"
     },
     {
       "key": "QS_ProMods_RusMap_Coaches_Tourist_Fix",
       "name": "QS ProMods + RusMap Coaches Tourist Fix",
       "logVersion": "1.2",
       "image": "/img/combo-builder/f388e3c81a46bdd5cc00aed8cf62aafce584ab4133cd858579924fb1af202bc3.jpg",
-      "link": "https://sharemods.com/1s0x092lnlys/QS_ProMods_RusMap_Coaches_Tourist_Fix.scs.html"
+      "link": "https://modsfire.com/9JmyYj6KioDm9OT"
     },
     {
       "key": "cnx-pm-eu-v284-rm-v259-roex-v53",
@@ -8231,7 +8231,7 @@
       "name": "QS ProMods–RusMap–ROEX RC Extension – Donbass",
       "logVersion": "1.31",
       "image": "/img/combo-builder/8cdab0be8e7c0243822357b33290e64a6cfe1b8dbba9f844fd9685fa04a328cc.jpg",
-      "link": "https://sharemods.com/ibfs71rd48ku/QS_PM_RusMap_ROEX_Donbass_RC.scs.html"
+      "link": "https://modsfire.com/3x592F8b5bG6XkT"
     },
     {
       "key": "ukrexp - ROEX RC",
@@ -8245,7 +8245,7 @@
       "name": "QS Ukraine Expansion + ProMods + ROEX Coaches Fix",
       "logVersion": "1.7",
       "image": "/img/combo-builder/c644dbf67098623ada1e041bab9894ea73e525d964f6563e86066179dd1dabc6.jpg",
-      "link": "https://sharemods.com/cv6k6bg6zibw/QS_Ukraine_Expansion_ProMods_ROEX_Coaches_Fix.scs.html"
+      "link": "https://modsfire.com/9V06eAARHyvd6c7"
     },
     {
       "key": "nhSCS-rmVK-rc-1.61",
@@ -8337,7 +8337,7 @@
       "name": "QS M12 + SibirMap Coaches Fix",
       "logVersion": "1.1",
       "image": "/img/combo-builder/40774808ec980e0d803eb9cb1fa2ca3f2f7de06a53905fe20273dae9169e0c3c.jpg",
-      "link": "https://sharemods.com/fvwgtjos0bs9/QS_M12_SibirMap_Coaches_Fix.scs.html"
+      "link": "https://modsfire.com/b1gTg3uU9RXo96h"
     },
     {
       "key": "M12_NNmap_rc",
@@ -8351,7 +8351,7 @@
       "name": "QS M12 + NNmap Coaches Fix",
       "logVersion": "1.1",
       "image": "/img/combo-builder/648d9f62a241ed6a5391e21fe7090111ad4431b96f8c2da228e19e2501c1c09f.jpg",
-      "link": "https://sharemods.com/bdwbdfsm2vwu/QS_M12_NNmap_Coaches_Fix.scs.html"
+      "link": "https://modsfire.com/qAghxPkK1S00Yh1"
     },
     {
       "key": "rfex",
@@ -8386,7 +8386,7 @@
       "name": "QS RFEX + SibirMap Coaches Fix",
       "logVersion": "1.3",
       "image": "/img/combo-builder/2e26bf76ef69952bf720fa571db49efa456e7bbd912bc06e6be64674adda1d68.jpg",
-      "link": "https://sharemods.com/pd07i5j8eyff/QS_RFEX_SibirMap_Coaches_Fix.scs.html"
+      "link": "https://modsfire.com/sBHiF6d9aHHIylJ"
     },
     {
       "key": "Project Chernozemye - DonbassMap Official RC",
@@ -8461,7 +8461,7 @@
       "name": "QS Donbass RC Extension – Project Russia & Chernozemye",
       "logVersion": "1.27",
       "image": "/img/combo-builder/c97f3626fce2cf9dc6d114c8cccdea4936131da444c147b26f02abf5a13883d2.jpg",
-      "link": "https://sharemods.com/14xwimnvvp30/QS_Donbass_ProjectRussia_Chernozemye_RC.scs.html"
+      "link": "https://modsfire.com/1E63Ti27xTZA0c4"
     },
     {
       "key": "QS_Chernozemye_ProjectRussia_RC_Fix",
@@ -8480,7 +8480,7 @@
       "name": "QS KirovMap + Project Russia Coaches Fix",
       "logVersion": "1.1",
       "image": "/img/combo-builder/f88756604b9a687bc3bfb5f91575c85dc10b0fed73a0fcc113bc84fd23ede600.jpg",
-      "link": "https://sharemods.com/krwfpmiqhd4y/QS_KirovMap_ProjectRussia_Coaches_Fix.scs.html"
+      "link": "https://modsfire.com/y7r7pu4430eczUT"
     },
     {
       "key": "Segezha_RusMap_VK-Severodvinsk_ProjectRussia_RC_1.58",
@@ -8508,7 +8508,7 @@
       "name": "QS KirovMap + RusCentry Coaches Fix",
       "logVersion": "1.4",
       "image": "/img/combo-builder/54d34ed243baa89b9afc7b3f20edd0ab70a735f2d268026c8e99dd354614dea3.jpg",
-      "link": "https://sharemods.com/p8953ouzsz6y/QS_KirovMap_RusCentry_Coaches_Fix.scs.html"
+      "link": "https://modsfire.com/q6CAzBpmGO8uAK9"
     },
     {
       "key": "ulmap10",
@@ -8522,14 +8522,14 @@
       "name": "QS NNmap + Ulyanovsk Coaches Fix",
       "logVersion": "1.0",
       "image": "/img/combo-builder/cad8832ba19762a0a86c5dc7f70ea12d91c9ed08db7cc4778908c0ca295428ee.jpg",
-      "link": "https://sharemods.com/5vmatx0ly570/QS_NNmap_Ulyanovsk_Coaches_Fix.scs.html"
+      "link": "https://modsfire.com/HfFhA7wv7O1NN80"
     },
     {
       "key": "QS_VolgaMap_Ulyanovsk_Coaches_Fix",
       "name": "QS VolgaMap + Ulyanovsk Coaches Fix",
       "logVersion": "1.0",
       "image": "/img/combo-builder/e141160a002499ad204003a9cb31db86bff48d9afa0c92bc19527fda40fdc92f.jpg",
-      "link": "https://sharemods.com/quyl5mor295x/QS_VolgaMap_Ulyanovsk_Coaches_Fix.scs.html"
+      "link": "https://modsfire.com/Hc0yTnqW0wvz8n4"
     },
     {
       "key": "uralmap_18",
@@ -8567,7 +8567,7 @@
       "name": "QS Ural – SibirMap RC Fix",
       "logVersion": "1.0",
       "image": "/img/combo-builder/ee3039581b26c8fe296589dad7a915471a1c57e35d4649695e8234f3bb9dbe3d.jpg",
-      "link": "https://sharemods.com/asvz7bcvhlqn/QS_Ural_SibirMap_RC_Fix.scs.html"
+      "link": "https://modsfire.com/t1552WIeytP4VQ6"
     },
     {
       "key": "Northern_Open_Spaces_fixed_v13",
@@ -8602,14 +8602,14 @@
       "name": "QS KirovMap + Northern Open Spaces Coaches Fix",
       "logVersion": "1.3",
       "image": "/img/combo-builder/0b1a9eb0d028d9d2a3c475aa514098b5301e9907613f122154c7b2d8852c8463.jpg",
-      "link": "https://sharemods.com/5cyi5wqt9lvk/QS_KirovMap_NOS_Coaches_Fix.scs.html"
+      "link": "https://modsfire.com/cm14id7KNT5OZLg"
     },
     {
       "key": "QS_ProjectRussia_NOS_RC_Fix",
       "name": "QS Project Russia + Northern Open Spaces RC Fix",
       "logVersion": "1.0",
       "image": "/img/combo-builder/8e656cf8e9d928c4b19830b6a91f9f484d3a4152a0159c9dcd39c0d177f260a6.jpg",
-      "link": "https://sharemods.com/83aohgiu2my7/QS_ProjectRussia_NOS_RC_Fix.scs.html"
+      "link": "https://modsfire.com/j4hkMO5BG04x7Qa"
     },
     {
       "key": "hmaofix",
@@ -8628,14 +8628,14 @@
       "name": "QS ProMods FLD Combo Fix",
       "logVersion": "1.8",
       "image": "/img/combo-builder/0df2b48357bf91c901f4beb7d96baf4847574074e9119da9b28c7ffe213d4c0b.jpg",
-      "link": "https://sharemods.com/7fd1ytd9q16x/QS_ProMods_FLD_Combo_Fix.scs.html"
+      "link": "https://modsfire.com/6MHlE3cy7A1nZ74"
     },
     {
       "key": "QS_Beyond_Combo_Fix",
       "name": "QS Beyond Combo Fix",
       "logVersion": "1.6",
       "image": "/img/combo-builder/0ef11ea703649840f739680d47289f16103dddef92f389c8d6bce473340adcfa.jpg",
-      "link": "https://sharemods.com/ewmovd3svoto/QS_Beyond_Combo_Fix.scs.html"
+      "link": "https://modsfire.com/0FD9ICYecSV383D"
     },
     {
       "key": "QS_Gold_Russia_Combo_Fix",
@@ -8652,7 +8652,7 @@
       "name": "QS Map Final Fix",
       "logVersion": "7.4.1",
       "image": "/img/combo-builder/abe982b7481af7afa5c4b0ae00c05682be2403ed50e82bb575c673681590d973.jpg",
-      "link": "https://sharemods.com/dwcynlirlh7g/QS_Map_Final_Fix.scs.html"
+      "link": "https://modsfire.com/3E1Qw4qBI5UkH7I"
     },
     {
       "key": "Arnooks Container Pack",
@@ -10091,7 +10091,7 @@
       "name": "QS Coaches Timetable",
       "logVersion": "1.0",
       "image": "/img/combo-builder/d0dac09a9fe2664aaef4f14bbb95177eb3a2b3876da6cb63082c6d636c745df1.jpg",
-      "link": "https://sharemods.com/54xhqj6mmwcx/QS_Coaches_Timetable.scs.html"
+      "link": "https://modsfire.com/cK45l3GYkLsi7Ny"
     },
     {
       "key": "RealisticEconomyQuper",
