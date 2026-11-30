@@ -969,8 +969,10 @@ function EntryActivationFields({ entry, dependencies }) {
   const { t } = useTranslation();
   const [type, setType] = useState(entry?.type || 'map');
   const [auto, setAuto] = useState(Boolean(entry?.autoWithMaps));
+  const [manual, setManual] = useState(Boolean(entry?.manualSelection));
   const autoAvailable = canAutoWithMaps(type);
   const autoEnabled = autoAvailable && auto;
+  const manualEnabled = type === 'fix' && manual;
   return (
     <>
       <label className={s.field}>
@@ -983,7 +985,7 @@ function EntryActivationFields({ entry, dependencies }) {
           ))}
         </select>
       </label>
-      {autoAvailable && (
+      {autoAvailable && !manualEnabled && (
         <label>
           <input
             type="checkbox"
@@ -994,8 +996,28 @@ function EntryActivationFields({ entry, dependencies }) {
           {t('Подключать при выборе любой карты')}
         </label>
       )}
+      {type === 'fix' && !autoEnabled && (
+        <label>
+          <input
+            type="checkbox"
+            name="manualSelection"
+            checked={manual}
+            onChange={(event) => setManual(event.target.checked)}
+          />{' '}
+          {t('Подключать вручную или через готовую сборку')}
+        </label>
+      )}
       {autoEnabled && (
         <p className={s.entryFiles}>{t('Этот режим заменяет список обязательных зависимостей.')}</p>
+      )}
+      {(type === 'mod' || manualEnabled) && !autoEnabled && (
+        <Choices
+          label="Подключать автоматически, когда выбраны все эти карты"
+          name="autoWithAllMaps"
+          showSelectedFilter
+          selected={entry?.autoWithAllMaps}
+          items={dependencies.filter((item) => item.type === 'map')}
+        />
       )}
       {type === 'resource' && (
         <p className={s.entryFiles}>
@@ -1014,7 +1036,7 @@ function EntryActivationFields({ entry, dependencies }) {
         items={dependencies}
         disabled={autoEnabled}
       />
-      {canRequireAlternatives(type) && (
+      {canRequireAlternatives(type) && !manualEnabled && (
         <Choices
           label="Альтернативные зависимости (достаточно одной)"
           name="requiresAny"
@@ -1155,6 +1177,7 @@ function EntryEditor({ catalog, commit, request, unassigned, onError }) {
           const alternatives = form.getAll('requiresAny');
           const replacementsForFix = form.getAll('replaces');
           const disabledByMaps = form.getAll('disabledByMaps');
+          const autoWithAllMaps = form.getAll('autoWithAllMaps');
           const markUpdate =
             entry &&
             (replacements.size ||
@@ -1165,6 +1188,8 @@ function EntryEditor({ catalog, commit, request, unassigned, onError }) {
             title: valueOf(form, 'title'),
             type,
             autoWithMaps: form.has('autoWithMaps') || undefined,
+            manualSelection: form.has('manualSelection') || undefined,
+            autoWithAllMaps: autoWithAllMaps.length ? autoWithAllMaps : undefined,
             link: valueOf(form, 'link'),
             image: valueOf(form, 'image'),
             description: valueOf(form, 'description'),

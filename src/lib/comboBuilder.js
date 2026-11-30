@@ -13,7 +13,10 @@ export const canAutoWithMaps = (type) => type === 'mod' || type === 'fix';
 export const isFixOrConnector = (type) => type === 'fix' || type === 'connector';
 export const canRequireAlternatives = (type) => type === 'map' || isFixOrConnector(type);
 export const isSelectable = (entry) =>
-  !entry.autoWithMaps && (entry.type === 'map' || entry.type === 'mod');
+  !entry.autoWithMaps &&
+  (entry.type === 'map' || entry.type === 'mod' || (entry.type === 'fix' && entry.manualSelection));
+export const isAutoWithAllMaps = (entry, active) =>
+  Boolean(entry.autoWithAllMaps?.length && entry.autoWithAllMaps.every((id) => active.has(id)));
 
 export function ensureShareIndexes(catalog) {
   const entries = catalog?.entries;
@@ -57,6 +60,7 @@ export function resolveCombo(catalog, selection, { server = false } = {}) {
   const active = new Set();
   const reasons = new Map();
   const manual = new Set();
+  const autoWithAllMaps = new Set();
   function include(id, because = []) {
     const entry = entries.get(id);
     if (!entry || active.has(id)) return;
@@ -77,7 +81,11 @@ export function resolveCombo(catalog, selection, { server = false } = {}) {
     for (const id of active) {
       const entry = entries.get(id);
       const alternatives = entry.requiresAny || [];
-      if (entry.type !== 'map' || !alternatives.length || alternatives.some((dep) => active.has(dep)))
+      if (
+        entry.type !== 'map' ||
+        !alternatives.length ||
+        alternatives.some((dep) => active.has(dep))
+      )
         continue;
       const fallback = alternatives.find((dep) => !entries.get(dep)?.paid) || alternatives[0];
       include(fallback, [id]);
@@ -93,7 +101,11 @@ export function resolveCombo(catalog, selection, { server = false } = {}) {
     previousSize = active.size;
     if (server) break;
     for (const entry of entries.values()) {
-      if (!isFixOrConnector(entry.type)) continue;
+      if (!active.has(entry.id) && isAutoWithAllMaps(entry, active)) {
+        autoWithAllMaps.add(entry.id);
+        include(entry.id, entry.autoWithAllMaps);
+      }
+      if (!isFixOrConnector(entry.type) || entry.manualSelection) continue;
       const required = entry.requires || [];
       const alternatives = entry.requiresAny || [];
       if (!required.length && !alternatives.length) continue;
@@ -120,7 +132,9 @@ export function resolveCombo(catalog, selection, { server = false } = {}) {
         const missingRequired = requires.some((dependency) => !active.has(dependency));
         const missingAlternative =
           requiresAny.length && !requiresAny.some((dependency) => active.has(dependency));
-        if (missingRequired || missingAlternative) active.delete(id);
+        const missingAutoMap =
+          autoWithAllMaps.has(id) && !isAutoWithAllMaps(entries.get(id), active);
+        if (missingRequired || missingAlternative || missingAutoMap) active.delete(id);
       }
     } while (active.size !== previousSize);
     for (const id of reasons.keys()) {
@@ -161,7 +175,7 @@ export function resolveCombo(catalog, selection, { server = false } = {}) {
   return { files, active, manual, reasons, conflicts, dlcs: [...dlcs] };
 }
 
-export function addToCombo(catalog, selection, id) {
+export function addToCombo(catalog, selection, id, { replaceConflicts = false } = {}) {
   const entry = catalog.entries.find((item) => item.id === id);
   if (!entry || (!isSelectable(entry) && entry.type !== 'server'))
     return { selection, conflicts: [] };
@@ -173,9 +187,36 @@ export function addToCombo(catalog, selection, id) {
   const remaining = alternatives.length
     ? removeFromCombo(catalog, [...selection, id], alternatives).selection
     : selection;
-  const next = [...remaining.filter((selected) => selected !== id), id];
-  const { conflicts } = resolveCombo(catalog, next);
-  return { selection: conflicts.length ? selection : next, conflicts };
+  let next = [...remaining.filter((selected) => selected !== id), id];
+  const first = resolveCombo(catalog, next);
+  if (!replaceConflicts || !first.conflicts.length)
+    return { selection: first.conflicts.length ? selection : next, conflicts: first.conflicts };
+
+  const previous = resolveCombo(catalog, selection).active;
+  const requested = resolveCombo(catalog, [id]).active;
+  let result = first;
+  // Only remove an existing side of a conflict. The requested item must survive every step.
+  while (result.conflicts.length) {
+    let replaced = false;
+    for (const { entries } of result.conflicts) {
+      const removable = entries.filter((item) => previous.has(item) && !requested.has(item));
+      if (removable.length !== 1) continue;
+      const [old] = removable;
+      const candidate = removeFromCombo(catalog, next, old, result.active).selection;
+      const resolved = resolveCombo(catalog, candidate);
+      if (resolved.active.has(old) || !resolved.active.has(id)) continue;
+      next = candidate;
+      result = resolved;
+      replaced = true;
+      break;
+    }
+    if (!replaced) return { selection, conflicts: first.conflicts };
+  }
+  return {
+    selection: next,
+    conflicts: [],
+    alsoDisabled: [...previous].filter((item) => !result.active.has(item)),
+  };
 }
 
 export function removePaidEntries(catalog, selection, active) {
@@ -220,7 +261,9 @@ export function removeFromCombo(
   for (const dependency of affected) {
     for (const entry of dependents.get(dependency) || []) {
       const missingRequired = entry.requires?.includes(dependency);
-      const missingAlternative = !entry.requiresAny?.some((id) => active.has(id) && !affected.has(id));
+      const missingAlternative = !entry.requiresAny?.some(
+        (id) => active.has(id) && !affected.has(id),
+      );
       if (missingRequired || missingAlternative) affected.add(entry.id);
     }
   }
@@ -560,6 +603,8 @@ export function validateCatalog(catalog, draft = false, { linkPresets = catalog?
       paid,
       freeReplacement,
       autoWithMaps,
+      autoWithAllMaps = [],
+      manualSelection,
       link,
       image,
       description,
@@ -591,6 +636,16 @@ export function validateCatalog(catalog, draft = false, { linkPresets = catalog?
       (autoWithMaps === undefined || typeof autoWithMaps === 'boolean') &&
         (!autoWithMaps || canAutoWithMaps(type)),
       `Invalid automatic map rule: ${id}`,
+    );
+    check(
+      uniqueList(autoWithAllMaps, (dep) => byId.get(dep)?.type === 'map') &&
+        (!autoWithAllMaps.length || (!autoWithMaps && (type === 'mod' || manualSelection))),
+      `Проверь список карт для автоматического подключения. Запись — ${id}`,
+    );
+    check(
+      (manualSelection === undefined || typeof manualSelection === 'boolean') &&
+        (!manualSelection || (type === 'fix' && !autoWithMaps && !requiresAny.length)),
+      `Invalid manual fix selection rule: ${id}`,
     );
     check(
       (description === undefined || text(description)) &&
@@ -630,7 +685,12 @@ export function validateCatalog(catalog, draft = false, { linkPresets = catalog?
       `Проверь список заменяемых фиксов. Запись — ${id}`,
     );
     check(
-      draft || !isFixOrConnector(type) || autoWithMaps || requires.length || requiresAny.length,
+      draft ||
+        !isFixOrConnector(type) ||
+        autoWithMaps ||
+        manualSelection ||
+        requires.length ||
+        requiresAny.length,
       `Для фикса или коннектора укажи, какие записи должны быть выбраны. Запись — ${id}`,
     );
     check(
@@ -668,8 +728,20 @@ export function validateCatalog(catalog, draft = false, { linkPresets = catalog?
     }
     if (visited.has(id)) return;
     visiting.add(id);
-    const { requires = [], requiresAny = [], replaces = [], disabledByMaps = [] } = byId.get(id);
-    for (const dependency of [...requires, ...requiresAny, ...replaces, ...disabledByMaps]) {
+    const {
+      requires = [],
+      requiresAny = [],
+      replaces = [],
+      disabledByMaps = [],
+      autoWithAllMaps = [],
+    } = byId.get(id);
+    for (const dependency of [
+      ...requires,
+      ...requiresAny,
+      ...replaces,
+      ...disabledByMaps,
+      ...autoWithAllMaps,
+    ]) {
       visit(dependency);
     }
     visiting.delete(id);

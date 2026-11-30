@@ -683,6 +683,65 @@ test('conflicts block adding in both directions without clearing the selected ma
   );
 });
 
+test('adding ProMods to Gold replaces the Gold fixes with QS Map Final Fix', () => {
+  const load = (file) =>
+    JSON.parse(readFileSync(new URL(`../content/combo-builder/${file}`, import.meta.url), 'utf8'));
+  const release = load('ets2-1.62.json');
+  const { preset } = load('presets/ets2-gold-russia-combo-1.62.json');
+  const europe = 'promods-eu-def-v285';
+  const middleEast = 'promods-me-defmap-v285';
+  const beyond = 'beyond-by-terramaps-1';
+  const redSea = 'gmc-red-sea-map-beyond-pmme-rc-beyond-pm-rc-fix';
+  const rusmap = 'rusmap-def-v2-55-unofficial';
+  const finalFix = 'qs-map-final-fix';
+  assert.equal(release.entries.find(({ id }) => id === finalFix).type, 'fix');
+  const gold = ['qs-gold-russia-combo-fix', 'qs-gold-russia-final-fix'];
+  const goldComboFix = release.entries.find(({ id }) => id === gold[0]);
+
+  assert.equal(goldComboFix.type, 'fix');
+  assert.ok(gold.every((id) => resolveCombo(release, preset.selection).active.has(id)));
+  const custom = resolveCombo(release, preset.selection.filter((id) => id !== goldComboFix.id));
+  assert.ok(gold.every((id) => !custom.active.has(id)));
+  for (const selection of [[], [europe], [rusmap]]) {
+    assert.ok(!resolveCombo(release, selection).active.has(finalFix));
+  }
+  assert.ok(resolveCombo(release, [finalFix]).manual.has(finalFix));
+  assert.ok(resolveCombo(release, [europe, rusmap]).active.has(finalFix));
+  const withoutEurope = removeFromCombo(release, [europe, rusmap], europe).selection;
+  assert.ok(!resolveCombo(release, withoutEurope).active.has(finalFix));
+
+  for (const [id, dependencies] of [
+    [europe, []],
+    [middleEast, [europe]],
+    [redSea, [europe, middleEast, beyond]],
+  ]) {
+    const next = addToCombo(release, preset.selection, id, { replaceConflicts: true });
+    const result = resolveCombo(release, next.selection);
+    assert.deepEqual(next.conflicts, []);
+    assert.deepEqual(result.conflicts, []);
+    assert.ok([id, ...dependencies, rusmap, finalFix].every((item) => result.active.has(item)));
+    assert.deepEqual(result.reasons.get(finalFix), [rusmap, europe]);
+    assert.ok(gold.every((item) => next.alsoDisabled.includes(item)));
+  }
+});
+
+test('replacing a conflict preserves the original selection when the requested map needs both sides', () => {
+  const selection = ['eurafrica'];
+  const requested = {
+    id: 'requested-map',
+    type: 'map',
+    files: [],
+    requires: ['eurafrica', 'maghreb'],
+  };
+  const next = addToCombo(
+    { ...catalog, entries: [...catalog.entries, requested] },
+    selection,
+    requested.id,
+    { replaceConflicts: true },
+  );
+  assert.deepEqual(next, { selection, conflicts: catalog.conflicts });
+});
+
 test('SibirMap variants switch atomically and recalculate only their matching connectors and fixes', () => {
   assert.deepEqual(
     resolveCombo(catalog, ['sibir-fv']).files.map(({ key }) => key),
@@ -713,12 +772,19 @@ test('disabling a map recalculates connectors without reporting them as selected
 test('a map with alternative dependencies stays enabled when switching editions', () => {
   const fv = makeEntry('fv', 'map', { family: 'siberia', variant: 'free' });
   const sv = makeEntry('sv', 'map', {
-    family: 'siberia', variant: 'support', paid: true, freeReplacement: fv.id,
+    family: 'siberia',
+    variant: 'support',
+    paid: true,
+    freeReplacement: fv.id,
   });
   const extension = makeEntry('extension', 'map', { requiresAny: [fv.id, sv.id] });
   const entries = [fv, sv, extension];
   const release = {
-    game: 'ets2', version: '1.62', entries, presets: [], conflicts: [],
+    game: 'ets2',
+    version: '1.62',
+    entries,
+    presets: [],
+    conflicts: [],
     order: entries.map(({ id }) => ({ key: id, name: id })),
   };
   validateCatalog(release, true);

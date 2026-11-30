@@ -12,12 +12,18 @@ import Video from '../../components/Video/Video';
 import {
   addToCombo,
   entriesByLoadOrder,
+  isAutoWithAllMaps,
   isSelectable,
   removeFromCombo,
   resolveCombo,
 } from '../../lib/comboBuilder';
 import { youtubeVideoId } from '../../lib/content';
-import { comboPath, combinedPresetPairs, isCatalogCombo, presetCombo } from '../../lib/presetCombos';
+import {
+  comboPath,
+  combinedPresetPairs,
+  isCatalogCombo,
+  presetCombo,
+} from '../../lib/presetCombos';
 import { diffPresetEntries } from '../../lib/presetReleases';
 import {
   EntryBadge,
@@ -26,6 +32,7 @@ import {
   OrderList,
   OrderProfileInstall,
   RemovePaidEntriesButton,
+  removalHint,
 } from './ComboBuilder';
 import ShareCombo from './ShareCombo';
 import s from './ComboBuilder.module.css';
@@ -73,7 +80,12 @@ export default function PresetContent({ catalog, preset, share = true }) {
       )
     : new Map(
         catalog.entries
-          .filter((entry) => isSelectable(entry) && result.active.has(entry.id))
+          .filter(
+            (entry) =>
+              isSelectable(entry) &&
+              result.active.has(entry.id) &&
+              !isAutoWithAllMaps(entry, result.active),
+          )
           .map(({ id }) => [id, removeFromCombo(catalog, selection, id, result.active)]),
       );
 
@@ -445,11 +457,12 @@ function InactiveMods({ catalog, selection, active, byId, onChange }) {
   const inactive = entriesByLoadOrder(catalog).filter(
     (entry) => isSelectable(entry) && !active.has(entry.id),
   );
-  const matches = inactive.filter((entry) =>
-    (type === 'all' || entry.type === type) &&
-    `${entry.title} ${t(entry.title)} ${entry.family || ''} ${entry.variant || ''}`
-      .toLowerCase()
-      .includes(query.trim().toLowerCase()),
+  const matches = inactive.filter(
+    (entry) =>
+      (type === 'all' || entry.type === type) &&
+      `${entry.title} ${t(entry.title)} ${entry.family || ''} ${entry.variant || ''}`
+        .toLowerCase()
+        .includes(query.trim().toLowerCase()),
   );
   return (
     <>
@@ -468,7 +481,8 @@ function InactiveMods({ catalog, selection, active, byId, onChange }) {
       {matches.length ? (
         <ul className={s.inactiveMods}>
           {matches.map((entry) => {
-            const candidate = addToCombo(catalog, selection, entry.id);
+            const candidate = addToCombo(catalog, selection, entry.id, { replaceConflicts: true });
+            const hint = removalHint(candidate.alsoDisabled, byId, t);
             return (
               <li key={entry.id}>
                 <div className={s.inactiveRow}>
@@ -491,6 +505,7 @@ function InactiveMods({ catalog, selection, active, byId, onChange }) {
                   </button>
                 </div>
                 <ConflictList rules={candidate.conflicts} byId={byId} />
+                {hint && <p className={s.reason}>{hint}</p>}
               </li>
             );
           })}

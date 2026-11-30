@@ -10,6 +10,7 @@ import {
   entryBadge,
   entryTypeLabels,
   entriesByLoadOrder,
+  isAutoWithAllMaps,
   isSelectable,
   removeFromCombo,
   removePaidEntries,
@@ -148,6 +149,7 @@ export function Builder({
   const byId = new Map(catalog.entries.map((entry) => [entry.id, entry]));
   const groups = new Map();
   for (const entry of entriesByLoadOrder(catalog).filter(isSelectable)) {
+    if (entry.type !== 'map' && entry.type !== 'mod') continue;
     if (filter === 'enabled' && !result.active.has(entry.id)) continue;
     if ((filter === 'map' || filter === 'mod') && entry.type !== filter) continue;
     const name = `${entry.title} ${t(entry.title)} ${entry.family || ''} ${entry.variant || ''} ${entry.id}`;
@@ -255,13 +257,14 @@ export function Builder({
                   const enabled = result.active.has(entry.id);
                   const next = enabled
                     ? removeFromCombo(catalog, selection, entry.id, result.active)
-                    : addToCombo(catalog, selection, entry.id);
+                    : addToCombo(catalog, selection, entry.id, { replaceConflicts: true });
                   return (
                     <BuilderEntry
                       key={entry.id}
                       entry={entry}
                       enabled={enabled}
                       conflicts={next.conflicts?.map(conflictText) ?? []}
+                      automatic={enabled && isAutoWithAllMaps(entry, result.active)}
                       warning={removalHint(next.alsoDisabled, byId, t)}
                       descriptionGroup={descriptionGroup}
                       onToggle={(button) => {
@@ -314,10 +317,18 @@ export function Builder({
   );
 }
 
-function BuilderEntry({ entry, enabled, conflicts, warning, descriptionGroup, onToggle }) {
+function BuilderEntry({
+  entry,
+  enabled,
+  conflicts,
+  automatic,
+  warning,
+  descriptionGroup,
+  onToggle,
+}) {
   const { t } = useTranslation();
   const hintId = useId();
-  const blocked = conflicts.length > 0;
+  const blocked = automatic || conflicts.length > 0;
   const name = t(entry.variant || entry.title);
   return (
     <div className={s.card} data-enabled={enabled}>
@@ -349,6 +360,7 @@ function BuilderEntry({ entry, enabled, conflicts, warning, descriptionGroup, on
       </button>
       {(blocked || warning) && (
         <div id={hintId} className={s.cardHint}>
+          {automatic && <p className={s.reason}>{t('Подключено автоматически')}</p>}
           {warning && <p className={s.reason}>{warning}</p>}
           {conflicts.map((conflict) => (
             <p key={conflict} className={s.reason}>
@@ -379,7 +391,7 @@ export function ModVersion({ entry }) {
   return <small className={s.modVersion}>{entry.version || t('Версия неизвестна')}</small>;
 }
 
-function removalHint(ids, byId, t) {
+export function removalHint(ids, byId, t) {
   if (!ids?.length) return '';
   const names = ids.map((id) => t(byId.get(id).title)).join(', ');
   return `${t(ids.length === 1 ? 'Также отключится' : 'Также отключатся')} · ${names}`;
