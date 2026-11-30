@@ -29,7 +29,7 @@ jobs:
         run: python3 -m unittest discover -s deploy -p 'test_publish_site.py'
       - name: Prepare SSH
         env:
-          SSH_KEY: ${{ secrets.SITE_DEPLOY_KEY }}
+          SSH_KEY: ${{ secrets.STOCKHOLM_SITE_DEPLOY_KEY }}
         run: |
           install -d -m 700 ~/.ssh
           printf '%s\n' "$SSH_KEY" > ~/.ssh/quper-site
@@ -37,10 +37,10 @@ jobs:
           cp deploy/ssh_known_hosts ~/.ssh/known_hosts
       - name: Publish site atomically
         env:
-          DEPLOY_HOST: 176.12.65.63
+          DEPLOY_HOST: 193.148.59.17
         run: |
           tar -czf "$RUNNER_TEMP/site.tar.gz" -C dist .
-          ssh -i ~/.ssh/quper-site -o BatchMode=yes -o StrictHostKeyChecking=yes \
+          ssh -p 4224 -i ~/.ssh/quper-site -o BatchMode=yes -o StrictHostKeyChecking=yes \
             -o ConnectTimeout=20 -o ServerAliveInterval=15 \
             "quper-deploy@$DEPLOY_HOST" "publish $GITHUB_SHA" < "$RUNNER_TEMP/site.tar.gz"
       - name: Remove temporary key
