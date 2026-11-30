@@ -1525,11 +1525,12 @@ function PresetEditor({ catalog, commit, onExport, initialId, onOpenProject, bus
               setNotice('Сначала сопоставь все файлы профилей с общим каталогом.');
               return;
             }
+            const version = valueOf(form, 'version');
             const next = {
               id: preset?.id || valueOf(form, 'id'),
               title: valueOf(form, 'title'),
               fileSlug: valueOf(form, 'fileSlug'),
-              version: valueOf(form, 'version'),
+              version,
               boosty: valueOf(form, 'boosty'),
               profile: valueOf(form, 'profile'),
               cloud: valueOf(form, 'cloud'),
@@ -1538,7 +1539,8 @@ function PresetEditor({ catalog, commit, onExport, initialId, onOpenProject, bus
               image: valueOf(form, 'image'),
               hiddenFromCatalog: form.get('hiddenFromCatalog') === 'on' || undefined,
               tags,
-              updatedAt: catalogDate(),
+              updatedAt:
+                preset?.updatedAt && preset.version === version ? preset.updatedAt : catalogDate(),
               selection: [...new Set([...form.getAll('selection'), ...optionalSelection])],
               optionalSelection: tags.includes('server') ? optionalSelection : undefined,
               releases: preset?.releases,

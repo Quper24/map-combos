@@ -1,4 +1,10 @@
 {
+  "Уточняет российские номерные знаки, ограничения скорости и состав трафика. Восстанавливает шрифты дорожных знаков и белорусских номеров. Обязателен в Quper Map Combo и Mega Map Combo. В своей сборке ETS2 1.62.x подключается по желанию, в том числе без карт и дополнительных DLC. Отключите оба Gold-фикса.": "Adjusts Russian license plates, speed limits and traffic. Restores road sign fonts and Belarusian license plates. Required in Quper Map Combo and Mega Map Combo. Optional in custom ETS2 1.62.x combos, including those without maps or additional DLC. Disable both Gold fixes.",
+  "Общие ресурсы для QS Gold Russia Combo Fix в Gold Russia Combo на ETS2 1.62.x. Ставьте непосредственно над QS Gold Russia Combo Fix.": "Shared resources for QS Gold Russia Combo Fix in Gold Russia Combo on ETS2 1.62.x. Place directly above QS Gold Russia Combo Fix.",
+  "Только для поддерживаемого состава Gold Russia Combo на ETS2 1.62.x. Требует QS Gold Russia Final Fix 1.0.1, RusMap 2.55 UNOFFICIAL, DonbassMap 1.59, The Great Steppe 1.7.1 и Project Chernozemye 2.1.3. Ставьте непосредственно под QS Gold Russia Final Fix. Остальные карты, коннекторы и локальные фиксы берите из порядка загрузки Gold.": "For the supported Gold Russia Combo setup on ETS2 1.62.x. Requires QS Gold Russia Final Fix 1.0.1, RusMap 2.55 UNOFFICIAL, DonbassMap 1.59, The Great Steppe 1.7.1 and Project Chernozemye 2.1.3. Place directly below QS Gold Russia Final Fix. Follow the Gold load order for the remaining maps, connectors and local fixes.",
+  "Выбери один набор финальных фиксов.": "Choose one set of final fixes.",
+  "Позиция несовместима с QS Gold Russia Combo Fix.": "This item conflicts with QS Gold Russia Combo Fix.",
+  "QS ProMods FLD Combo Fix · без Middle East": "QS ProMods FLD Combo Fix · without Middle East",
   "Фризы с собственным прицепом в ETS2 и ATS? | Cargo Control": "Stutters with your own trailer in ETS2 and ATS? | Cargo Control",
   "Смотреть обзор": "Watch the overview",
   "Обзор программы Quper TruckKit": "Quper TruckKit overview",
