@@ -33,6 +33,7 @@ const newestFirst = (left, right) => right.localeCompare(left, 'en', { numeric: 
 function comboCard({
   id,
   slug,
+  aliases,
   title,
   version_game,
   version,
@@ -46,6 +47,7 @@ function comboCard({
   return {
     id,
     slug,
+    aliases,
     title,
     version_game,
     version,

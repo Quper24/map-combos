@@ -2,8 +2,7 @@ import { comboPath } from './presetCombos.js';
 
 export const defaultMetadata = {
   title: 'Quper Simulator — Весь мир у наших колёс',
-  description:
-    'Сборки карт для ETS2 и ATS, моды, плагины и инструменты Quper Simulator.',
+  description: 'Сборки карт для ETS2 и ATS, моды, плагины и инструменты Quper Simulator.',
   image: '/img/quper-social-cover-v2.png',
   path: '/',
 };
@@ -60,8 +59,10 @@ export function modMetadata(mod) {
 
 export function metadataForPath(path, combos = [], mods = []) {
   path = path.replace(/\/+$/, '') || '/';
-  const combo = combos.find((item) =>
-    [comboPath(item), `/combos/${item.id}`, item.slug && `/combos/${item.slug}`].includes(path),
+  const combo = combos.find(
+    (item) =>
+      [comboPath(item), `/combos/${item.id}`, item.slug && `/combos/${item.slug}`].includes(path) ||
+      item.aliases?.some((alias) => path === `/combos/${alias}`),
   );
   if (combo) return comboMetadata(combo);
   const mod = mods.find((item) => `/mods/${item.id}` === path);

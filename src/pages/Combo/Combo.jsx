@@ -14,8 +14,9 @@ export default function Combo({ root = false }) {
   const { slug } = useParams();
   const { search, hash } = useLocation();
   const card =
-    allCombos.find((item) => item.slug === slug || item.id === slug) ||
-    editorDraftCombos().find((item) => item.id === slug);
+    allCombos.find(
+      (item) => item.slug === slug || item.id === slug || (!root && item.aliases?.includes(slug)),
+    ) || editorDraftCombos().find((item) => item.id === slug);
   const legacyPath = `/combos/${encodeURIComponent(slug)}`;
   const requestedPath = root ? `/${slug}` : legacyPath;
   const destination = card ? comboPath(card) : legacyPath;

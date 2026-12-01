@@ -1580,6 +1580,7 @@ function PresetEditor({ catalog, commit, onExport, initialId, onOpenProject, bus
               id: preset?.id || valueOf(form, 'id'),
               title: valueOf(form, 'title'),
               fileSlug: valueOf(form, 'fileSlug'),
+              aliases: preset?.aliases,
               version,
               boosty: valueOf(form, 'boosty'),
               profile: valueOf(form, 'profile'),

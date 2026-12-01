@@ -80,6 +80,7 @@ export function presetCombo(catalog, preset) {
   return {
     id: `${catalog.game}-${catalog.version.replace('.', '-')}-${preset.id}`,
     slug: preset.slug || `${presetName(catalog, preset)}-${catalog.version.replace('.', '')}`,
+    aliases: preset.aliases,
     title: preset.title,
     hiddenFromCatalog: preset.hiddenFromCatalog,
     version_game: catalog.version,

@@ -23,6 +23,7 @@ for (const combo of combos) {
   paths.add(comboPath(combo));
   paths.add(`/combos/${combo.id}`);
   if (combo.slug) paths.add(`/combos/${combo.slug}`);
+  for (const alias of combo.aliases || []) paths.add(`/combos/${alias}`);
 }
 for (const mod of mods) paths.add(`/mods/${mod.id}`);
 const template = await readFile('dist/index.html', 'utf8');

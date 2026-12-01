@@ -126,6 +126,24 @@ for (const combo of allCombos) {
   check(!comboSlugs.has(combo.slug), `${combo.id}: duplicate combo URL ${combo.slug}`);
   comboSlugs.add(combo.slug);
 }
+const comboAliases = new Set();
+for (const combo of allCombos) {
+  if (combo.aliases === undefined) continue;
+  check(Array.isArray(combo.aliases), `${combo.id}: invalid combo aliases`);
+  if (!Array.isArray(combo.aliases)) continue;
+  for (const alias of combo.aliases) {
+    check(
+      typeof alias === 'string' &&
+        /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(alias) &&
+        !comboIds.has(alias) &&
+        !comboSlugs.has(alias) &&
+        !comboAliases.has(alias) &&
+        !['builder', 'editor'].includes(alias),
+      `${combo.id}: invalid or duplicate combo alias ${alias}`,
+    );
+    comboAliases.add(alias);
+  }
+}
 const modIds = ids(mods, 'mod');
 const videoIds = ids(videos, 'video');
 const serverIds = new Set();
@@ -144,7 +162,9 @@ for (const group of serverGroups) {
     `${group.game}: server list missing`,
   );
   if (group.combo) {
-    const combo = allCombos.find((item) => item.id === group.combo.id);
+    const combo = allCombos.find(
+      (item) => item.id === group.combo.id || item.aliases?.includes(group.combo.id),
+    );
     check(!!combo, `${group.game}: missing server combo ${group.combo.id}`);
     check(
       combo?.tags.includes(group.game) && combo?.tags.includes('server'),

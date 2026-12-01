@@ -23,7 +23,7 @@
     "game": "ats",
     "title": "American Truck Simulator",
     "combo": {
-      "id": "ats-server-map-161",
+      "id": "ats-server-ats-1-62",
       "label": "ATS CONVOY COMBO"
     },
     "servers": [
@@ -34,8 +34,8 @@
       },
       {
         "id": "ats-vtcbase",
-        "name": "Quper Simulator | v1.61 | MAIN SERVER | VTCBase.com",
-        "sessionId": "85568392936116601/147"
+        "name": "Quper Simulator | v1.62 | MAIN SERVER | VTCBase.com",
+        "sessionId": "85568392935359104/147"
       }
     ]
   }
