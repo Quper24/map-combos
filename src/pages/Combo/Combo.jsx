@@ -79,6 +79,11 @@ export default function Combo({ root = false }) {
             </span>
           )}
         </div>
+        {combo.slug === 'ets2-quper-map-combo-ets2-162' && (
+          <p className={s.verification}>
+            ModsFire creator verification <code>MF-VERIFY-A07820C9CD9D1164</code>
+          </p>
+        )}
       </header>
       {archived && (
         <aside className={s.archive}>
