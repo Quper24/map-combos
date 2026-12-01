@@ -1599,7 +1599,7 @@
   "Добавляет вымышленную дорогу из Сегежи в RusMap VK до Северодвинска в Project Russia.": "Adds a fictional road from Segezha in RusMap VK to Severodvinsk in Project Russia.",
   "Возвращает две автобусные остановки в Мантурове.": "Restores two coach stops in Manturovo.",
   "Добавляет вымышленное дорожное соединение между Project Russia и Kirov Map.": "Adds a fictional road connection between Project Russia and Kirov Map.",
-  "Соединяет Донбасс с Project Russia и Project Chernozemye. Возвращает Коломну и остановки в Рязани и Воронеже, исправляет конфликты компаний, растительности, моделей АЗС и трафика.": "Connects Donbass to Project Russia and Project Chernozemye. Restores Kolomna and stops in Ryazan and Voronezh, and fixes conflicts involving companies, vegetation, fuel station models, and traffic.",
+  "Соединяет Донбасс с Project Russia и Project Chernozemye. Для стыка с Donbass на участке Воронеж — Ростов требуется RFEX. Возвращает Коломну и остановки в Рязани и Воронеже, исправляет конфликты компаний, растительности, моделей АЗС и трафика.": "Connects Donbass to Project Russia and Project Chernozemye. RFEX is required for the connection to Donbass between Voronezh and Rostov. Restores Kolomna and stops in Ryazan and Voronezh, and fixes conflicts involving companies, vegetation, fuel station models, and traffic.",
   "Соединяет Project Chernozemye с Project Russia.": "Connects Project Chernozemye to Project Russia.",
   "Расширяет дорожную сеть России и добавляет новые пункты доставки.": "Expands Russia’s road network and adds delivery destinations.",
   "Добавляет Саратов и населённые пункты Саратовской области.": "Adds Saratov and settlements in Saratov Oblast.",

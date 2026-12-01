@@ -695,7 +695,8 @@ test('Donbass extensions pull in dependencies with either ROEX edition', () => {
   const donbass = 'donbassmap-159';
   const chernozemye = 'project-chernozemye-2-1-3';
   const projectRussia = 'projectrussia';
-  const regionalTriggers = [chernozemye, 'rfex', projectRussia];
+  const rfex = 'rfex';
+  const regionalTriggers = [chernozemye, rfex, projectRussia];
   const connect = (selection, id) => {
     const next = addToCombo(release, selection, id, { replaceConflicts: true });
     assert.deepEqual(next.conflicts, []);
@@ -718,7 +719,7 @@ test('Donbass extensions pull in dependencies with either ROEX edition', () => {
     for (const id of regionalTriggers) {
       const { active } = connect(base, id);
       assert.ok(
-        [roex, extended, regional, chernozemye, projectRussia, id].every((key) => active.has(key)),
+        [roex, extended, regional, ...regionalTriggers].every((key) => active.has(key)),
       );
       const withoutRoex = resolveCombo(release, [donbass, id]);
       assert.ok(!withoutRoex.active.has(regional));
