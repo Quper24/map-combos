@@ -1,5 +1,19 @@
 [
   {
+    "id": "gold-russia-map-combo-162",
+    "title": "Сборка карт России для ETS2 1.62 | Gold Russia Map Combo",
+    "game": "ets2",
+    "category": "combos",
+    "thumbnail": "/img/combo-builder/fad914e8a218d1f576da5b14b236512a184d9c941dff380d0f36c464e93cde02.webp",
+    "platforms": {
+      "youtube": "https://youtu.be/DUwV8sYRfBs",
+      "rutube": "https://rutube.ru/video/b45c61120b5d20081510702d1c3636fc/"
+    },
+    "relatedComboIds": ["ets2-1-62-gold-russia-combo"],
+    "relatedModIds": [],
+    "publishedAt": "2026-12-01"
+  },
+  {
     "id": "cargo-control-ets2-ats-review",
     "title": "Фризы с собственным прицепом в ETS2 и ATS? | Cargo Control",
     "game": "ets2",
