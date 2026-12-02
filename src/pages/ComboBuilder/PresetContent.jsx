@@ -168,9 +168,9 @@ export default function PresetContent({ catalog, preset, share = true }) {
             <OrderProfileInstall catalog={catalog} files={result.files} title={orderTitle} />
           </ComboDisclosure>
         )}
-        {preset.video && (
+        {(preset.video || preset.videoRutube) && (
           <ComboDisclosure name={accordion} title="Видеообзор сборки">
-            <PresetVideo url={preset.video} title={preset.title} />
+            <PresetVideo url={preset.video} rutube={preset.videoRutube} title={preset.title} />
           </ComboDisclosure>
         )}
         <ComboDisclosure name={accordion} title="Перед запуском">
@@ -453,16 +453,19 @@ function ReleaseChanges({ previous, current }) {
   );
 }
 
-function PresetVideo({ url, title }) {
+function PresetVideo({ url, rutube, title }) {
   const { t } = useTranslation();
-  const youtube = ['youtube.com', 'www.youtube.com', 'm.youtube.com', 'youtu.be'].includes(
-    new URL(url).hostname,
-  );
+  const youtube =
+    url &&
+    ['youtube.com', 'www.youtube.com', 'm.youtube.com', 'youtu.be'].includes(new URL(url).hostname);
   const videoId = youtube ? youtubeVideoId(url) : null;
   return /^[\w-]{11}$/.test(videoId || '') ? (
-    <Video videoId={videoId} title={t(title)} platforms={{ youtube: url }} />
+    <Video videoId={videoId} title={t(title)} platforms={{ youtube: url, rutube }} />
   ) : (
-    <ExternalLink href={url}>{t('Смотреть видео')}</ExternalLink>
+    <>
+      {url && <ExternalLink href={url}>{t('Смотреть видео')}</ExternalLink>}
+      {rutube && <ExternalLink href={rutube}>{t('Смотреть на Rutube')}</ExternalLink>}
+    </>
   );
 }
 

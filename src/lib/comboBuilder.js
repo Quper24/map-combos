@@ -838,7 +838,7 @@ export function validateCatalog(catalog, draft = false, { linkPresets = catalog?
         : (draft && preset.profile === undefined) || isDownloadLink(preset.profile),
       `Укажи HTTPS-ссылку на готовый профиль. Сборка — ${preset.id}`,
     );
-    for (const field of ['cloud', 'company'])
+    for (const field of ['cloud', 'company', 'videoRutube'])
       check(
         preset[field] === undefined || isDownloadLink(preset[field]),
         `Invalid ${field} link: ${preset.id}`,

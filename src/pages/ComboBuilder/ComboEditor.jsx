@@ -1587,6 +1587,7 @@ function PresetEditor({ catalog, commit, onExport, initialId, onOpenProject, bus
               cloud: valueOf(form, 'cloud'),
               company: valueOf(form, 'company'),
               video: valueOf(form, 'video'),
+              videoRutube: valueOf(form, 'videoRutube'),
               image: valueOf(form, 'image'),
               hiddenFromCatalog: form.get('hiddenFromCatalog') === 'on' || undefined,
               tags,
@@ -1662,6 +1663,12 @@ function PresetEditor({ catalog, commit, onExport, initialId, onOpenProject, bus
             name="video"
             type="url"
             defaultValue={preset?.video}
+          />
+          <Field
+            label="Ссылка на видеообзор в Rutube"
+            name="videoRutube"
+            type="url"
+            defaultValue={preset?.videoRutube}
           />
           <EditorImageField initialPath={preset?.image} label="Загрузить обложку для карточки" />
           <fieldset className={s.choices}>
