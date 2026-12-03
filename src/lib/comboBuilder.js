@@ -225,6 +225,34 @@ export function addToCombo(catalog, selection, id, { replaceConflicts = false } 
   };
 }
 
+export function catalogWithoutDlc(catalog, dlc) {
+  const allowed = new Set(
+    catalog.entries.filter((entry) => !entry.dlcs?.includes(dlc)).map(({ id }) => id),
+  );
+  let size;
+  do {
+    size = allowed.size;
+    for (const { id, requires, requiresAny } of catalog.entries) {
+      if (
+        requires?.some((dep) => !allowed.has(dep)) ||
+        (requiresAny?.length && !requiresAny.some((dep) => allowed.has(dep)))
+      ) {
+        allowed.delete(id);
+      }
+    }
+  } while (size !== allowed.size);
+  return {
+    ...catalog,
+    entries: catalog.entries
+      .filter(({ id }) => allowed.has(id))
+      .map((entry) =>
+        entry.requiresAny?.some((dep) => !allowed.has(dep))
+          ? { ...entry, requiresAny: entry.requiresAny.filter((dep) => allowed.has(dep)) }
+          : entry,
+      ),
+  };
+}
+
 export function removePaidEntries(catalog, selection, active) {
   const paid = catalog.entries.filter((entry) => entry.paid && active.has(entry.id));
   if (!paid.length) return selection;

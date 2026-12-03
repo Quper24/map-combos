@@ -12,6 +12,7 @@ import Icon from '../../components/ui/Icon';
 import Video from '../../components/Video/Video';
 import {
   addToCombo,
+  catalogWithoutDlc,
   entriesByLoadOrder,
   isAutoWithAllMaps,
   isSelectable,
@@ -39,7 +40,7 @@ import ShareCombo from './ShareCombo';
 import s from './ComboBuilder.module.css';
 import page from '../Combo/Combo.module.css';
 
-export default function PresetContent({ catalog, preset, share = true }) {
+export default function PresetContent({ catalog: fullCatalog, preset, share = true }) {
   const { t } = useTranslation();
   const heading = useId();
   const accordion = `combo-info-${heading}`;
@@ -51,18 +52,29 @@ export default function PresetContent({ catalog, preset, share = true }) {
   const requiredSelection = preset.selection.filter((id) => !optionalIds.has(id));
   const defaultSelection = server ? requiredSelection : preset.selection;
   const [selection, setSelection] = useState(defaultSelection);
+  const [withoutCoaches, setWithoutCoaches] = useState(false);
+  const catalog = useMemo(
+    () => (withoutCoaches ? catalogWithoutDlc(fullCatalog, 'Coaches') : fullCatalog),
+    [fullCatalog, withoutCoaches],
+  );
   const result = useMemo(
     () => resolveCombo(catalog, selection, { server }),
     [catalog, selection, server],
   );
   const byId = new Map(catalog.entries.map((entry) => [entry.id, entry]));
   const original =
+    !withoutCoaches &&
     selection.length === defaultSelection.length &&
     defaultSelection.every((id) => selection.includes(id));
-  const pairs = combinedPresetPairs(catalog).filter(
-    ({ preset: pair }) => !resolveCombo(catalog, pair.selection).conflicts.length,
+  const pairs = combinedPresetPairs(fullCatalog).filter(
+    ({ preset: pair }) => !resolveCombo(fullCatalog, pair.selection).conflicts.length,
   );
-  const selectedPair = pairs.find(({ preset: pair }) => sameSelection(selection, pair.selection));
+  const selectedPair = pairs.find(({ preset: pair }) =>
+    sameSelection(
+      selection,
+      withoutCoaches ? pair.selection.filter((id) => byId.has(id)) : pair.selection,
+    ),
+  );
   const activePair = selectedPair
     ? presetCombo(catalog, selectedPair.preset)
     : preset.composition
@@ -75,7 +87,15 @@ export default function PresetContent({ catalog, preset, share = true }) {
           isCatalogCombo(combined) && (mapPreset.id === preset.id || modPreset.id === preset.id),
       );
   const canUseOrder = result.files.length > 0 && !result.conflicts.length;
-  const orderTitle = activePair?.title || (original ? preset.title : 'Своя сборка');
+  const orderTitle = withoutCoaches
+    ? 'Своя сборка'
+    : activePair?.title || (original ? preset.title : 'Своя сборка');
+  const canCustomize =
+    !server &&
+    ((!activePair && relatedPairs.length > 0) ||
+      result.files.some(({ entry }) => entry.paid) ||
+      result.dlcs.includes('Coaches') ||
+      !original);
   const removals = server
     ? new Map(
         preset.selection
@@ -98,9 +118,6 @@ export default function PresetContent({ catalog, preset, share = true }) {
       <aside aria-label={t('Информация о сборке')}>
         <h2>{t('Информация о сборке')}</h2>
         <div className={s.toolbar}>
-          {(original || server) && preset.profile && (
-            <ExternalLink href={preset.profile}>{t('Готовый профиль')}</ExternalLink>
-          )}
           {preset.boosty && (
             <ExternalLink className="button button-boosty" href={preset.boosty}>
               {t(
@@ -134,34 +151,79 @@ export default function PresetContent({ catalog, preset, share = true }) {
               {t('Скачать комплект из ВТК компании')}
             </ExternalLink>
           )}
-          {!server && (
+          {(original || server) && preset.profile && (
+            <ExternalLink href={preset.profile}>{t('Готовый профиль')}</ExternalLink>
+          )}
+        </div>
+        {canCustomize && (
+          <section className={s.selectionPanel}>
+            <h3>{t('Настроить состав сборки')}</h3>
+            {!activePair && relatedPairs.length > 0 && (
+              <ComboCompositionAction
+                t={t}
+                catalog={catalog}
+                pairs={relatedPairs}
+                preset={preset}
+                selection={selection}
+                onSelect={setSelection}
+                withoutCoaches={withoutCoaches}
+              />
+            )}
             <RemovePaidEntriesButton
               catalog={catalog}
               selection={selection}
               active={result.active}
               onRemove={setSelection}
+              description="В текущем составе останутся общедоступные бесплатные карты и моды."
             />
-          )}
-          {!original && (
-            <button
-              type="button"
-              className="button button-secondary"
-              onClick={() => setSelection(defaultSelection)}
-            >
-              {t('Вернуть исходную сборку')}
-            </button>
-          )}
-          {!server && !activePair && relatedPairs.length > 0 && (
-            <ComboCompositionAction
-              t={t}
-              catalog={catalog}
-              pairs={relatedPairs}
-              preset={preset}
-              selection={selection}
-              onSelect={setSelection}
-            />
-          )}
-        </div>
+            {result.dlcs.includes('Coaches') && (
+              <div className={s.selectionAction}>
+                <button
+                  type="button"
+                  className="button button-secondary"
+                  aria-describedby={`coaches-${heading}`}
+                  onClick={() => {
+                    const filtered = catalogWithoutDlc(fullCatalog, 'Coaches');
+                    const available = new Set(filtered.entries.map(({ id }) => id));
+                    setSelection(selection.filter((id) => available.has(id)));
+                    setWithoutCoaches(true);
+                  }}
+                >
+                  {t('Играть без DLC Coaches')}
+                </button>
+                <p id={`coaches-${heading}`}>
+                  {t(
+                    'Для тех, у кого нет DLC Coaches. Убирает моды и фиксы, которым нужно это дополнение.',
+                  )}
+                </p>
+              </div>
+            )}
+            {withoutCoaches && (
+              <p className={s.selectionStatus} role="status">
+                {t('Состав без DLC Coaches применён.')}
+              </p>
+            )}
+            {withoutCoaches && (
+              <p>
+                {t(
+                  'Фиксы с другими правками остаются. Если игра требует Coaches для такого файла, нужен обновлённый архив фикса.',
+                )}
+              </p>
+            )}
+            {!original && (
+              <button
+                type="button"
+                className="button button-secondary"
+                onClick={() => {
+                  setSelection(defaultSelection);
+                  setWithoutCoaches(false);
+                }}
+              >
+                {t('Вернуть исходную сборку')}
+              </button>
+            )}
+          </section>
+        )}
         {server && <ServerGuideCallout />}
         {canUseOrder && (
           <ComboDisclosure name={accordion} title="Автоматическая расстановка модов">
@@ -223,7 +285,7 @@ export default function PresetContent({ catalog, preset, share = true }) {
         <h2 id={heading}>{t('Порядок карт и модов')}</h2>
         <p role="status">
           {t(
-            activePair
+            activePair && !withoutCoaches
               ? 'Официальная сборка карт и модов'
               : original
                 ? 'Готовая сборка'
@@ -232,7 +294,7 @@ export default function PresetContent({ catalog, preset, share = true }) {
           · {t('Файлов — ')}
           {result.files.length}
         </p>
-        {activePair && !preset.composition && (
+        {activePair && !preset.composition && !withoutCoaches && (
           <p>
             <Link className="text-link" to={comboPath(activePair)}>
               {t('Короткая ссылка на сборку карт и модов')}
@@ -243,8 +305,9 @@ export default function PresetContent({ catalog, preset, share = true }) {
           <ShareCombo
             catalog={catalog}
             selection={selection}
+            withoutCoaches={withoutCoaches}
             shortPath={
-              activePair
+              activePair && !withoutCoaches
                 ? comboPath(activePair)
                 : original
                   ? comboPath(presetCombo(catalog, preset))
@@ -276,7 +339,16 @@ export default function PresetContent({ catalog, preset, share = true }) {
 const sameSelection = (left = [], right = []) =>
   left.length === right.length && left.every((id) => right.includes(id));
 
-function ComboCompositionAction({ t, catalog, pairs, preset, selection, onSelect }) {
+function ComboCompositionAction({
+  t,
+  catalog,
+  pairs,
+  preset,
+  selection,
+  onSelect,
+  withoutCoaches,
+}) {
+  const hint = useId();
   const isMapPreset = pairs[0].mapPreset.id === preset.id;
   const mapPresets = [
     ...new Map(pairs.map((pair) => [pair.mapPreset.id, pair.mapPreset])).values(),
@@ -302,7 +374,7 @@ function ComboCompositionAction({ t, catalog, pairs, preset, selection, onSelect
   const conflicts = composition.conflicts.length > 0 || result.conflicts.length > 0;
 
   return (
-    <div className={s.compositionAction}>
+    <div className={s.selectionAction}>
       {!isMapPreset && mapPresets.length > 1 && (
         <label className={s.field}>
           {t('Сборка карт')}
@@ -318,11 +390,22 @@ function ComboCompositionAction({ t, catalog, pairs, preset, selection, onSelect
       <button
         type="button"
         className="button button-secondary"
+        aria-describedby={isMapPreset ? hint : undefined}
         disabled={conflicts}
         onClick={() => onSelect(combinedSelection)}
       >
         {t(action)}
       </button>
+      {isMapPreset && (
+        <p id={hint}>
+          {t(
+            withoutCoaches
+              ? 'Добавит моды из выбранной сборки, совместимые с режимом без DLC Coaches.'
+              : 'Добавит все моды из сборки',
+          )}{' '}
+          {!withoutCoaches && <strong>{t(pair.modPreset.title)}</strong>}
+        </p>
+      )}
       {conflicts && <p role="alert">{t('В этой комбинации есть конфликтующие позиции.')}</p>}
     </div>
   );

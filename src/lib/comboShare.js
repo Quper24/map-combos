@@ -58,8 +58,9 @@ function decodeIndexes(value) {
   return shift === 0 ? indexes : null;
 }
 
-export function comboSharePath(catalog, selection) {
+export function comboSharePath(catalog, selection, { withoutCoaches = false } = {}) {
   const query = new URLSearchParams({ release: catalogKey(catalog) });
+  if (withoutCoaches) query.set('withoutCoaches', '1');
   const entries = new Map(catalog.entries.map(({ id, shareIndex }) => [id, shareIndex]));
   const indexes = [...new Set(selection.map((id) => entries.get(id)))].sort((a, b) => a - b);
   if (indexes.some((index) => !Number.isSafeInteger(index) || index < 0)) {

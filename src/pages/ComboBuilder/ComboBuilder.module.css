@@ -605,10 +605,35 @@
   gap: 12px;
 }
 
-.compositionAction {
+.selectionPanel {
   display: grid;
-  gap: 8px;
+  gap: 14px;
   justify-items: start;
+  margin-block: 0 24px;
+  padding: clamp(14px, 3vw, 22px);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--surface);
+}
+
+.selectionPanel h3,
+.selectionPanel p {
+  margin: 0;
+}
+
+.selectionAction {
+  display: grid;
+  gap: 5px;
+  justify-items: start;
+}
+
+.selectionPanel p {
+  font-size: var(--type-small);
+  color: var(--muted);
+}
+
+.selectionPanel .selectionStatus {
+  color: var(--green);
 }
 
 .officialPairLink {

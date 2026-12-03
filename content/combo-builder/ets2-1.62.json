@@ -3751,6 +3751,7 @@
     {
       "id": "coaches-engine-fixes-pack",
       "title": "Coaches Engine Fixes Pack",
+      "description": "Пакет двигателей для автобусов.",
       "type": "mod",
       "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=3838865599",
       "image": "/img/combo-builder/5cf6e3a246808225595992d1b5247f55fb0926e553cbb7ebd672cfd32409a66f.webp",
@@ -3763,7 +3764,7 @@
       "requires": [
         "mod-ets2-162-224"
       ],
-      "dlcs": [],
+      "dlcs": ["Coaches"],
       "shareIndex": 397
     },
     {
@@ -3914,9 +3915,7 @@
         "kirovbus",
         "kirovmap-17-free"
       ],
-      "dlcs": [
-        "Coaches"
-      ],
+      "dlcs": [],
       "shareIndex": 413
     },
     {
@@ -4011,9 +4010,7 @@
       "requires": [
         "ural-sibir-map-rc"
       ],
-      "dlcs": [
-        "Coaches"
-      ],
+      "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 266
     },
@@ -4153,9 +4150,7 @@
         "ruscentrymap-kirov-map-sibirmap-rc",
         "kirovbus"
       ],
-      "dlcs": [
-        "Coaches"
-      ],
+      "dlcs": [],
       "shareIndex": 414
     },
     {
@@ -4376,9 +4371,7 @@
       "requires": [
         "rfex-connector-sibirmap"
       ],
-      "dlcs": [
-        "Coaches"
-      ],
+      "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 284
     },
@@ -4724,9 +4717,7 @@
         "ukrexp-roex-rc",
         "cnx-pm-eu-v284-rm-v259-roex-v53"
       ],
-      "dlcs": [
-        "Coaches"
-      ],
+      "dlcs": [],
       "shareIndex": 497
     },
     {
@@ -5161,9 +5152,7 @@
       "requires": [
         "promods-eu-285-ib-rw-162-v141"
       ],
-      "dlcs": [
-        "Coaches"
-      ],
+      "dlcs": [],
       "shareIndex": 495
     },
     {
@@ -5684,9 +5673,7 @@
       "requires": [
         "trans-siberia-altai-map-rc"
       ],
-      "dlcs": [
-        "Coaches"
-      ],
+      "dlcs": [],
       "shareIndex": 417
     },
     {
@@ -5723,9 +5710,7 @@
       "requires": [
         "trans-siberia-amur-map-rc"
       ],
-      "dlcs": [
-        "Coaches"
-      ],
+      "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 353
     },
@@ -5939,9 +5924,7 @@
       "requires": [
         "kazakhstan-sibirrc"
       ],
-      "dlcs": [
-        "Coaches"
-      ],
+      "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 364
     },
@@ -6737,6 +6720,7 @@
     {
       "id": "qs-volgamap-sibirmap-sv-coaches-fix",
       "title": "QS VolgaMap + SibirMap SV Coaches Fix",
+      "description": "Возвращает автобусные остановки в Алексеевке, у НПС «Самара» и в Бузулуке.",
       "type": "fix",
       "link": "https://sharemods.com/sb0i4oxbcm29/QS_VolgaMap_SibirMap_SV_Coaches_Fix.scs.html",
       "image": "/img/combo-builder/5111ab0769ebfa2bde52b1ffb46958c34f199b60fc5266043316238d34b6494d.webp",
@@ -6749,12 +6733,13 @@
       "requires": [
         "volgamap-sibirmap-sv-rc"
       ],
-      "dlcs": [],
+      "dlcs": ["Coaches"],
       "shareIndex": 480
     },
     {
       "id": "qs-kazakhstan-sibirmap-sv-coaches-fix",
       "title": "QS Kazakhstan + SibirMap SV Coaches Fix",
+      "description": "Возвращает автобусную остановку в Петропавловске.",
       "type": "fix",
       "link": "https://sharemods.com/zf2gcag3c2du/QS_Kazakhstan_SibirMap_SV_Coaches_Fix.scs.html",
       "image": "/img/combo-builder/be84dcf6e9159b9f4280adb5ec26a694337c21fa0b974d8dba8b3a1ce5712aaf.webp",
@@ -6767,7 +6752,7 @@
       "requires": [
         "kazakhstan-sibirrc-sv"
       ],
-      "dlcs": [],
+      "dlcs": ["Coaches"],
       "shareIndex": 479
     },
     {
@@ -7099,6 +7084,7 @@
     {
       "id": "qs-road-to-aral-beyond-coaches-fix",
       "title": "QS Road to Aral + Beyond Coaches Fix",
+      "description": "Восстанавливает привязку автобусной остановки к Алге и устраняет повторную регистрацию знаков Road to Aral в связке с Beyond. DLC Coaches нужен для автобусной остановки.",
       "type": "fix",
       "link": "https://modsfire.com/9497x0T7UoTV072",
       "image": "/img/combo-builder/3bec11052c61f51cf8743c07c708530b9b19e75fc8d5519e9ae33b346af27103.webp",
@@ -7118,6 +7104,7 @@
     {
       "id": "qs-russia-east-amur-coaches-fix",
       "title": "QS Russia East + Amur Coaches Fix",
+      "description": "Восстанавливает автобусную остановку и сцену посадки в Хабаровске на стыке Russia East и Amur Map. Требуется DLC Coaches.",
       "type": "fix",
       "link": "https://modsfire.com/SMCxE6234Mo337c",
       "image": "/img/combo-builder/463003388a50e9d8e8e9a94b62b3941c9c79878e34717d17594f944d3f54c34f.webp",
@@ -7130,7 +7117,7 @@
       "requires": [
         "russiaeastaddon-amur-rc"
       ],
-      "dlcs": [],
+      "dlcs": ["Coaches"],
       "shareIndex": 526
     },
     {
@@ -7194,6 +7181,7 @@
     {
       "id": "qs-chernozemye-donbass-rc-coaches-fix",
       "title": "QS Chernozemye – Donbass RC Coaches Fix",
+      "description": "Восстанавливает автобусную навигацию между Луганском и М4, включая участок у Верхнего Мамона и Богучара. Требуется DLC Coaches для автобусных рейсов.",
       "type": "fix",
       "link": "https://modsfire.com/M4a3G7HR0r6JBTX",
       "image": "/img/combo-builder/b11c70a8b58f41a17b190190f68d6d8bc76ef4bfe9c99c32fe23ffd3088c1788.webp",
@@ -7206,7 +7194,7 @@
       "requires": [
         "project-chernozemye-donbassmap-unofficial-rc2"
       ],
-      "dlcs": [],
+      "dlcs": ["Coaches"],
       "shareIndex": 529
     },
     {

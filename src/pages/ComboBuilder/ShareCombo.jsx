@@ -3,10 +3,10 @@ import { useTranslation } from '../../i18n/Language';
 import { comboSharePath } from '../../lib/comboShare';
 import s from './ComboBuilder.module.css';
 
-export default function ShareCombo({ catalog, selection, shortPath }) {
+export default function ShareCombo({ catalog, selection, shortPath, withoutCoaches }) {
   const { t } = useTranslation();
   const [shared, setShared] = useState(null);
-  const path = shortPath || comboSharePath(catalog, selection);
+  const path = shortPath || comboSharePath(catalog, selection, { withoutCoaches });
   const current = shared?.path === path ? shared : null;
 
   async function share() {

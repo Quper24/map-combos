@@ -7,6 +7,7 @@ import { combosByVersion, releases } from '../../data/comboIndex';
 import { loadBuilderCatalog, loadBuilderPreset } from '../../data/comboDetails';
 import {
   addToCombo,
+  catalogWithoutDlc,
   entryBadge,
   entryTypeLabels,
   entriesByLoadOrder,
@@ -35,6 +36,12 @@ export default function ComboBuilder() {
   const requestedRelease = releases.find((catalog) => catalogKey(catalog) === releaseParam);
   const selectedRelease = requestedRelease || releases[0];
   const release = selectedRelease && use(loadBuilderCatalog(catalogKey(selectedRelease)));
+  const withoutCoaches =
+    release?.game === 'ets2' && new URLSearchParams(search).get('withoutCoaches') === '1';
+  const playable = useMemo(
+    () => (withoutCoaches ? catalogWithoutDlc(release, 'Coaches') : release),
+    [release, withoutCoaches],
+  );
   const presetOptions = release
     ? (combosByVersion[release.version] || [])
         .filter((card) => card.release === catalogKey(release))
@@ -48,7 +55,7 @@ export default function ComboBuilder() {
   const shared = readSharedSelection(hash, requestedRelease ? release : undefined);
   const initial =
     shared && requestedRelease
-      ? restoreSharedSelection(release, shared)
+      ? restoreSharedSelection(playable, shared)
       : { selection: [], missing: 0 };
   return (
     <div className="container page">
@@ -98,11 +105,12 @@ export default function ComboBuilder() {
             </select>
           </label>
           <Builder
-            key={`${catalogKey(release)}:${hash}`}
-            catalog={release}
+            key={`${catalogKey(release)}:${withoutCoaches}:${hash}`}
+            catalog={playable}
             presetOptions={presetOptions}
             loadPreset={(option) => loadBuilderPreset(release, option)}
             initialSelection={initial.selection}
+            withoutCoaches={withoutCoaches}
             share
           />
         </>
@@ -118,20 +126,35 @@ export default function ComboBuilder() {
   );
 }
 
-export function RemovePaidEntriesButton({ catalog, selection, active, onRemove }) {
+export function RemovePaidEntriesButton({ catalog, selection, active, onRemove, description }) {
   const { t } = useTranslation();
+  const hintId = useId();
   const next = removePaidEntries(catalog, selection, active);
   if (next === selection) return null;
-  return (
-    <button type="button" className="button button-secondary" onClick={() => onRemove(next)}>
+  const button = (
+    <button
+      type="button"
+      className="button button-secondary"
+      aria-describedby={description ? hintId : undefined}
+      onClick={() => onRemove(next)}
+    >
       {t('Убрать платные карты и моды')}
     </button>
+  );
+  return description ? (
+    <div className={s.selectionAction}>
+      {button}
+      <p id={hintId}>{t(description)}</p>
+    </div>
+  ) : (
+    button
   );
 }
 
 export function Builder({
   catalog,
   initialSelection = [],
+  withoutCoaches = false,
   share = false,
   presetOptions = catalog.presets,
   loadPreset,
@@ -177,7 +200,7 @@ export function Builder({
       const next = option && (loadPreset ? await loadPreset(option) : option);
       if (request !== presetRequest.current) return;
       setPreset(next || null);
-      setSelection(next?.selection || []);
+      setSelection(restoreSharedSelection(catalog, next?.selection || []).selection);
     } catch {
       if (request === presetRequest.current) setPresetError(true);
     } finally {
@@ -187,6 +210,9 @@ export function Builder({
 
   return (
     <>
+      {withoutCoaches && (
+        <p className={s.selectionStatus}>{t('Состав без DLC Coaches применён.')}</p>
+      )}
       <div className={s.toolbar}>
         <label className={s.field}>
           {t('Готовая сборка')}
@@ -293,7 +319,11 @@ export function Builder({
                 {result.files.length}
               </p>
               {share && selection.length > 0 && !result.conflicts.length && (
-                <ShareCombo catalog={catalog} selection={selection} />
+                <ShareCombo
+                  catalog={catalog}
+                  selection={selection}
+                  withoutCoaches={withoutCoaches}
+                />
               )}
               {result.dlcs.length > 0 && (
                 <p>

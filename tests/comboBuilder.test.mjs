@@ -4,6 +4,7 @@ import test from 'node:test';
 import { restorePublishedPresetMetadata } from '../src/lib/builderDraft.js';
 import {
   addToCombo,
+  catalogWithoutDlc,
   catalogDate,
   entryBadge,
   isSelectable,
@@ -683,6 +684,31 @@ test('conflicts block adding in both directions without clearing the selected ma
   );
 });
 
+test('a shared combo without Coaches preserves mixed fixes and excludes dependent stops', () => {
+  const load = (file) =>
+    JSON.parse(readFileSync(new URL(`../content/combo-builder/${file}`, import.meta.url), 'utf8'));
+  const catalog = load('ets2-1.62.json');
+  const { preset } = load('presets/ets2-big-russia-combo-1.62.json');
+  const filtered = catalogWithoutDlc(catalog, 'Coaches');
+  const { selection } = restoreSharedSelection(filtered, preset.selection);
+  const base = resolveCombo(catalog, preset.selection);
+  const result = resolveCombo(filtered, selection);
+  assert.ok(base.dlcs.includes('Coaches'));
+  assert.ok(!result.dlcs.includes('Coaches'));
+  assert.ok(!result.active.has('qs-coaches-timetable'));
+  assert.ok(!result.active.has('qs-volgamap-tgs-coaches-fix'));
+  assert.ok(base.active.has('qs-rfex-sibirmap-coaches-fix'));
+  assert.ok(result.active.has('qs-rfex-sibirmap-coaches-fix'));
+  assert.ok(base.active.has('qs-kirovmap-ruscentry-coaches-fix'));
+  assert.ok(!result.active.has('qs-kirovmap-ruscentry-coaches-fix'));
+  const shared = new URL(
+    comboSharePath(filtered, selection, { withoutCoaches: true }),
+    'https://example.test',
+  );
+  assert.equal(shared.searchParams.get('withoutCoaches'), '1');
+  assert.deepEqual(new Set(readSharedSelection(shared.hash, catalog)), new Set(selection));
+});
+
 test('Donbass extensions pull in dependencies with either ROEX edition', () => {
   const release = JSON.parse(
     readFileSync(new URL('../content/combo-builder/ets2-1.62.json', import.meta.url), 'utf8'),
@@ -718,9 +744,7 @@ test('Donbass extensions pull in dependencies with either ROEX edition', () => {
     }
     for (const id of regionalTriggers) {
       const { active } = connect(base, id);
-      assert.ok(
-        [roex, extended, regional, ...regionalTriggers].every((key) => active.has(key)),
-      );
+      assert.ok([roex, extended, regional, ...regionalTriggers].every((key) => active.has(key)));
       const withoutRoex = resolveCombo(release, [donbass, id]);
       assert.ok(!withoutRoex.active.has(regional));
     }
