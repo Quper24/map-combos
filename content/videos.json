@@ -1,5 +1,19 @@
 [
   {
+    "id": "quper-map-combo-ets2-162",
+    "title": "Обзор Quper Map Combo для ETS2 1.62",
+    "game": "ets2",
+    "category": "combos",
+    "thumbnail": "/img/combo-builder/45c8e85d5a1845ff4df5cb5f577454aba7aad25864f7ab5deb14bc99039914cd.webp",
+    "platforms": {
+      "youtube": "https://youtu.be/l5mS-molqRo",
+      "rutube": "https://rutube.ru/video/private/bd534f94bceedfef1ad57f870a9e6100/?p=NSa0Jzam4zYc-t2yRvRh-A"
+    },
+    "relatedComboIds": ["ets2-1-62-quper-map-combo-ets2"],
+    "relatedModIds": [],
+    "publishedAt": "2026-12-03"
+  },
+  {
     "id": "gold-russia-map-combo-162",
     "title": "Сборка карт России для ETS2 1.62 | Gold Russia Map Combo",
     "game": "ets2",
