@@ -59,17 +59,17 @@
       "title": "Sound Fixes Pack",
       "type": "mod",
       "link": "https://truckymods.io/euro-truck-simulator-2/sounds/sound-fixes-pack",
-      "image": "/img/combo-builder/5f352ece3b0446518388ad57a31a95e8b6cbdb9fc7caff87b7990047428a5664.webp",
+      "image": "/img/combo-builder/8c2032f6f706147a45c555df71b3f399ea757d19709b114efb70fe3e334ae13b.webp",
       "description": "Улучшает и расширяет звуковое оформление игры: транспорта, окружения и других игровых объектов.",
-      "version": "26.81",
-      "updatedAt": "2026-11-30",
+      "version": "26.83",
+      "updatedAt": "2026-12-04",
       "paid": false,
       "files": [
         "Sound Fixes Pack - ETS2"
       ],
       "requires": [],
       "dlcs": [],
-      "shareIndex": 484
+      "shareIndex": 543
     },
     {
       "id": "mod-ets2-162-006",
@@ -3764,7 +3764,9 @@
       "requires": [
         "mod-ets2-162-224"
       ],
-      "dlcs": ["Coaches"],
+      "dlcs": [
+        "Coaches"
+      ],
       "shareIndex": 397
     },
     {
@@ -3790,20 +3792,23 @@
       "title": "QS Map Final Fix",
       "type": "fix",
       "manualSelection": true,
-      "link": "https://modsfire.com/3E1Qw4qBI5UkH7I",
+      "autoWithAllMaps": [
+        "rusmap-def-v2-55-unofficial",
+        "promods-eu-def-v285"
+      ],
+      "link": "https://modsfire.com/hOHy2GWX8LAGefv",
       "image": "/img/combo-builder/abe982b7481af7afa5c4b0ae00c05682be2403ed50e82bb575c673681590d973.jpg",
       "description": "Уточняет российские номерные знаки, ограничения скорости и состав трафика. Восстанавливает шрифты дорожных знаков и белорусских номеров. Обязателен в Quper Map Combo и Mega Map Combo. В ETS2 1.62.x автоматически подключается при совместном использовании RusMap и ProMods Europe. В других сборках его можно подключить вручную, в том числе без карт и дополнительных DLC. Отключите оба Gold-фикса.",
-      "autoWithAllMaps": ["rusmap-def-v2-55-unofficial", "promods-eu-def-v285"],
-      "version": "7.4.1",
+      "version": "7.4.6",
       "addedAt": "2026-11-26",
-      "updatedAt": "2026-11-30",
+      "updatedAt": "2026-12-04",
       "paid": false,
       "files": [
         "QS_Map_Final_Fix"
       ],
       "requires": [],
       "dlcs": [],
-      "shareIndex": 537
+      "shareIndex": 544
     },
     {
       "id": "qs-beyond-combo-fix",
@@ -3834,24 +3839,22 @@
       "id": "qs-promods-fld-combo-fix",
       "title": "QS ProMods FLD Combo Fix",
       "type": "fix",
-      "link": "https://modsfire.com/6MHlE3cy7A1nZ74",
+      "link": "https://modsfire.com/L9GlRKim4vIAELe",
       "image": "/img/combo-builder/0df2b48357bf91c901f4beb7d96baf4847574074e9119da9b28c7ffe213d4c0b.jpg",
       "description": "Убирает повторную регистрацию префабов и моделей FLD, растительности, дорожных определений, ограждений, зданий, светофоров и шаблона знаков в проверенной сборке. Сохраняет уникальные записи в затронутых файлах. Восстанавливает мостовое ограждение FLD, бордюры и парковочную разметку Александрии, а также регистрацию полицейской машины в Ираке.",
-      "version": "1.8",
+      "version": "1.10",
       "addedAt": "2026-11-26",
-      "updatedAt": "2026-11-30",
+      "updatedAt": "2026-12-04",
       "paid": false,
       "files": [
         "QS_ProMods_FLD_Combo_Fix"
       ],
       "requires": [
+        "promods-me-defmap-v285",
         "promods-eu-def-v285"
       ],
-      "disabledByMaps": [
-        "promods-me-defmap-v285"
-      ],
       "dlcs": [],
-      "shareIndex": 539
+      "shareIndex": 661
     },
     {
       "id": "hmaofix",
@@ -3899,12 +3902,12 @@
       "id": "qs-kirovmap-nos-coaches-fix",
       "title": "QS KirovMap + Northern Open Spaces Coaches Fix",
       "type": "fix",
-      "link": "https://modsfire.com/cm14id7KNT5OZLg",
+      "link": "https://modsfire.com/kho0Z854u2Z8I3X",
       "image": "/img/combo-builder/0b1a9eb0d028d9d2a3c475aa514098b5301e9907613f122154c7b2d8852c8463.jpg",
       "description": "Возвращает автобусную остановку в Сыктывкаре. Восстанавливает привязки сервиса, топливной точки и гаража к префабам коннектора.",
-      "version": "1.3",
+      "version": "1.4",
       "addedAt": "2026-11-26",
-      "updatedAt": "2026-11-27",
+      "updatedAt": "2026-12-04",
       "paid": false,
       "files": [
         "QS_KirovMap_NOS_Coaches_Fix"
@@ -3916,7 +3919,7 @@
         "kirovmap-17-free"
       ],
       "dlcs": [],
-      "shareIndex": 413
+      "shareIndex": 550
     },
     {
       "id": "4-in-1-northern-open-spaces-connector",
@@ -3980,30 +3983,35 @@
     },
     {
       "id": "northern-open-spaces-fixed-v13",
-      "title": "Northern open spaces FIXED Cargo and Trailers",
+      "title": "Northern open spaces FIXED Traffic, Cargo and Trailers",
       "type": "map",
-      "description": "Добавляет города севера России и включает исправления для грузов и прицепов.",
-      "version": "13",
-      "link": "https://sharemods.com/iy7sdwegm9wa/Northern_Open_Spaces_fixed_v13.scs.html",
-      "image": "/img/combo-builder/0675cfe5d9429c584cf51b2a44a7842a30edc962a261d169d5e34131f736020d.jpg",
+      "description": "Карта северных районов России с обновлённым трафиком, грузами и прицепами.",
+      "version": "13 1.62.1",
+      "link": "https://drive.google.com/file/d/1ii9_RxcKk_WnxoMTyB8LIv5Hd5dusmbd/view?usp=drive_link",
+      "image": "/img/combo-builder/12463380d4007eaa886e3cf788aa12e4c4a41050fe652ff9021a69272586e532.webp",
       "files": [
-        "Northern_Open_Spaces_fixed_v13"
+        "Northern_Open_Spaces_fixed"
       ],
       "requires": [],
       "dlcs": [
         "Going East!"
       ],
       "addedAt": "2026-11-26",
-      "shareIndex": 265
+      "shareIndex": 265,
+      "paid": false,
+      "updatedAt": "2026-12-04"
     },
     {
       "id": "qs-ural-sibirmap-rc-fix",
       "title": "QS Ural – SibirMap RC Fix",
       "type": "connector",
-      "description": "Возвращает автобусную остановку на стыке Ural Map и SibirMap и исправляет ссылки на отсутствующие файлы компаний.",
-      "version": "1.0",
-      "link": "https://modsfire.com/t1552WIeytP4VQ6",
+      "link": "https://modsfire.com/71iHaAVgo4p8SP9",
       "image": "/img/combo-builder/ee3039581b26c8fe296589dad7a915471a1c57e35d4649695e8234f3bb9dbe3d.jpg",
+      "description": "Возвращает автобусную остановку на стыке Ural Map и SibirMap и исправляет ссылки на отсутствующие файлы компаний.",
+      "version": "1.1",
+      "addedAt": "2026-11-26",
+      "updatedAt": "2026-12-04",
+      "paid": false,
       "files": [
         "QS_Ural_SibirMap_RC_Fix"
       ],
@@ -4011,8 +4019,7 @@
         "ural-sibir-map-rc"
       ],
       "dlcs": [],
-      "addedAt": "2026-11-26",
-      "shareIndex": 266
+      "shareIndex": 559
     },
     {
       "id": "ural-sibir-map-rc",
@@ -4136,12 +4143,12 @@
       "id": "qs-kirovmap-ruscentry-coaches-fix",
       "title": "QS KirovMap + RusCentry Coaches Fix",
       "type": "fix",
-      "link": "https://modsfire.com/q6CAzBpmGO8uAK9",
+      "link": "https://modsfire.com/7i6pl17727m3HIU",
       "image": "/img/combo-builder/54d34ed243baa89b9afc7b3f20edd0ab70a735f2d268026c8e99dd354614dea3.jpg",
       "description": "Возвращает автобусные остановки в Шахунье, Яранске, Йошкар-Оле, Пижанке, Советске, Уржуме и Нолинске. Восстанавливает привязки двух топливных точек и двух гаражей к префабам коннектора.",
-      "version": "1.4",
+      "version": "1.5",
       "addedAt": "2026-11-26",
-      "updatedAt": "2026-11-27",
+      "updatedAt": "2026-12-04",
       "paid": false,
       "files": [
         "QS_KirovMap_RusCentry_Coaches_Fix"
@@ -4151,7 +4158,7 @@
         "kirovbus"
       ],
       "dlcs": [],
-      "shareIndex": 414
+      "shareIndex": 553
     },
     {
       "id": "ruscentrymap-kirov-map-sibirmap-rc",
@@ -4216,10 +4223,13 @@
       "id": "qs-kirovmap-projectrussia-coaches-fix",
       "title": "QS KirovMap + Project Russia Coaches Fix",
       "type": "fix",
-      "description": "Возвращает две автобусные остановки в Мантурове.",
-      "version": "1.1",
-      "link": "https://modsfire.com/y7r7pu4430eczUT",
+      "link": "https://modsfire.com/QQXH8t9mqPYErZ4",
       "image": "/img/combo-builder/f88756604b9a687bc3bfb5f91575c85dc10b0fed73a0fcc113bc84fd23ede600.jpg",
+      "description": "Возвращает две автобусные остановки в Мантурове.",
+      "version": "1.2",
+      "addedAt": "2026-11-26",
+      "updatedAt": "2026-12-04",
+      "paid": false,
       "files": [
         "QS_KirovMap_ProjectRussia_Coaches_Fix"
       ],
@@ -4230,8 +4240,7 @@
       "dlcs": [
         "Coaches"
       ],
-      "addedAt": "2026-11-26",
-      "shareIndex": 277
+      "shareIndex": 549
     },
     {
       "id": "projectrussia-kirovmap-rc-1-58",
@@ -4255,8 +4264,14 @@
     {
       "id": "qs-donbass-projectrussia-chernozemye-rc",
       "activateWith": {
-        "all": ["qs-donbass-roex-rc"],
-        "any": ["project-chernozemye-2-1-3", "rfex", "projectrussia"]
+        "all": [
+          "qs-donbass-roex-rc"
+        ],
+        "any": [
+          "project-chernozemye-2-1-3",
+          "rfex",
+          "projectrussia"
+        ]
       },
       "title": "QS Donbass RC Extension – Project Russia & Chernozemye",
       "type": "connector",
@@ -4744,18 +4759,23 @@
     },
     {
       "id": "qs-pm-rusmap-roex-donbass-rc",
-      "activateWith": {
-        "all": ["qs-donbass-roex-rc"],
-        "any": ["promods-eu-def-v285", "rusmap-def-v2-55-unofficial"]
-      },
       "title": "QS ProMods–RusMap–ROEX RC Extension – Donbass",
       "type": "connector",
-      "link": "https://modsfire.com/MABpvO51175caTp",
+      "activateWith": {
+        "all": [
+          "qs-donbass-roex-rc"
+        ],
+        "any": [
+          "rusmap-def-v2-55-unofficial",
+          "promods-eu-def-v285"
+        ]
+      },
+      "link": "https://modsfire.com/8MXp73M49hRg7SI",
       "image": "/img/combo-builder/8cdab0be8e7c0243822357b33290e64a6cfe1b8dbba9f844fd9685fa04a328cc.jpg",
       "description": "Подключает Donbass Map и SRMap к коннектору ProMods–RusMap–ROEX. Возвращает автобусные и туристические остановки, исправляет привязки гаражей и сервисов и устраняет дубли дорожных объектов.",
-      "version": "1.31",
+      "version": "1.36",
       "addedAt": "2026-11-26",
-      "updatedAt": "2026-11-30",
+      "updatedAt": "2026-12-04",
       "paid": false,
       "files": [
         "QS_PM_RusMap_ROEX_Donbass_RC"
@@ -4769,7 +4789,7 @@
         "qs-donbass-roex-rc"
       ],
       "dlcs": [],
-      "shareIndex": 496
+      "shareIndex": 556
     },
     {
       "id": "cnx-pm-eu-v284-rm-v259-roex-v53",
@@ -4798,22 +4818,24 @@
       "id": "qs-promods-rusmap-coaches-tourist-fix",
       "title": "QS ProMods + RusMap Coaches Tourist Fix",
       "type": "fix",
-      "description": "Возвращает туристические остановки и обзорные сцены в Даугавпилсе и Нарве. Переносит обычную посадку к платформе Даугавпилса и павильону RusMap в Санкт-Петербурге.",
-      "version": "1.2",
-      "link": "https://modsfire.com/9JmyYj6KioDm9OT",
+      "link": "https://modsfire.com/NSqVixA2lt6yl15",
       "image": "/img/combo-builder/f388e3c81a46bdd5cc00aed8cf62aafce584ab4133cd858579924fb1af202bc3.jpg",
+      "description": "Возвращает туристические остановки и обзорные сцены в Даугавпилсе и Нарве. Переносит обычную посадку к платформе Даугавпилса и павильону RusMap в Санкт-Петербурге.",
+      "version": "1.4",
+      "addedAt": "2026-11-26",
+      "updatedAt": "2026-12-04",
+      "paid": false,
       "files": [
         "QS_ProMods_RusMap_Coaches_Tourist_Fix"
       ],
       "requires": [
-        "promods-eu-def-v285",
-        "rusmap-def-v2-55-unofficial"
+        "rusmap-def-v2-55-unofficial",
+        "promods-eu-def-v285"
       ],
       "dlcs": [
         "Coaches"
       ],
-      "addedAt": "2026-11-26",
-      "shareIndex": 306
+      "shareIndex": 554
     },
     {
       "id": "qs-beyond-rusmap-compatibility-fix",
@@ -4896,10 +4918,13 @@
       "id": "qs-maghreb-bxptunisia-rc",
       "title": "QS Maghreb - BXP Tunisia RC Fix",
       "type": "fix",
-      "description": "Согласует определения стран и дорожный стык Maghreb и BXP Tunisia. Восстанавливает привязки гаража, сервиса и АЗС в Нафте.",
-      "version": "1.4",
-      "link": "https://modsfire.com/Cx71s53xeBL091F",
+      "link": "https://modsfire.com/JWB24LebMh0zL04",
       "image": "/img/combo-builder/bec98f04ae421b55a0351e95a442683abc393e47c4897e0548828ce73e7c0168.jpg",
+      "description": "Согласует определения стран и дорожный стык Maghreb и BXP Tunisia. Восстанавливает привязки гаража, сервиса и АЗС в Нафте.",
+      "version": "1.5",
+      "addedAt": "2026-11-26",
+      "updatedAt": "2026-12-04",
+      "paid": false,
       "files": [
         "QS_Maghreb_BXPTunisia_RC"
       ],
@@ -4907,8 +4932,7 @@
         "eurafrica-bxp-tunisia-rc"
       ],
       "dlcs": [],
-      "addedAt": "2026-11-26",
-      "shareIndex": 312
+      "shareIndex": 552
     },
     {
       "id": "eurafrica-bxp-tunisia-rc",
@@ -5139,12 +5163,12 @@
       "id": "qs-iberia-rw-fix",
       "title": "QS Iberia RW Fix",
       "type": "fix",
-      "link": "https://modsfire.com/y2cOZ0t4VSI182W",
+      "link": "https://modsfire.com/030j2wUsygAa3t1",
       "image": "/img/combo-builder/c2a87e01a637c25c337d9f58f8e0fbc3b14714c70ec16d503201c4461c0b3223.jpg",
       "description": "Возвращает 16 остановок ProMods, освобождает карман в Саламанке и добавляет точку отдыха у Вильярреаля. Восстанавливает обзорную сцену Лос-Монегрос с локализованной подписью и загрузку бельгийского знака.",
-      "version": "1.7",
+      "version": "1.8",
       "addedAt": "2026-11-26",
-      "updatedAt": "2026-11-30",
+      "updatedAt": "2026-12-04",
       "paid": false,
       "files": [
         "QS_Iberia_RW_Fix"
@@ -5153,7 +5177,7 @@
         "promods-eu-285-ib-rw-162-v141"
       ],
       "dlcs": [],
-      "shareIndex": 495
+      "shareIndex": 551
     },
     {
       "id": "promods-eu-285-ib-rw-162-v141",
@@ -5320,22 +5344,24 @@
     },
     {
       "id": "gmc-pm-tgs-beyond-rc-unof",
-      "title": "ProMods The Great Steppe - Beyond Road Connection unof",
+      "title": "Beyond - ProMods The Great Steppe Road Connection",
       "type": "connector",
-      "description": "Соединяет The Great Steppe с Beyond и устраняет конфликты городов, паромов и светофоров.",
-      "version": "1.61-1.0.0 unof",
-      "link": "https://drive.google.com/file/d/1HVpCq_BxGdkcAUMHIL2MzK859zIU4s_z/view?usp=drive_link",
-      "image": "/img/combo-builder/49919d893c709363e33626e269901576f65e6fbc774f72224a1a78f880aa4ce3.jpg",
+      "description": "Соединяет Beyond и The Great Steppe. Исправляет конфликты городов, паромов и светофоров.",
+      "version": "1.62-1.0.0",
+      "link": "https://modsfire.com/V2J2lb8wlU9FP66",
+      "image": "/img/combo-builder/ca225ed54ff918f96dfb71398bab4d7892be5b2b25124595f858ba2b2d9f41a7.webp",
       "files": [
-        "gmc.pm_tgs.beyond.rc.unof"
+        "gmc.beyond.pm_tgs.rc"
       ],
       "requires": [
-        "promods-tgs-defmap-v171",
-        "beyond-by-terramaps-1"
+        "beyond-by-terramaps-1",
+        "promods-tgs-defmap-v171"
       ],
       "dlcs": [],
       "addedAt": "2026-11-26",
-      "shareIndex": 334
+      "shareIndex": 334,
+      "paid": false,
+      "updatedAt": "2026-12-04"
     },
     {
       "id": "qs-trans-siberian-beyond-rc-fix",
@@ -5550,12 +5576,12 @@
       "id": "qs-donbass-srmap-compatibility-fix",
       "title": "QS Donbass SRMap Compatibility Fix",
       "type": "fix",
-      "link": "https://modsfire.com/Ea6F81wPuY0L6d7",
+      "link": "https://modsfire.com/nULVp0t5phE1OKO",
       "image": "/img/combo-builder/114851a1f028fcbdd07eceaf7e4a69a36728986cbcf94b13fa7616d41f19e7a4.jpg",
       "description": "Согласует префабы FLD, ограждения, модели зданий и растительность на стыке Donbass Map и SRMap. Убирает нерабочую автобусную точку в Ростове-на-Дону.",
-      "version": "1.3",
+      "version": "1.4",
       "addedAt": "2026-11-26",
-      "updatedAt": "2026-11-30",
+      "updatedAt": "2026-12-04",
       "paid": false,
       "files": [
         "QS_Donbass_SRMap_Compatibility_Fix"
@@ -5564,7 +5590,7 @@
         "db-srfix-159u"
       ],
       "dlcs": [],
-      "shareIndex": 494
+      "shareIndex": 547
     },
     {
       "id": "db-srfix-159u",
@@ -5612,12 +5638,12 @@
       "id": "qs-donbass-roex-rc",
       "title": "QS Donbass – ROEX RC",
       "type": "connector",
-      "link": "https://modsfire.com/I07d9D6HtD7Y68J",
+      "link": "https://modsfire.com/qPWh461V56jZYG5",
       "image": "/img/combo-builder/ee0bdc7cda10cbbc18da0f09d6b1bad692bf3fcab8469637acf72aed3196d690.jpg",
       "description": "Соединяет дороги Donbass Map и ROEX. Исправляет привязки гаражей и сервисов и убирает нерабочую автобусную точку в Мариуполе.",
-      "version": "1.17",
+      "version": "1.18",
       "addedAt": "2026-11-26",
-      "updatedAt": "2026-11-30",
+      "updatedAt": "2026-12-04",
       "paid": false,
       "files": [
         "QS_Donbass_ROEX_RC"
@@ -5630,7 +5656,7 @@
         "roex54core"
       ],
       "dlcs": [],
-      "shareIndex": 492
+      "shareIndex": 548
     },
     {
       "id": "roex54core",
@@ -6211,11 +6237,12 @@
       "id": "qs-fix-republic-of-kazakhstan-fix",
       "title": "QS Republic of Kazakhstan FIX",
       "type": "fix",
-      "link": "https://modsfire.com/E533PccxjfajvR6",
+      "link": "https://modsfire.com/57gfMr6rRctJm6l",
       "image": "/img/combo-builder/d29358204f7667a56e2ed3355219ede9e168120732b4752c912762bedbf76677.jpg",
       "description": "Исправляет семь предприятий, АЗС, местный трафик и уровни детализации моделей в Republic of Kazakhstan. Устраняет дубли префабов FLD.",
-      "version": "1.7",
+      "version": "1.8",
       "addedAt": "2026-11-26",
+      "updatedAt": "2026-12-04",
       "paid": false,
       "files": [
         "QS_Fix_Republic_of_Kazakhstan_FIX"
@@ -6224,16 +6251,19 @@
         "republic-of-kazakhstan-fix"
       ],
       "dlcs": [],
-      "shareIndex": 447
+      "shareIndex": 546
     },
     {
       "id": "republic-of-kazakhstan-fix",
       "title": "Republic of Kazakhstan FIX",
       "type": "fix",
-      "description": "Исправляет ошибки Republic of Kazakhstan и адаптирует карту для работы в стандартном мире ETS2.",
-      "version": "1.9",
-      "link": "https://drive.google.com/file/d/1COECQof-I7KOE3hdRDhbOFaR1wyjhcrx/view?usp=drive_link",
+      "link": "https://soramods.pl/mods/?mod=Republic+of+Kazakhstan+FIX",
       "image": "/img/combo-builder/05ea786ef8cbad2baa1d1aaba6c9a486ec5166a0d14a3ec1d3c7f8803c7ff33d.jpg",
+      "description": "Исправляет ошибки Republic of Kazakhstan и адаптирует карту для работы в стандартном мире ETS2.",
+      "version": "1.10",
+      "addedAt": "2026-11-26",
+      "updatedAt": "2026-12-04",
+      "paid": false,
       "files": [
         "Republic of Kazakhstan FIX"
       ],
@@ -6241,8 +6271,7 @@
         "kaz-def"
       ],
       "dlcs": [],
-      "addedAt": "2026-11-26",
-      "shareIndex": 381
+      "shareIndex": 560
     },
     {
       "id": "kaz-def",
@@ -6473,10 +6502,11 @@
       "id": "qs-red-sea-beyond-pmme-company-fix",
       "title": "QS Red Sea + Beyond + PMME Company Fix",
       "type": "fix",
-      "link": "https://modsfire.com/Q9QcYe36Nv92159",
+      "link": "https://modsfire.com/Nrp6o43P6SShlp6",
       "image": "/img/combo-builder/483306316a99b504f558c1ee41096573c02f5735da2c696795074f2ceec74049.webp",
-      "version": "1.1",
+      "version": "1.2",
       "addedAt": "2026-11-28",
+      "updatedAt": "2026-12-04",
       "paid": false,
       "files": [
         "QS_Red_Sea_Beyond_PMME_Company_Fix"
@@ -6485,16 +6515,17 @@
         "gmc-red-sea-map-beyond-pmme-rc-beyond-pm-rc-fix"
       ],
       "dlcs": [],
-      "shareIndex": 428
+      "shareIndex": 558
     },
     {
       "id": "qs-ural-map-fix",
       "title": "QS Ural Map Fix",
       "type": "fix",
-      "link": "https://modsfire.com/P9A37d8sdyR55rp",
+      "link": "https://modsfire.com/7ofQF51jBvHUJbq",
       "image": "/img/combo-builder/caa983980239f9a90f24fe73feb0570e20ecd4af2e36d7fdb8d68c83e7d7bcb6.webp",
-      "version": "1.0",
+      "version": "1.1",
       "addedAt": "2026-11-28",
+      "updatedAt": "2026-12-04",
       "paid": false,
       "files": [
         "QS_Ural_Map_Fix"
@@ -6503,7 +6534,7 @@
         "uralmap-18"
       ],
       "dlcs": [],
-      "shareIndex": 429
+      "shareIndex": 557
     },
     {
       "id": "qs-trans-siberian-projectrussia-rc-fix",
@@ -6733,7 +6764,9 @@
       "requires": [
         "volgamap-sibirmap-sv-rc"
       ],
-      "dlcs": ["Coaches"],
+      "dlcs": [
+        "Coaches"
+      ],
       "shareIndex": 480
     },
     {
@@ -6752,7 +6785,9 @@
       "requires": [
         "kazakhstan-sibirrc-sv"
       ],
-      "dlcs": ["Coaches"],
+      "dlcs": [
+        "Coaches"
+      ],
       "shareIndex": 479
     },
     {
@@ -7117,7 +7152,9 @@
       "requires": [
         "russiaeastaddon-amur-rc"
       ],
-      "dlcs": ["Coaches"],
+      "dlcs": [
+        "Coaches"
+      ],
       "shareIndex": 526
     },
     {
@@ -7194,16 +7231,19 @@
       "requires": [
         "project-chernozemye-donbassmap-unofficial-rc2"
       ],
-      "dlcs": ["Coaches"],
+      "dlcs": [
+        "Coaches"
+      ],
       "shareIndex": 529
     },
     {
       "id": "qs-baikal-map-fix",
       "title": "QS Baikal Map Fix",
       "type": "fix",
-      "link": "https://modsfire.com/voI3t1vzTpuzKpY",
-      "version": "1.1",
+      "link": "https://modsfire.com/f90KLoQu5w6S07J",
+      "version": "1.2",
       "addedAt": "2026-11-30",
+      "updatedAt": "2026-12-04",
       "paid": false,
       "files": [
         "QS_Baikal_Map_Fix"
@@ -7212,7 +7252,8 @@
         "baikalmap"
       ],
       "dlcs": [],
-      "shareIndex": 530
+      "shareIndex": 545,
+      "image": "/img/combo-builder/91dd5e4a4c2a16d9eefcbad7c514ee4e261e256437187d0023471bcf3ffbeed6.webp"
     },
     {
       "id": "qs-western-yakutia-fix",
@@ -7345,6 +7386,2239 @@
       ],
       "dlcs": [],
       "shareIndex": 541
+    },
+    {
+      "id": "truck-dream-road-v3",
+      "title": "Truck Dream Road V3",
+      "type": "map",
+      "link": "https://sharemods.com/sajfe0oboe12/TDR.rar.html",
+      "files": [
+        "truck.dream.road.v3.00.model",
+        "truck.dream.road.v3.00.map",
+        "truck.dream.road.v3.00.def"
+      ],
+      "requires": [],
+      "dlcs": [
+        "Going East!",
+        "Scandinavia",
+        "Vive la France !",
+        "Italia",
+        "Beyond the Baltic Sea",
+        "Road to the Black Sea",
+        "West Balkans",
+        "Iberia",
+        "Greece",
+        "Nordic Horizons"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "v3.00α",
+      "description": "Карта Китая с горными трассами и сложной дорожной сетью.",
+      "image": "/img/combo-builder/a436672eb07604640815b8682bfbd43b6f3c648e667084af40f7749f69cdfb56.webp",
+      "shareIndex": 561
+    },
+    {
+      "id": "southeast-asia-map-2",
+      "title": "Southeast Asia Map — часть 2",
+      "type": "resource",
+      "link": "https://sharemods.com/1dg64k506r0x/Southeast_Asia_Map_Ver_0.2.8.2.part2.rar.html",
+      "files": [
+        "Southeast_Asia_Map_Ver 0.2.8.2 02"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "0.2.8.2",
+      "description": "Вторая часть карты Юго-Восточной Азии 0.2.8.2.",
+      "image": "/img/combo-builder/57bb18d5ad2aa146d459ab1a649fa1303df0584650995a02af53509d0d21eb64.webp",
+      "shareIndex": 562
+    },
+    {
+      "id": "southeast-asia-map-1",
+      "title": "Southeast Asia Map — часть 1",
+      "type": "map",
+      "link": "https://sharemods.com/6sie21rkrjo0/Southeast_Asia_Map_Ver_0.2.8.2.part1.rar.html",
+      "files": [
+        "Southeast_Asia_Map_Ver 0.2.8.2 01"
+      ],
+      "requires": [
+        "southeast-asia-map-2"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "0.2.8.2",
+      "description": "Карта Юго-Восточной Азии 0.2.8.2. Для работы нужны обе части.",
+      "image": "/img/combo-builder/57bb18d5ad2aa146d459ab1a649fa1303df0584650995a02af53509d0d21eb64.webp",
+      "shareIndex": 563
+    },
+    {
+      "id": "roads-of-chunghwa-r-o-c",
+      "title": "Roads of Chunghwa (R.O.C.)",
+      "type": "map",
+      "link": "https://drive.google.com/drive/folders/1rLG__qUF20VoW8sQ_WJNQgUUTDwOTL3O",
+      "files": [
+        "roc05_model2602b_comb",
+        "roc04a_model161f",
+        "roc04_model161",
+        "roc03_161_ui",
+        "roc02a_ai161a_train_def",
+        "roc02_261021_161fe2_def"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "ets2 1.6x",
+      "description": "Карта Тайваня и части материкового Китая. Включает шесть пакетов.",
+      "image": "/img/combo-builder/b1688b75989e0858ae26d20beb286284ec893a0f6eec8cf9c7f7e944d60f21d9.webp",
+      "shareIndex": 564
+    },
+    {
+      "id": "roads-of-chunghwa-fix",
+      "title": "Roads of Chunghwa FIX",
+      "type": "fix",
+      "link": "https://mods.to/g5nT6ace25f20273b",
+      "files": [
+        "Roads of Chunghwa FIX"
+      ],
+      "requires": [
+        "roads-of-chunghwa-r-o-c"
+      ],
+      "dlcs": [
+        "Going East!",
+        "Scandinavia",
+        "Vive la France !",
+        "Italia",
+        "Beyond the Baltic Sea",
+        "Road to the Black Sea",
+        "Iberia"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.5",
+      "description": "Патч для Roads of Chunghwa.",
+      "image": "/img/combo-builder/60b324d507803a4eb829cfda88bb6efaa79568ded860b398c7d986c4cc1d7915.webp",
+      "shareIndex": 565
+    },
+    {
+      "id": "southeast-asia-truck-dream-road-v3-rc-fix",
+      "title": "SouthEast Asia - TRUCK DREAM ROAD V3 RC + FIX",
+      "type": "connector",
+      "link": "https://modsfire.com/u3QTw6y59YhGyez",
+      "files": [
+        "SEA-TDR-RCFIX"
+      ],
+      "requires": [
+        "southeast-asia-map-1",
+        "truck-dream-road-v3"
+      ],
+      "dlcs": [
+        "Going East!",
+        "Scandinavia",
+        "Vive la France !",
+        "Italia",
+        "Beyond the Baltic Sea",
+        "Road to the Black Sea",
+        "Iberia"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "2.3-1.62",
+      "description": "Соединяет Southeast Asia Map и Truck Dream Road V3.",
+      "image": "/img/combo-builder/251c1927bfb8b66fdcffc583faca11510d875667494a2db8f8218ad737543780.webp",
+      "shareIndex": 566
+    },
+    {
+      "id": "roads-of-chunghwa-truck-dream-road-v3-rc-unof",
+      "title": "Roads of Chunghwa - Truck Dream Road V3 RC Unof",
+      "type": "connector",
+      "link": "https://drive.google.com/file/d/1qdsDXBJ67G-LFbr96aKSprElsihIWqii/view?usp=drive_link",
+      "files": [
+        "ROC-TDRv3RC"
+      ],
+      "requires": [
+        "roads-of-chunghwa-r-o-c",
+        "truck-dream-road-v3"
+      ],
+      "dlcs": [
+        "Going East!",
+        "Scandinavia",
+        "Vive la France !",
+        "Italia",
+        "Beyond the Baltic Sea",
+        "Road to the Black Sea",
+        "Iberia"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.1-1.61",
+      "description": "Соединяет Roads of Chunghwa и Truck Dream Road V3 через Паньчжихуа и Лицзян.",
+      "image": "/img/combo-builder/e3ceae86c35e7e4212ad58cae536df72dc576f60f8647f592fab3cd4667cf9b1.webp",
+      "shareIndex": 567
+    },
+    {
+      "id": "qs-truck-dream-road-mega-map-combo-fix",
+      "title": "QS Truck Dream Road + Mega Map Combo Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/yC9cHuE27NZ2Dq1",
+      "files": [
+        "QS_Truck_Dream_Road_Mega_Fix"
+      ],
+      "requires": [
+        "truck-dream-road-v3",
+        "roads-of-chunghwa-truck-dream-road-v3-rc-unof",
+        "beyond-by-terramaps-1",
+        "promods-eu-def-v285",
+        "trans-siberian-truckway"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "0.5",
+      "description": "Восстанавливает дорожные префабы FLD, сервисы и гаражи Truck Dream Road в составе Mega Map Combo.",
+      "image": "/img/combo-builder/a9ce9ff9f75cf2179585883d8a74abd1f224dd77664d9e9ca0c75b9c57252136.webp",
+      "shareIndex": 568
+    },
+    {
+      "id": "qs-southeast-asia-mega-map-combo-fix",
+      "title": "QS Southeast Asia + Mega Map Combo Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/U49s0fZ1Y05IR1H",
+      "files": [
+        "QS_SEA_Mega_Compatibility_Fix"
+      ],
+      "requires": [
+        "southeast-asia-map-1",
+        "southeast-asia-truck-dream-road-v3-rc-fix",
+        "qs-truck-dream-road-mega-map-combo-fix",
+        "beyond-by-terramaps-1"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "0.2",
+      "description": "Исправляет конфликты стран, городов, дорожных префабов и гаражей Southeast Asia в Mega Map Combo.",
+      "image": "/img/combo-builder/0083ea3ef420f18b8ec7b20a407078aaee51a03c5f0250655b1624246eb2aa02.webp",
+      "shareIndex": 569
+    },
+    {
+      "id": "project-japan-def",
+      "title": "Project Japan — DEF и модели",
+      "type": "resource",
+      "link": "https://ets2.jp/en/pj1112/",
+      "files": [
+        "4.projectjapan-162-model3",
+        "3.projectjapan-162-model2",
+        "2.projectjapan-162-model1",
+        "1.projectjapan-162-def"
+      ],
+      "requires": [],
+      "dlcs": [
+        "Scandinavia",
+        "Going East!",
+        "Vive la France !",
+        "Italia",
+        "Beyond the Baltic Sea",
+        "Road to the Black Sea",
+        "Iberia",
+        "West Balkans",
+        "Greece",
+        "Nordic Horizons"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.1.12",
+      "description": "Основные определения и три пакета моделей для Project Japan.",
+      "image": "/img/combo-builder/37a2b74e04115bbc944ececff247e0eb826d1938ec5b6d174a7ad3ceaa4254e3.webp",
+      "shareIndex": 570
+    },
+    {
+      "id": "project-japan-map-europe",
+      "title": "Project Japan — MAP Europe",
+      "type": "map",
+      "link": "https://drive.google.com/file/d/1PfViivC7dcQ98zujFjpAGEeRFQVdlWkp/view?usp=drive_link",
+      "files": [
+        "0.projectjapan-161-map-europe"
+      ],
+      "requires": [
+        "project-japan-def"
+      ],
+      "dlcs": [
+        "Scandinavia",
+        "Going East!",
+        "Vive la France !",
+        "Italia",
+        "Beyond the Baltic Sea",
+        "Road to the Black Sea",
+        "Iberia",
+        "West Balkans",
+        "Greece",
+        "Nordic Horizons"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.1.11",
+      "description": "Версия карты Японии для подключения к карте Европы. Требует пакет DEF и модели.",
+      "image": "/img/combo-builder/f2afadf3ba61cdc2605f9e33792a92fbf2922921d922993cf9705ebc4630fff4.webp",
+      "shareIndex": 571
+    },
+    {
+      "id": "qs-project-japan-fix",
+      "title": "QS Project Japan Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/6l7HFBjl7OWVe6Q",
+      "files": [
+        "QS_Project_Japan_Fix"
+      ],
+      "requires": [
+        "project-japan-map-europe"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.4",
+      "description": "Исправляет регистрации компаний, светофоров и знаков, восстанавливает сервисы и гаражи Project Japan.",
+      "image": "/img/combo-builder/8497cd52100aaf0630e5b170b52cfe17add8274ab1eeeda76decc2383130394e.webp",
+      "shareIndex": 572
+    },
+    {
+      "id": "mapa-eaa",
+      "title": "Mapa EAA",
+      "type": "map",
+      "link": "https://cluberotas.com/en/products/assinatura-mapa-eaa",
+      "files": [
+        "eaa_base_share_v1",
+        "eaa_base_v1",
+        "eaa_map_semeuropa_v1"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "paid": true,
+      "addedAt": "2026-12-04",
+      "version": "10.26.0",
+      "description": "Карта Южной Америки. В составе три пакета EAA без отдельного модуля Европы.",
+      "image": "/img/combo-builder/e3df926bcf0317a52ea0ad35fe807489a19c75a243bafc2fdd5f1a8b93f3b13d.webp",
+      "shareIndex": 573
+    },
+    {
+      "id": "eaa-rescaled",
+      "title": "EAA Rescaled",
+      "type": "fix",
+      "link": "https://www.leobmods.net/mod?id=eaa-rescaled",
+      "files": [
+        "EAA Rescaled"
+      ],
+      "requires": [
+        "mapa-eaa"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "3.3a",
+      "description": "Масштабирует Mapa EAA для совместного использования с другими картами.",
+      "image": "/img/combo-builder/f6556736829c6e9d89fc64806f76b6a59a6e07169163044fd013b4168292ea52.webp",
+      "shareIndex": 574
+    },
+    {
+      "id": "qs-eaa-rescaled-fix",
+      "title": "QS EAA Rescaled Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/H2L72Yk8jwNZcPb",
+      "files": [
+        "QS_EAA_Rescaled_Fix"
+      ],
+      "requires": [
+        "mapa-eaa",
+        "eaa-rescaled"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.8",
+      "description": "Исправляет дубли значков отдыха, регистрации транспорта и компаний, восстанавливает привязки автобусных остановок EAA.",
+      "image": "/img/combo-builder/b47a38d87c2ca311b6537f696d52c612ade25bdce103fc6a9858d49c850ce989.webp",
+      "shareIndex": 575
+    },
+    {
+      "id": "panamerica-map",
+      "title": "PanAmerica Map",
+      "type": "map",
+      "link": "https://truckymods.io/euro-truck-simulator-2/maps/panamerica-map-605489",
+      "files": [
+        "PanAmerica_Assets",
+        "PanAmerica_DefMap"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.7",
+      "description": "Карта аргентинской Патагонии с дорогами на северо-востоке провинции Чубут и городом Пуэрто-Мадрин.",
+      "image": "/img/combo-builder/d0f874dc5a71a43871cbc8c40e336f52f4c1bdad8ba298757bc2368efeef1a13.webp",
+      "shareIndex": 576
+    },
+    {
+      "id": "panamerica-map-eaa-rescaled-rc",
+      "title": "Panamerica Map - EAA Rescaled RC",
+      "type": "connector",
+      "link": "https://www.leobmods.net/mod?id=panamerica-eaa-rescaled-rc",
+      "files": [
+        "Panamerica Map EAA Rescaled RC"
+      ],
+      "requires": [
+        "panamerica-map",
+        "eaa-rescaled"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.62.1",
+      "description": "Соединяет PanAmerica Map и EAA Rescaled.",
+      "image": "/img/combo-builder/43464a357aced2c6bf7bb13304926810757ae3a79962cb5be6092cc33595e797.webp",
+      "shareIndex": 577
+    },
+    {
+      "id": "africa-extended",
+      "title": "Africa Extended",
+      "type": "map",
+      "link": "https://soramods.pl/mods/?mod=Africa+Extended",
+      "files": [
+        "africa_extended"
+      ],
+      "requires": [],
+      "dlcs": [
+        "Going East!",
+        "Scandinavia",
+        "Vive la France !",
+        "Italia",
+        "Beyond the Baltic Sea",
+        "Road to the Black Sea",
+        "West Balkans",
+        "Iberia",
+        "Greece",
+        "Nordic Horizons"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.3",
+      "description": "Расширяет дорожную сеть карты Африки.",
+      "image": "/img/combo-builder/2c9f037f211d20de17c6791b2e9aa81613c631dfff253daaa20c3da2dca87b75.webp",
+      "shareIndex": 578
+    },
+    {
+      "id": "heart-of-africa",
+      "title": "Heart of Africa",
+      "type": "map",
+      "link": "https://truckymods.io/euro-truck-simulator-2/maps/heart-of-africa",
+      "files": [
+        "Africa_AssetsModels160",
+        "Africa_DefMap160"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "0.2.1",
+      "description": "Карта Западной Африки с дорогами в Сьерра-Леоне и Либерии. Включает карту и пакет ресурсов.",
+      "image": "/img/combo-builder/70ac2c7e4bfa7e4f14e047fe155692566201dfad5643bacc3caceab98811246a.webp",
+      "shareIndex": 579
+    },
+    {
+      "id": "horn-of-africa",
+      "title": "Horn of Africa",
+      "type": "map",
+      "link": "https://truckymods.io/euro-truck-simulator-2/maps/horn-of-africa-690850",
+      "files": [
+        "ntrl71_um_hornofafrica"
+      ],
+      "requires": [],
+      "dlcs": [
+        "Going East!",
+        "Scandinavia",
+        "Vive la France !",
+        "Italia",
+        "Beyond the Baltic Sea",
+        "Road to the Black Sea",
+        "Iberia",
+        "West Balkans",
+        "Greece",
+        "Nordic Horizons"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.2",
+      "description": "Добавляет районы Сомали, Кении и Эфиопии.",
+      "image": "/img/combo-builder/8d3de8c5e8920430782c03ec407f9106f14d90d1c792f38fb15b27aafbc7573d.webp",
+      "shareIndex": 580
+    },
+    {
+      "id": "qs-horn-of-africa-fix",
+      "title": "QS Horn of Africa Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/ce3ZfFf0f1DSfF9",
+      "files": [
+        "QS_Horn_of_Africa_Fix"
+      ],
+      "requires": [
+        "horn-of-africa"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.0",
+      "description": "Исправляет модели, определения знаков и ссылки на транспорт в Horn of Africa.",
+      "image": "/img/combo-builder/fb35ce50d30085bbee0f7ca3b9d9f95c9be09a5f5b1013cc15bf724828660892.webp",
+      "shareIndex": 581
+    },
+    {
+      "id": "qs-horn-of-africa-heart-of-africa-fix",
+      "title": "QS Horn of Africa + Heart of Africa Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/q2pQ9W6ziic8je8",
+      "files": [
+        "QS_Horn_Heart_of_Africa_Fix"
+      ],
+      "requires": [
+        "horn-of-africa",
+        "heart-of-africa",
+        "qs-horn-of-africa-fix"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.0",
+      "description": "Устраняет дубли моделей Horn of Africa и Heart of Africa, сохраняя уникальную модель Heart of Africa.",
+      "image": "/img/combo-builder/3a50fa92e22d3684def7bb0c6af2d47fb9557c6fc855dc26f2948c92be9077b3.webp",
+      "shareIndex": 582
+    },
+    {
+      "id": "altai-r-o-c-rc-unof",
+      "title": "ALTAI - R.O.C RC Unof",
+      "type": "connector",
+      "link": "https://drive.google.com/file/d/13x64uIt65ANcBRlQxdNZcpeVSp2NVACk/view?usp=drive_link",
+      "files": [
+        "AltaiRocRC"
+      ],
+      "requires": [
+        "altai-map-1-7-3",
+        "roads-of-chunghwa-r-o-c"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "0.9-1.61",
+      "description": "Добавляет вымышленное дорожное соединение между Горно-Алтайском и Урумчи.",
+      "image": "/img/combo-builder/c84bd87f5530307801679f4e2df50a2de49cbbcf99c67e82365175b22ced3bfd.webp",
+      "shareIndex": 583
+    },
+    {
+      "id": "trans-siberia-truck-dream-road-rc",
+      "title": "Trans-Siberia Truck Dream Road RC",
+      "type": "connector",
+      "link": "https://truckymods.io/euro-truck-simulator-2/map-patches/trans-siberian-truckway-truck-dream-road-rc-998220",
+      "files": [
+        "Trans-Siberia Truck Dream Road RC"
+      ],
+      "requires": [
+        "trans-siberian-truckway",
+        "truck-dream-road-v3"
+      ],
+      "dlcs": [
+        "Going East!",
+        "Scandinavia",
+        "Vive la France !",
+        "Italia",
+        "Beyond the Baltic Sea",
+        "Road to the Black Sea",
+        "Iberia",
+        "West Balkans"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "3.1",
+      "description": "Дорожное соединение Trans-Siberian Truckway и Truck Dream Road.",
+      "image": "/img/combo-builder/558f3eb4e053fcab3afe3f98afa6d0221188cecc697edb34488edd6498594f31.webp",
+      "shareIndex": 584
+    },
+    {
+      "id": "qs-altai-amurmap-model-fix",
+      "title": "QS Altai + AmurMap Model Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/FGbEOt5KxFTpGJX",
+      "files": [
+        "QS_Altai_AmurMap_Model_Fix"
+      ],
+      "requires": [
+        "altai-map-1-7-3",
+        "amurmap102b"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.0",
+      "description": "Восстанавливает модели Altai Map при совместной загрузке с AmurMap.",
+      "image": "/img/combo-builder/83e30e1f11cb45542a43a63d6c76b4902144c9cdd02579ba9b4aa69284030961.webp",
+      "shareIndex": 585
+    },
+    {
+      "id": "baikalbusstops",
+      "title": "BaikalBusStops",
+      "type": "fix",
+      "link": "https://modsfire.com/9T332tIFmJL7v74",
+      "files": [
+        "BaikalBusStops"
+      ],
+      "requires": [
+        "baikalmap"
+      ],
+      "dlcs": [
+        "Coaches"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.62",
+      "description": "Добавляет автобусные остановки в Братске, Тулуне, Иркутске, Бурдаковке, Большой Речке, Листвянке и Байкальске.",
+      "image": "/img/combo-builder/5d74fc8f02708c443bdc741b46ac6895eeaa335615bc30c3a02c96a112b4ba02.webp",
+      "shareIndex": 586
+    },
+    {
+      "id": "roads-of-chunghwa-beyond-connector-unof",
+      "title": "Roads of Chunghwa - Beyond Connector unof",
+      "type": "connector",
+      "link": "https://drive.google.com/file/d/14fzYZXdaBtcC0ZPLjV8Hcsl8NrmdJAFq/view?usp=drive_link",
+      "files": [
+        "Roads of Chunghwa - Beyond Connector"
+      ],
+      "requires": [
+        "roads-of-chunghwa-r-o-c",
+        "beyond-by-terramaps-1"
+      ],
+      "dlcs": [
+        "Going East!",
+        "Scandinavia",
+        "Vive la France !",
+        "Italia",
+        "Beyond the Baltic Sea",
+        "Road to the Black Sea",
+        "West Balkans",
+        "Iberia",
+        "Greece",
+        "Nordic Horizons"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.5",
+      "description": "Дорожное соединение Roads of Chunghwa и Beyond.",
+      "image": "/img/combo-builder/fe8cc1e62d9caf6296a31396d9403149b5e221dad0aba72accd158b5a09f29f3.webp",
+      "shareIndex": 587
+    },
+    {
+      "id": "qs-r-o-c-beyond-compatibility-fix",
+      "title": "QS R.O.C. + Beyond Compatibility Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/TmCmI0Qjl1uD1b5",
+      "files": [
+        "QS_ROC_Beyond_Compatibility_Fix"
+      ],
+      "requires": [
+        "roads-of-chunghwa-r-o-c",
+        "roads-of-chunghwa-fix",
+        "beyond-by-terramaps-1"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.3",
+      "description": "Восстанавливает регистрацию Тайваня и прицепов, исправляет дубли светофоров и устаревшие ссылки на трафик.",
+      "image": "/img/combo-builder/0fc586b093fdb5967ee4cd5d0427cd07ce39095b47362cd5a5ccb1fe8de564d9.webp",
+      "shareIndex": 588
+    },
+    {
+      "id": "road-into-wilderness",
+      "title": "Road into Wilderness",
+      "type": "map",
+      "link": "https://truckymods.io/euro-truck-simulator-2/maps/road-into-wilderness",
+      "files": [
+        "Riw_Models 2.3",
+        "RIW 2.3"
+      ],
+      "requires": [],
+      "dlcs": [
+        "Going East!",
+        "Scandinavia",
+        "Vive la France !",
+        "Italia",
+        "Beyond the Baltic Sea",
+        "Road to the Black Sea",
+        "Iberia"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "2.3",
+      "description": "Добавляет дороги и города в Африке. Включает карту и модели.",
+      "image": "/img/combo-builder/4e770529a771b80540d7513bb7a54a59466337e8416b59ad48e22e74d1ebcd4f.webp",
+      "shareIndex": 589
+    },
+    {
+      "id": "qs-road-into-wilderness-country-fix",
+      "title": "QS Road into Wilderness Country Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/1c44biNuRyMpt0P",
+      "files": [
+        "QS_RIW_Country_Fix"
+      ],
+      "requires": [
+        "road-into-wilderness"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.1",
+      "description": "Исправляет регистрацию Танзании и удаляет ссылки на отсутствующие варианты транспорта.",
+      "image": "/img/combo-builder/caad11e36026675288024a8fb43be05cd320278d917fa7fc07ba87656c7aad71.webp",
+      "shareIndex": 590
+    },
+    {
+      "id": "the-afroeurasia-to-south-america-eaa-rescaled-intercontinental-friendship-bridge",
+      "title": "The AfroEurAsia to South America EAA rescaled Intercontinental Friendship Bridge",
+      "type": "connector",
+      "link": "https://truckymods.io/euro-truck-simulator-2/maps/the-afroeurasia-to-south-america-eaa-rescaled-intercontinental-friendship-bridge-165272",
+      "files": [
+        "The AfroEurAsia to SouthAmericaEAArescaled Intercontinental Friendship Bridge"
+      ],
+      "requires": [
+        "eaa-rescaled"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.5",
+      "description": "Межконтинентальный мост между Афроевразией и Южной Америкой для EAA Rescaled.",
+      "image": "/img/combo-builder/0a2a2363be7b5ae08250446d54fc044a5ad6bc02005e058cc9ca6d7e16a1f217.webp",
+      "shareIndex": 591
+    },
+    {
+      "id": "qs-eaa-intercontinental-bridge-coaches-fix",
+      "title": "QS EAA Intercontinental Bridge Coaches Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/a4S5I08U34OTVnV",
+      "files": [
+        "QS_EAA_Intercontinental_Bridge_Coaches_Fix"
+      ],
+      "requires": [
+        "eaa-rescaled",
+        "the-afroeurasia-to-south-america-eaa-rescaled-intercontinental-friendship-bridge"
+      ],
+      "dlcs": [
+        "Coaches"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.0",
+      "description": "Возвращает автобусную остановку и посадку пассажиров в Ушуайе.",
+      "image": "/img/combo-builder/8c04f676b297fd87abff63f39c8d3112cc72abb7cb7edb0d43b754ec875d417d.webp",
+      "shareIndex": 592
+    },
+    {
+      "id": "horn-of-africa-road-into-wilderness-road-connection",
+      "title": "Horn of Africa - Road into Wilderness road connection",
+      "type": "connector",
+      "link": "https://truckymods.io/euro-truck-simulator-2/map-patches/horn-of-africa-road-into-wilderness-road-connection-814587",
+      "files": [
+        "ntrl71_hoa_riw_rc"
+      ],
+      "requires": [
+        "horn-of-africa",
+        "road-into-wilderness"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.0.0",
+      "description": "Соединяет Horn of Africa и Road into Wilderness дорогой в Кении.",
+      "image": "/img/combo-builder/f7927b2008166726b5d22b8bb3c0f27ea1b0ea7b98ba6249807d121203e4fb4e.webp",
+      "shareIndex": 593
+    },
+    {
+      "id": "qs-riw-horn-of-africa-country-fix",
+      "title": "QS RIW + Horn of Africa Country Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/B9l7KCq1b688yny",
+      "files": [
+        "QS_RIW_Horn_of_Africa_Country_Fix"
+      ],
+      "requires": [
+        "horn-of-africa",
+        "road-into-wilderness"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.0",
+      "description": "Устраняет двойную регистрацию Кении в Horn of Africa и Road into Wilderness.",
+      "image": "/img/combo-builder/f98662d8f9689988578f08a3b7258119945490e1c98549b7d5508673cb0acb9d.webp",
+      "shareIndex": 594
+    },
+    {
+      "id": "riw-to-heart-of-africa",
+      "title": "RIW to Heart of Africa",
+      "type": "connector",
+      "link": "https://truckymods.io/euro-truck-simulator-2/maps/riw-heart-of-africa-rc",
+      "files": [
+        "RIW_Heart_of_Africa_RC 1.54"
+      ],
+      "requires": [
+        "heart-of-africa",
+        "road-into-wilderness"
+      ],
+      "dlcs": [
+        "Going East!",
+        "Scandinavia",
+        "Vive la France !",
+        "Italia",
+        "Beyond the Baltic Sea",
+        "Road to the Black Sea",
+        "Iberia"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.1",
+      "description": "Соединяет Road into Wilderness с Heart of Africa.",
+      "image": "/img/combo-builder/35faa7a45065a38323ee10d1bb44d87b3b7086b3b8a793a0631708147e9860a2.webp",
+      "shareIndex": 595
+    },
+    {
+      "id": "riw-to-beyond-rc",
+      "title": "RIW to Beyond RC",
+      "type": "connector",
+      "link": "https://truckymods.io/euro-truck-simulator-2/maps/road-into-wilderness-road-to-africa-road-connection",
+      "files": [
+        "RIW_Beyond_RC"
+      ],
+      "requires": [
+        "road-into-wilderness",
+        "beyond-by-terramaps-1",
+        "qs-beyond-combo-fix",
+        "qs-beyond-africa-country-fix"
+      ],
+      "dlcs": [
+        "Going East!",
+        "Scandinavia",
+        "Vive la France !",
+        "Italia",
+        "Beyond the Baltic Sea",
+        "Road to the Black Sea",
+        "Iberia"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.56",
+      "description": "Соединяет Road into Wilderness с Beyond.",
+      "image": "/img/combo-builder/6c63412ad3c1d53e1c57b151e1369dc86747979c7a306526b52779e08a81f500.webp",
+      "shareIndex": 596,
+      "activateWith": {
+        "all": [
+          "road-into-wilderness",
+          "beyond-by-terramaps-1"
+        ],
+        "any": [
+          "qs-beyond-combo-fix"
+        ]
+      }
+    },
+    {
+      "id": "qs-road-into-wilderness-beyond-country-fix",
+      "title": "QS Road into Wilderness + Beyond Country Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/5enezFn2F502hmB",
+      "files": [
+        "QS_RIW_Beyond_Country_Fix"
+      ],
+      "requires": [
+        "road-into-wilderness",
+        "beyond-by-terramaps-1"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.1",
+      "description": "Восстанавливает привязку шести городов Beyond к определениям стран Road into Wilderness.",
+      "image": "/img/combo-builder/a497bf0e19eb7de064f0c93718a476a6d6f4ddf645e9a651712cba000cbe8474.webp",
+      "shareIndex": 597
+    },
+    {
+      "id": "africa-extended-riw-connector-unof",
+      "title": "Africa Extended - RIW Connector Unof",
+      "type": "connector",
+      "link": "https://drive.google.com/file/d/10_x_xb0PDCZLf8Hy7kkx21Bs9Kw3udyh/view?usp=drive_link",
+      "files": [
+        "Africa Extended - RIW Connector"
+      ],
+      "requires": [
+        "africa-extended",
+        "road-into-wilderness"
+      ],
+      "dlcs": [
+        "Going East!",
+        "Scandinavia",
+        "Vive la France !",
+        "Italia",
+        "Beyond the Baltic Sea",
+        "Road to the Black Sea",
+        "Iberia"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.3",
+      "description": "Соединяет Africa Extended и Road into Wilderness.",
+      "image": "/img/combo-builder/8b7f9df66868d90ad7ac040666398577031f3208e0c30adc70a4499de9f9e770.webp",
+      "shareIndex": 598
+    },
+    {
+      "id": "west-africa",
+      "title": "West Africa",
+      "type": "map",
+      "link": "https://soramods.pl/mods.html?mod=West+Africa",
+      "files": [
+        "west_africa"
+      ],
+      "requires": [],
+      "dlcs": [
+        "Going East!",
+        "Scandinavia",
+        "Vive la France !",
+        "Italia",
+        "Beyond the Baltic Sea",
+        "Road to the Black Sea",
+        "Iberia"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "0.03",
+      "description": "Карта Западной Африки.",
+      "image": "/img/combo-builder/9401560bb36d9a9e2c3bbe19cd6907b7eeaa15347544d842a2d651977776f6b5.webp",
+      "shareIndex": 599
+    },
+    {
+      "id": "west-africa-riw-connector-unof",
+      "title": "West Africa - RIW Connector Unof",
+      "type": "connector",
+      "link": "https://drive.google.com/file/d/1vxNTu9pmUDWYtDxXyoem6hlHeNjGQSPb/view?usp=drive_link",
+      "files": [
+        "West Africa - RIW Connector"
+      ],
+      "requires": [
+        "west-africa",
+        "road-into-wilderness"
+      ],
+      "dlcs": [
+        "Going East!",
+        "Scandinavia",
+        "Vive la France !",
+        "Italia",
+        "Beyond the Baltic Sea",
+        "Road to the Black Sea",
+        "Iberia"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.4",
+      "description": "Соединяет West Africa и Road into Wilderness.",
+      "image": "/img/combo-builder/00063181ffe15d3a58287cf550d890129e2bffee0ea9852cf1812fc8427cb71f.webp",
+      "shareIndex": 600
+    },
+    {
+      "id": "west-africa-africa-extended-rc",
+      "title": "West Africa - Africa Extended RC",
+      "type": "connector",
+      "link": "https://beta.truckymods.io/euro-truck-simulator-2/maps/west-africa-africa-extended-rc-108922",
+      "files": [
+        "West Africa - Africa Extended RC"
+      ],
+      "requires": [
+        "west-africa",
+        "africa-extended"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.0",
+      "description": "Соединяет West Africa и Africa Extended.",
+      "image": "/img/combo-builder/f9646a6e460e370e83660161269fbf8e30106c79567a335aaa2c31f45caf709b.webp",
+      "shareIndex": 601
+    },
+    {
+      "id": "eurafrica-west",
+      "title": "Eurafrica West",
+      "type": "map",
+      "link": "https://discord.gg/urVrukfVRE",
+      "files": [
+        "_Eurafrica_West_1.60_F4_beta",
+        "_Eurafrica_West_1.60_F3_beta",
+        "_Eurafrica_West_1.60_F2_beta",
+        "_Eurafrica_West_1.60_F1_beta"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "paid": true,
+      "addedAt": "2026-12-04",
+      "version": "1.0 beta",
+      "description": "Карта Западной Африки Eurafrica West. Включает четыре файла.",
+      "image": "/img/combo-builder/42525236e7de71dfee8e7993bc5e6b492f3c2d856e928d943465c6484e8594cb.webp",
+      "shareIndex": 602
+    },
+    {
+      "id": "qs-beyond-africa-country-fix",
+      "title": "QS Beyond Africa Country Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/Y2kx8wR4f83187g",
+      "files": [
+        "QS_Beyond_Africa_Country_Fix"
+      ],
+      "requires": [
+        "beyond-by-terramaps-1"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.0",
+      "description": "Устраняет дубли регистрации Камеруна, Нигерии и Сомали. Без RIW to Beyond RC достаточно Beyond V12. С RIW to Beyond RC 1.56 разместите оба QS-фикса выше коннектора. Порядок между ними произвольный.",
+      "image": "/img/combo-builder/9f4d940f228430be27523c7155413f168f041321732c70716102356de98b4c5b.webp",
+      "manualSelection": true,
+      "shareIndex": 603
+    },
+    {
+      "id": "eurafrica-west-west-africa-africa-extended-rc",
+      "title": "Eurafrica West - West Africa - Africa Extended RC",
+      "type": "connector",
+      "link": "https://modsfire.com/M9j0GXzpOp7NIk6",
+      "files": [
+        "Eurafrica West - West Africa - Africa Extended RC"
+      ],
+      "requires": [
+        "eurafrica-west",
+        "west-africa-africa-extended-rc"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "Beta1 - 1.0",
+      "description": "Соединяет Eurafrica West с дорожным коннектором West Africa – Africa Extended.",
+      "image": "/img/combo-builder/f5fe8fa9c605c1dde6dd36c6209ace3f6a6a2229e51e8a0c4f108cc8f252e9d1.webp",
+      "shareIndex": 604
+    },
+    {
+      "id": "qs-eurafrica-west-west-africa-africa-extended-rc-fix",
+      "title": "QS Eurafrica West + West Africa + Africa Extended RC Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/B8P69v6fh4lq7nF",
+      "files": [
+        "QS_Eurafrica_West_Africa_Extended_RC_Fix"
+      ],
+      "requires": [
+        "eurafrica-west",
+        "west-africa",
+        "africa-extended",
+        "west-africa-africa-extended-rc",
+        "eurafrica-west-west-africa-africa-extended-rc"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.1",
+      "description": "Исправляет стык дорог и загрузку ограничений скорости Eurafrica West.",
+      "image": "/img/combo-builder/e0d0dc6a3a03ff8017451143628588ff33d23ade4766c28fac6afae4c0863703.webp",
+      "shareIndex": 605
+    },
+    {
+      "id": "qs-eaa-promods-compatibility-fix",
+      "title": "QS EAA + ProMods Compatibility Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/XIIzF0T3eMS2LoE",
+      "files": [
+        "QS_EAA_ProMods_Compatibility_Fix"
+      ],
+      "requires": [
+        "eaa-rescaled",
+        "promods-eu-def-v285"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.1",
+      "description": "Устраняет двойную регистрацию McDonald’s, Heineken и Shell в EAA и ProMods Europe.",
+      "image": "/img/combo-builder/55eb0d890c9bfd693cc76a740a7fa64938785028431263f5b7f6a9e6d7082ab8.webp",
+      "shareIndex": 606
+    },
+    {
+      "id": "syria-a-promods-addon",
+      "title": "Syria - a ProMods Addon",
+      "type": "map",
+      "link": "https://soramods.pl/mods/?mod=Syria+-+a+ProMods+Addon",
+      "files": [
+        "Syria - a ProMods Addon"
+      ],
+      "requires": [
+        "promods-eu-def-v285"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.0",
+      "description": "Аддон Сирии для ProMods с городами Хомс и Ан-Набк.",
+      "image": "/img/combo-builder/6b33e8ff127fd6fcbc6f2de5b15e874f0d5b7753ee5139875729477e1ab3667f.webp",
+      "shareIndex": 607
+    },
+    {
+      "id": "java-road-revolution-jrr",
+      "title": "Java Road Revolution (JRR)",
+      "type": "map",
+      "link": "https://beta.truckymods.io/euro-truck-simulator-2/maps/jrr-java-road-revolution-indonesia-addon-map",
+      "files": [
+        "JRR_Assets&Models1",
+        "JRR_Assets&Models2",
+        "JRR_Def&Map_DF-BG"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "0.95",
+      "description": "Карта Индонезии. Включает карту, определения и два пакета моделей и ресурсов.",
+      "image": "/img/combo-builder/29305b1776c22074d6e2a37c7fbd8e93b6c572a8f5697a22a4909bf89550cfa7.webp",
+      "shareIndex": 608
+    },
+    {
+      "id": "qs-jrr-model-fix",
+      "title": "QS JRR Model Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/BkkR44EN2Z6z92L",
+      "files": [
+        "QS_JRR_Model_Fix"
+      ],
+      "requires": [
+        "java-road-revolution-jrr"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.0",
+      "description": "Разводит совпадающие идентификаторы моделей JRR и других карт.",
+      "image": "/img/combo-builder/c02ae4d6d7a49453d306cc00584fba751dde3ffea948792f0d5eb88360355126.webp",
+      "shareIndex": 609
+    },
+    {
+      "id": "qs-jrr-project-japan-fix",
+      "title": "QS JRR + Project Japan Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/NU8gTfy4FX9ND3x",
+      "files": [
+        "QS_JRR_Project_Japan_Fix"
+      ],
+      "requires": [
+        "project-japan-map-europe",
+        "java-road-revolution-jrr",
+        "qs-jrr-model-fix"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.0",
+      "description": "Исправляет конфликты ограждений и схем зданий JRR и Project Japan, сохраняя японскую растительность.",
+      "image": "/img/combo-builder/162b196c9cc146e3897d71b2f60e131c73fd7ba30dd14a626949f1e5facb5e75.webp",
+      "shareIndex": 610
+    },
+    {
+      "id": "qs-jrr-eaa-compatibility-fix",
+      "title": "QS JRR + EAA Compatibility Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/1U5Lt7kL6jfr37M",
+      "files": [
+        "QS_JRR_EAA_Compatibility_Fix"
+      ],
+      "requires": [
+        "java-road-revolution-jrr",
+        "mapa-eaa",
+        "eaa-rescaled"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.0",
+      "description": "Разделяет компании Terminal de Cargas и Terminal Bus, сохраняя грузы и значки.",
+      "image": "/img/combo-builder/ace5d43c19fe216ffffbd93df58b1e6ab7332d35808c67b635e03906a22e061e.webp",
+      "shareIndex": 611
+    },
+    {
+      "id": "coach-horizons",
+      "title": "Coach Horizons",
+      "type": "map",
+      "link": "https://truckymods.io/euro-truck-simulator-2/maps/coach-horizons-map-expansion-829058",
+      "files": [
+        "coach-horizons-map-v0011",
+        "coach-horizons-def-v0011"
+      ],
+      "requires": [],
+      "dlcs": [
+        "Going East!",
+        "Scandinavia",
+        "Vive la France !",
+        "Italia",
+        "Beyond the Baltic Sea",
+        "Road to the Black Sea",
+        "Iberia",
+        "West Balkans",
+        "Greece",
+        "Nordic Horizons",
+        "Coaches"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "v0.01.1",
+      "description": "Расширение карты для автобусных рейсов. Включает пакеты DEF и MAP.",
+      "image": "/img/combo-builder/9e02a7a045bf318eeffb40aa0d5b7dc86935e5211f71d8f0b177eed088405550.webp",
+      "shareIndex": 612
+    },
+    {
+      "id": "northern-cyprus-add-on",
+      "title": "Northern Cyprus Add-on",
+      "type": "map",
+      "link": "https://soramods.pl/mods/?mod=Northern+Cyprus+Addon",
+      "files": [
+        "Northern_Cyprus_Addon"
+      ],
+      "requires": [
+        "promods-eu-def-v285"
+      ],
+      "dlcs": [
+        "Going East!",
+        "Scandinavia",
+        "Vive la France !",
+        "Italia",
+        "Beyond the Baltic Sea",
+        "Road to the Black Sea",
+        "West Balkans",
+        "Iberia",
+        "Greece",
+        "Nordic Horizons"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.2",
+      "description": "Открывает Северный Кипр на карте ProMods.",
+      "image": "/img/combo-builder/e4a247031b351268306f221b9303f7e64c3d31647855db3073edcc648b9be230.webp",
+      "shareIndex": 613
+    },
+    {
+      "id": "qs-northern-cyprus-traffic-fix",
+      "title": "QS Northern Cyprus Traffic Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/w5gxxvSFZ54l7ua",
+      "files": [
+        "QS_Northern_Cyprus_Traffic_Fix"
+      ],
+      "requires": [
+        "northern-cyprus-add-on"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.0",
+      "description": "Восстанавливает автобусы ПАЗ-3204 и Otokar Opalin в трафике Северного Кипра.",
+      "image": "/img/combo-builder/505a0d3ee2d7f3a1282c45253790e33390e2b0e7d08d3f6d721db677e8d77b42.webp",
+      "shareIndex": 614
+    },
+    {
+      "id": "viva-malta",
+      "title": "Viva Malta",
+      "type": "map",
+      "link": "https://soramods.pl/mods/?mod=Viva+Malta",
+      "files": [
+        "vivamalta162"
+      ],
+      "requires": [],
+      "dlcs": [
+        "Going East!",
+        "Scandinavia",
+        "Vive la France !",
+        "Italia",
+        "Beyond the Baltic Sea",
+        "Road to the Black Sea",
+        "West Balkans",
+        "Iberia",
+        "Greece",
+        "Nordic Horizons"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "3.0",
+      "description": "Карта Мальты и Лампедузы.",
+      "image": "/img/combo-builder/82812420b84158d857d13021284720be9adbb09823d072becda814d6ce1e52ca.webp",
+      "shareIndex": 615
+    },
+    {
+      "id": "medmap-v0-1",
+      "title": "MedMap v0.1",
+      "type": "map",
+      "link": "https://mods.to/DMsR6b086851c4f25",
+      "files": [
+        "MedMap_0.1_-_Def"
+      ],
+      "requires": [],
+      "dlcs": [
+        "Scandinavia",
+        "Italia",
+        "Vive la France !"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "v0.1",
+      "description": "Добавляет Кротоне, Лечче, Бриндизи, Сибари и Кариати на юге Италии.",
+      "image": "/img/combo-builder/71c38c912cbda232720d39332d79c82a7b70fab914eab33ccd6da4f447fa7a64.webp",
+      "shareIndex": 616
+    },
+    {
+      "id": "qs-medmap-compatibility-fix",
+      "title": "QS MedMap Compatibility Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/71Fb15Bd1U17O9F",
+      "files": [
+        "QS_MedMap_Compatibility_Fix"
+      ],
+      "requires": [
+        "medmap-v0-1",
+        "promods-eu-def-v285"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.1",
+      "description": "Восстанавливает стыки MedMap с ProMods, сохраняет остановку Таранто и убирает невидимые преграды на дороге.",
+      "image": "/img/combo-builder/f1e06e6a9f46b308da757204f19ace75dfaedd7452a5694be04a1fdb8ee45cd7.webp",
+      "requiresAny": [
+        "roex54core",
+        "roex-54-free"
+      ],
+      "shareIndex": 617
+    },
+    {
+      "id": "senj-map-add-on-promods-compatible",
+      "title": "Senj Map Add-on (Promods Compatible)",
+      "type": "map",
+      "link": "https://mods.to/uhVo6b085c4375c90",
+      "files": [
+        "senj_map_addon"
+      ],
+      "requires": [
+        "promods-eu-def-v285"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.4",
+      "description": "Аддон Сеня для ProMods.",
+      "image": "/img/combo-builder/345f1fa0bb68591b450bff61eba1c6c7b1ae87c822ca7b9e7e5113056984615c.webp",
+      "shareIndex": 618
+    },
+    {
+      "id": "qs-senj-promods-road-fix",
+      "title": "QS Senj + ProMods Road Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/13fD6E0333eT3BI",
+      "files": [
+        "QS_Senj_ProMods_Road_Fix"
+      ],
+      "requires": [
+        "senj-map-add-on-promods-compatible",
+        "promods-eu-def-v285"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.0",
+      "description": "Восстанавливает дорожный стык Сеня с ProMods.",
+      "image": "/img/combo-builder/f66c429d570931b2262bec4d321110b3a64bc58d96b77765a6b85666aaabaf8a.webp",
+      "shareIndex": 619
+    },
+    {
+      "id": "bulgaria-in-focus",
+      "title": "Bulgaria in Focus",
+      "type": "map",
+      "link": "https://truckymods.io/euro-truck-simulator-2/maps/bulgaria-in-focus",
+      "files": [
+        "bginfocus-all-v1.39a"
+      ],
+      "requires": [
+        "promods-eu-def-v285"
+      ],
+      "dlcs": [
+        "Going East!",
+        "Scandinavia",
+        "Vive la France !",
+        "Italia",
+        "Beyond the Baltic Sea",
+        "Iberia",
+        "Road to the Black Sea",
+        "West Balkans",
+        "Greece",
+        "Nordic Horizons"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.39a",
+      "description": "Расширяет карту Болгарии, включая Карнобат, Ямбол и Средец.",
+      "image": "/img/combo-builder/033773110d526937a562cdb7726c1908d9cdf65d47390155ee57fefef93ec3a7.webp",
+      "shareIndex": 620
+    },
+    {
+      "id": "qs-bulgaria-in-focus-service-fix",
+      "title": "QS Bulgaria in Focus Service Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/SK688bK3J98Bdgu",
+      "files": [
+        "QS_Bulgaria_In_Focus_Service_Fix"
+      ],
+      "requires": [
+        "bulgaria-in-focus",
+        "promods-eu-def-v285"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.0",
+      "description": "Восстанавливает привязку 18 сервисных объектов к префабам Bulgaria in Focus.",
+      "image": "/img/combo-builder/b07b5add8983c6c2d55f7d23dd018a5d9f08d9bc66ccfb2daca9bd4d503cc5ec.webp",
+      "shareIndex": 621
+    },
+    {
+      "id": "qs-bulgaria-in-focus-coaches-fix",
+      "title": "QS Bulgaria in Focus Coaches Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/36soKCqjv3p0lT1",
+      "files": [
+        "QS_Bulgaria_In_Focus_Coaches_Fix"
+      ],
+      "requires": [
+        "bulgaria-in-focus",
+        "promods-eu-def-v285"
+      ],
+      "dlcs": [
+        "Coaches"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.0",
+      "description": "Возвращает автобусные остановки и посадку в Нише, Пернике и Кавале.",
+      "image": "/img/combo-builder/f9dccee7e17233d8a6df37b7d931903bb99427ace34a4f34b6df94d02d71680c.webp",
+      "shareIndex": 622
+    },
+    {
+      "id": "qs-barcelona-exp-iberia-rw-rc-fix",
+      "title": "QS Barcelona EXP + Iberia RW RC Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/IpDTBHu17Oj30eN",
+      "files": [
+        "QS_Barcelona_EXP_Iberia_RW_RC_Fix"
+      ],
+      "requires": [
+        "pmbarcelonaexp",
+        "promods-eu-285-ib-rw-162-v141"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.0",
+      "description": "Исправляет стык дорог между Barcelona EXP и Iberia RW.",
+      "image": "/img/combo-builder/f017469de01e4775a64b93fb0f1bebb81b27779d07ee8c9998da9b1af8f63b17.webp",
+      "shareIndex": 623
+    },
+    {
+      "id": "portugal-rebuild-promods-add-on",
+      "title": "Portugal Rebuild — ProMods Add-on",
+      "type": "map",
+      "link": "https://truckymods.io/euro-truck-simulator-2/maps/portugal-rebuild-v01",
+      "files": [
+        "Portugal_Rebuild_v0.2_PM_addon"
+      ],
+      "requires": [
+        "promods-eu-def-v285"
+      ],
+      "dlcs": [
+        "Iberia"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "0.2_pm_addon",
+      "description": "Обновляет Португалию и добавляет автобусные терминалы в Беже, Эворе, Синише и Понте-де-Соре.",
+      "image": "/img/combo-builder/296f10bdccaf74e544017da8ec8e928a644b73aef5d360e625e1e8ef5d2c7e20.webp",
+      "shareIndex": 624
+    },
+    {
+      "id": "qs-portugal-rebuild-fix",
+      "title": "QS Portugal Rebuild Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/P1UbKEx4T1H5TEM",
+      "files": [
+        "QS_Portugal_Rebuild_Fix"
+      ],
+      "requires": [
+        "portugal-rebuild-promods-add-on",
+        "promods-eu-285-ib-rw-162-v141",
+        "promods-eu-def-v285"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.3",
+      "description": "Восстанавливает Оренсе и остановку Сетубала, исправляет регистрацию шлагбаума, трафик и загрузочный экран Эштремоша.",
+      "image": "/img/combo-builder/118c8f7c25160bdc6a5439d581b29c056b9c4c9a6d031e70bcf28ef36441e509.webp",
+      "shareIndex": 625
+    },
+    {
+      "id": "west-balkans-path-breaker-s-direction",
+      "title": "West Balkans Path-breaker’s Direction",
+      "type": "map",
+      "link": "https://truckymods.io/d/euro-truck-simulator-2/wbpd-west-balkans-path-breakers-direction-map",
+      "files": [
+        "wbpd_addon_map_main"
+      ],
+      "requires": [],
+      "dlcs": [
+        "West Balkans"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "5.82",
+      "description": "Переработка Западных Балкан с новыми дорогами.",
+      "image": "/img/combo-builder/0d49de5f7a56cf108ec8dafa60bd9664b0c9492e6a4d30c1decc49da68fd8d1a.webp",
+      "shareIndex": 626
+    },
+    {
+      "id": "wbpd-promods-rc",
+      "title": "WBPD - ProMods RC",
+      "type": "connector",
+      "link": "https://truckymods.io/euro-truck-simulator-2/map-patches/wbpd-promods-280-fix-626655",
+      "files": [
+        "wbpd_pm_rc"
+      ],
+      "requires": [
+        "west-balkans-path-breaker-s-direction",
+        "promods-eu-def-v285"
+      ],
+      "dlcs": [
+        "Going East!",
+        "Scandinavia",
+        "Vive la France !",
+        "Italia",
+        "Beyond the Baltic Sea",
+        "Road to the Black Sea",
+        "Iberia",
+        "West Balkans",
+        "Greece"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.10",
+      "description": "Исправляет дорожные стыки WBPD с ProMods после возвращения Суботицы.",
+      "image": "/img/combo-builder/e13170dc96d6985bf801eef12a40e22558038ac0560a1ed3648d7bd81b730b75.webp",
+      "shareIndex": 627
+    },
+    {
+      "id": "qs-wbpd-promods-rc-fix",
+      "title": "QS WBPD + ProMods RC Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/KWk0yjQ460X1IhL",
+      "files": [
+        "QS_WBPD_ProMods_RC_Fix"
+      ],
+      "requires": [
+        "wbpd-promods-rc",
+        "west-balkans-path-breaker-s-direction",
+        "promods-eu-def-v285"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.1",
+      "description": "Исправляет стык у Осиека и Нови-Сада и переносит посадку в Нови-Саде к придорожному павильону.",
+      "image": "/img/combo-builder/987523eeded150d46f3087ddeab19cdda3364e7ba0a9491baa6eb09aa54f4726.webp",
+      "shareIndex": 628
+    },
+    {
+      "id": "danmark-refined-v2-5",
+      "title": "Danmark Refined v2.5",
+      "type": "map",
+      "link": "https://beta.truckymods.io/euro-truck-simulator-2/maps/danmark-refined-115954",
+      "files": [
+        "Danmark_Refined_v2.5"
+      ],
+      "requires": [
+        "promods-eu-def-v285"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "2.5",
+      "description": "Улучшает и дополняет существующие города Дании в Scandinavia Refresh.",
+      "shareIndex": 629,
+      "image": "/img/combo-builder/1b125e4c2f2e2576e331d7768c0d7e7666dfb0adddd362b614613c862cc75fcb.webp"
+    },
+    {
+      "id": "qs-danmark-refined-fix",
+      "title": "QS Danmark Refined Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/0TbYtu1DieiSK4A",
+      "files": [
+        "QS_Danmark_Refined_Fix"
+      ],
+      "requires": [
+        "danmark-refined-v2-5",
+        "promods-eu-def-v285"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.0",
+      "description": "Восстанавливает соединение развязки Danmark Refined с соседней дорогой ProMods.",
+      "image": "/img/combo-builder/efddcade3f750fc7960f33490157783fa204dfd06947260eb49ce7959000b23c.webp",
+      "shareIndex": 630
+    },
+    {
+      "id": "isle-of-colonsay-v2-0",
+      "title": "Isle Of Colonsay V2.0",
+      "type": "map",
+      "link": "https://soramods.pl/mods/?mod=Isle+of+Colonsay",
+      "files": [
+        "Isle Of Colonsay 2.0"
+      ],
+      "requires": [
+        "promods-eu-def-v285"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "2.0",
+      "description": "Добавляет шотландский остров Колонсей во Внутренних Гебридах, между Айлеем и Маллом.",
+      "shareIndex": 631,
+      "image": "/img/combo-builder/4eccf746628f42f3d55cd1a012670c0bfa14b7dfbba985c58f75988b57b7db55.webp"
+    },
+    {
+      "id": "qs-isle-of-colonsay-garage-fix",
+      "title": "QS Isle of Colonsay Garage Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/U120dxxX0Dr2p39",
+      "files": [
+        "QS_Isle_of_Colonsay_Garage_Fix"
+      ],
+      "requires": [
+        "isle-of-colonsay-v2-0"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.0",
+      "description": "Сохраняет оба гаражных префаба Colonsay под отдельными идентификаторами и путями моделей.",
+      "image": "/img/combo-builder/2819d8f25a7d2b9865c2e909c27bdbe25a478f180dc2f1b2badd7e2e26f5165a.webp",
+      "shareIndex": 632
+    },
+    {
+      "id": "canada-map-0-2-5",
+      "title": "Canada Map 0.2.5",
+      "type": "map",
+      "link": "https://sharemods.com/pty43cgsjllj/Canada_map_v0.2.5-1.42_.rar.html",
+      "files": [
+        "Canada v-0.2.5-def"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "0.2.5",
+      "description": "Добавляет территорию Канады, включая Ньюфаундленд и Лабрадор.",
+      "image": "/img/combo-builder/dc0a87977b25e5a3fec1843eb9ec38ba6ed32fc698b21a8385110d6533644758.webp",
+      "shareIndex": 633
+    },
+    {
+      "id": "canada-map-fix",
+      "title": "Canada Map FIX",
+      "type": "fix",
+      "link": "https://soramods.pl/mods/?mod=Canada+Map+FIX",
+      "files": [
+        "Canada Map FIX"
+      ],
+      "requires": [
+        "canada-map-0-2-5"
+      ],
+      "dlcs": [
+        "Going East!",
+        "Scandinavia",
+        "Vive la France !",
+        "Italia",
+        "Beyond the Baltic Sea",
+        "Road to the Black Sea",
+        "Iberia"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.8",
+      "description": "Патч совместимости для Canada Map.",
+      "image": "/img/combo-builder/f9f0c84deb557ec545e024bb059bf7516eebbc4546056a0e51148384e8b75ac0.webp",
+      "shareIndex": 634
+    },
+    {
+      "id": "qs-canada-map-garage-fix",
+      "title": "QS Canada Map Garage Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/6p56TMBf49HPMoS",
+      "files": [
+        "QS_Canada_Map_Garage_Fix"
+      ],
+      "requires": [
+        "canada-map-fix",
+        "promods-eu-def-v285"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.0",
+      "description": "Возвращает гаражные префабы ProMods в игровых настройках Canada Map FIX.",
+      "image": "/img/combo-builder/d5210d25989cf74f193a6043549dfbf9ed054cb194339ee209abd1a32c7efaee.webp",
+      "shareIndex": 635
+    },
+    {
+      "id": "project-caribbean",
+      "title": "Project Caribbean",
+      "type": "map",
+      "link": "https://modsfire.com/59B550jP6BTCCFS/",
+      "files": [
+        "Project Caribbean"
+      ],
+      "requires": [],
+      "dlcs": [
+        "Going East!",
+        "Scandinavia",
+        "Vive la France !",
+        "Italia",
+        "Beyond the Baltic Sea",
+        "Road to the Black Sea",
+        "West Balkans",
+        "Greece",
+        "Iberia"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.1",
+      "description": "Добавляет Кубу и Гватемалу.",
+      "image": "/img/combo-builder/2f496edcb0838af83058b9a5d808b9606e78d6d342334355722e34e2f2b694cd.webp",
+      "shareIndex": 636
+    },
+    {
+      "id": "qs-project-caribbean-beyond-country-fix",
+      "title": "QS Project Caribbean + Beyond Country Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/PSt5VjYBt9OL7E0",
+      "files": [
+        "QS_Project_Caribbean_Beyond_Country_Fix"
+      ],
+      "requires": [
+        "project-caribbean",
+        "beyond-by-terramaps-1"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.0",
+      "description": "Устраняет конфликт идентификаторов Гватемалы и Ирака, сохраняя дороги и города Гватемалы.",
+      "image": "/img/combo-builder/375bb7d6c44234f7f8216979f749286379e34e2e8cf8df03d0e2ca639481273e.webp",
+      "shareIndex": 637
+    },
+    {
+      "id": "project-comoros-1-62-1-0",
+      "title": "Project Comoros 1.62-1.0",
+      "type": "map",
+      "link": "https://soramods.pl/mods/?mod=Project+Comoros",
+      "files": [
+        "xiaoan.pjcom"
+      ],
+      "requires": [],
+      "dlcs": [
+        "Going East!",
+        "Scandinavia",
+        "Vive la France !",
+        "Italia",
+        "Beyond the Baltic Sea",
+        "Road to the Black Sea",
+        "West Balkans",
+        "Iberia"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.62-1.0",
+      "description": "Добавляет островную столицу Коморских Островов Морони.",
+      "image": "/img/combo-builder/ab3aefc8efbeda93b416fe9718528da8fb1e3f6186e7f1d742d6e3294427fd80.webp",
+      "shareIndex": 638
+    },
+    {
+      "id": "sfigc-promods-add-on",
+      "title": "SFIGC — ProMods Add-on",
+      "type": "map",
+      "link": "https://soramods.pl/mods/?mod=SFIGC",
+      "files": [
+        "SFIGC - a ProMods Addon"
+      ],
+      "requires": [
+        "promods-eu-def-v285"
+      ],
+      "dlcs": [
+        "Going East!",
+        "Scandinavia",
+        "Vive la France !",
+        "Italia",
+        "Beyond the Baltic Sea",
+        "Road to the Black Sea",
+        "West Balkans",
+        "Iberia",
+        "Greece",
+        "Nordic Horizons"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "0.6",
+      "description": "Добавляет дороги на Шетландских и Фарерских островах, в Гренландии и Канаде.",
+      "image": "/img/combo-builder/5eed2e49d565f7cf5f23716b04a2f3daa482a71d1d240148a1f9f09a99a4b9d8.webp",
+      "shareIndex": 639
+    },
+    {
+      "id": "qs-sfigc-traffic-fix",
+      "title": "QS SFIGC Traffic Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/Ybf5VqRxlfU7dGI",
+      "files": [
+        "QS_SFIGC_Traffic_Fix"
+      ],
+      "requires": [
+        "sfigc-promods-add-on"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.0",
+      "description": "Убирает две ссылки на недоступный транспорт ИИ в Нунавуте.",
+      "image": "/img/combo-builder/be75f51e4a8f75a30128aa3f820874ebe2044f43035aadc9a247c51166fa0540.webp",
+      "shareIndex": 640
+    },
+    {
+      "id": "sjmap",
+      "title": "SJMap",
+      "type": "map",
+      "link": "https://truckymods.io/euro-truck-simulator-2/maps/sjmap",
+      "files": [
+        "ntrl71_sjmap"
+      ],
+      "requires": [],
+      "dlcs": [
+        "Going East!",
+        "Scandinavia",
+        "Vive la France !",
+        "Italia",
+        "Beyond the Baltic Sea",
+        "Road to the Black Sea",
+        "West Balkans",
+        "Iberia",
+        "Greece",
+        "Nordic Horizons"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "R9",
+      "description": "Добавляет удалённые территории, прежде всего Шпицберген и Ян-Майен.",
+      "image": "/img/combo-builder/c266c197fd4895292b039c8ef1f5ce5cfd2d084a3be8f053bce91e58aeab5240.webp",
+      "shareIndex": 641
+    },
+    {
+      "id": "sjmap-promods-fix",
+      "title": "SJMap - ProMods FIX",
+      "type": "fix",
+      "link": "https://soramods.pl/mods/?mod=SJMap+-+ProMods+FIX",
+      "files": [
+        "SJMap - ProMods FIX"
+      ],
+      "requires": [
+        "sjmap",
+        "promods-eu-def-v285"
+      ],
+      "dlcs": [
+        "Going East!",
+        "Scandinavia",
+        "Vive la France !",
+        "Italia",
+        "Beyond the Baltic Sea",
+        "Road to the Black Sea",
+        "Iberia"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.8",
+      "description": "Патч совместимости SJMap с ProMods.",
+      "image": "/img/combo-builder/783a2dcec383636a34b78fe409e102a71cc24926a4494eb55d7eea4dae2bda2b.webp",
+      "shareIndex": 642
+    },
+    {
+      "id": "qs-sjmap-sign-fix",
+      "title": "QS SJMap Sign Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/89u81I3M0JaBIi2",
+      "files": [
+        "QS_SJMap_Sign_Fix"
+      ],
+      "requires": [
+        "sjmap"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.0",
+      "description": "Устраняет дубли девяти дорожных щитов и девяти шаблонов знаков SJMap.",
+      "image": "/img/combo-builder/87bd668a2850c58d25163bd5dec4be069a39e715b6a5c3bb2d8090e0f3439137.webp",
+      "shareIndex": 643
+    },
+    {
+      "id": "qs-sjmap-sfigc-country-fix",
+      "title": "QS SJMap + SFIGC Country Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/8Dz401Q80n11c5a",
+      "files": [
+        "QS_SJMap_SFIGC_Country_Fix"
+      ],
+      "requires": [
+        "sjmap",
+        "sfigc-promods-add-on"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.1",
+      "description": "Устраняет двойную регистрацию Нунавута, восстанавливает Юкон и Северо-Западные территории и разделяет записи Квебека и международных вод.",
+      "image": "/img/combo-builder/5dd8902f989573ff415361e28c7eafa7bc62fb96918ea2e72a4e90aca0b4aad2.webp",
+      "shareIndex": 644
+    },
+    {
+      "id": "promods-iceland-restoration",
+      "title": "Promods Iceland Restoration",
+      "type": "map",
+      "link": "https://modsfire.com/v2zuChW8F3t8iTt",
+      "files": [
+        "PmIceland"
+      ],
+      "requires": [
+        "promods-eu-def-v285"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "0.1",
+      "description": "Возвращает острова Вестманнаэйяр, добавляет Вик-и-Мирдаль и автобусную остановку.",
+      "shareIndex": 645,
+      "image": "/img/combo-builder/ab18614a805caef4873b5415b47f4d913d9b295b7b1a037b6476fd3235429ea7.webp"
+    },
+    {
+      "id": "latvia-rebuild",
+      "title": "Latvia Rebuild",
+      "type": "map",
+      "link": "https://soramods.pl/mods/?mod=Latvia+Rebuild",
+      "files": [
+        "latvia-rebuild-v1_28-for-PM-v2_85"
+      ],
+      "requires": [
+        "promods-eu-def-v285"
+      ],
+      "dlcs": [
+        "Going East!",
+        "Scandinavia",
+        "Vive la France !",
+        "Italia",
+        "Beyond the Baltic Sea",
+        "Road to the Black Sea",
+        "West Balkans",
+        "Iberia",
+        "Greece",
+        "Nordic Horizons"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.28",
+      "description": "Добавляет и перерабатывает дороги Латвии для ProMods.",
+      "image": "/img/combo-builder/312eae75f771d8d379461029c8767439f17b4ba5a782586e698e6deed2c71113.webp",
+      "shareIndex": 646
+    },
+    {
+      "id": "qs-latvia-rebuild-coaches-fix",
+      "title": "QS Latvia Rebuild Coaches Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/4RxBy6YqlZ3e00w",
+      "files": [
+        "QS_Latvia_Rebuild_Coaches_Fix"
+      ],
+      "requires": [
+        "latvia-rebuild",
+        "promods-eu-def-v285"
+      ],
+      "dlcs": [
+        "Coaches"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.4",
+      "description": "Восстанавливает подъезд к автобусной станции, её объекты и окружающий ландшафт в Latvia Rebuild.",
+      "image": "/img/combo-builder/f5ddae0fe63c810edf3d75cae034a420fc00c1ac396ad81fa1a0214404a5f690.webp",
+      "shareIndex": 647
+    },
+    {
+      "id": "santiago-de-compostela-an-adido",
+      "title": "Santiago de Compostela añadido",
+      "type": "map",
+      "link": "https://sharemods.com/7kz6c8gjlizy/santiago17.scs.html",
+      "files": [
+        "santiago17"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "17.0",
+      "description": "Добавляет Сантьяго-де-Компостела.",
+      "image": "/img/combo-builder/c0b2753bf6b2c9dcce14347d38376a5ad0c5d1dfd33a9678556d3a9fb3672be1.webp",
+      "shareIndex": 648
+    },
+    {
+      "id": "sud-de-france",
+      "title": "Sud de France",
+      "type": "map",
+      "link": "https://sharemods.com/v75zn55mxqwq/_v2.1__PUBLIC_Sud_de_France_by_Charly.scs.html",
+      "files": [
+        "_v2.1__PUBLIC_Sud_de_France_by_Charly"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "2.1",
+      "description": "Расширяет дорожную сеть и добавляет населённые пункты на юге Франции.",
+      "image": "/img/combo-builder/211026be5e735e44ba09e67efc759304c07109339e57bf26404afb9fe961bced.webp",
+      "shareIndex": 649
+    },
+    {
+      "id": "sud-de-france-promods-fix",
+      "title": "Sud de France & Promods Fix",
+      "type": "fix",
+      "link": "https://truckymods.io/euro-truck-simulator-2/map-patches/sud-de-france-promods-fix-607830",
+      "files": [
+        "S2F & Promods Fix v1.1.1 by Adyox"
+      ],
+      "requires": [
+        "sud-de-france",
+        "promods-eu-def-v285"
+      ],
+      "dlcs": [
+        "Going East!",
+        "Scandinavia",
+        "Vive la France !",
+        "Italia",
+        "Beyond the Baltic Sea",
+        "Road to the Black Sea",
+        "Iberia",
+        "West Balkans",
+        "Greece",
+        "Nordic Horizons"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.1.1",
+      "description": "Исправляет совместимость Sud de France с ProMods.",
+      "image": "/img/combo-builder/be7dd8aabf2968b57b22d122225ca6e2b80202cba02d202afded9c2afb0977d2.webp",
+      "shareIndex": 650
+    },
+    {
+      "id": "qs-sud-de-france-coaches-fix",
+      "title": "QS Sud de France Coaches Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/s667RPa3VI428w7",
+      "files": [
+        "QS_Sud_de_France_Coaches_Fix"
+      ],
+      "requires": [
+        "sud-de-france",
+        "promods-eu-def-v285"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.2",
+      "description": "Возвращает автобусные остановки в Женеве и Лионе, восстанавливает подъезд и дорожный стык с ProMods у Женевы.",
+      "image": "/img/combo-builder/cf485535664b632cc2eef552ddc8d88deb04ae06e732482384f20e058f752a45.webp",
+      "shareIndex": 651
+    },
+    {
+      "id": "eurafrica-maghreb-road-into-wilderness-beyond-road-connection",
+      "title": "EurAfrica Maghreb - Road into Wilderness - Beyond Road Connection",
+      "type": "connector",
+      "link": "https://modsfire.com/u6L6E44BT0F9nd7",
+      "image": "/img/combo-builder/285a5542a350f2c898caab38852c6f5956f10b76987b869893f32cff21db8df3.webp",
+      "description": "Соединяет Maghreb, Road into Wilderness и Beyond.",
+      "version": "1.62-1.1.0",
+      "addedAt": "2026-12-04",
+      "paid": false,
+      "files": [
+        "gmc.eurafrica_maghreb.riw.beyond.rc"
+      ],
+      "requires": [
+        "maghreb",
+        "road-into-wilderness",
+        "beyond-by-terramaps-1"
+      ],
+      "replaces": [
+        "eurafrica-rc-beyond"
+      ],
+      "dlcs": [],
+      "shareIndex": 660
+    },
+    {
+      "id": "qs-bulgaria-in-focus-promods-rusmap-roex-rc-fix",
+      "title": "QS Bulgaria in Focus + ProMods–RusMap–ROEX RC Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/2vUmWAYI4Dko1FW",
+      "files": [
+        "QS_Bulgaria_In_Focus_ProMods_ROEX_RC_Fix"
+      ],
+      "requires": [
+        "bulgaria-in-focus",
+        "cnx-pm-eu-v284-rm-v259-roex-v53"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.0",
+      "description": "Исправляет стык Bulgaria in Focus с коннектором ProMods–RusMap–ROEX.",
+      "image": "/img/combo-builder/3d1e08d2de1fcf620d8cd6aac1fb2fd8e4308f5244f8f5ec643c346b0332fbe2.webp",
+      "shareIndex": 653
+    },
+    {
+      "id": "qs-project-russia-kaluga-fix",
+      "title": "QS Project Russia Kaluga Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/4QKQUIbT40ZVe07",
+      "files": [
+        "QS_ProjectRussia_Kaluga_Fix"
+      ],
+      "requires": [
+        "projectrussia"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.0",
+      "description": "Переносит опору с камерами на обочину у въезда в Калугу.",
+      "image": "/img/combo-builder/fad702b916cbd924d6b22fd3c547612699586f955237ef940cfb9e98cf4a5c5b.webp",
+      "shareIndex": 654
+    },
+    {
+      "id": "project-moscow-petersburg",
+      "title": "Project Moscow-Petersburg",
+      "type": "connector",
+      "link": "https://drive.google.com/file/d/1jjo4nSqB5EXw9vwcOVhruJS2kr4pyFtX/view?usp=drive_link",
+      "files": [
+        "project_moscow_petersburg_v1.0.5"
+      ],
+      "requires": [
+        "projectrussia",
+        "rusmap-def-v2-55-unofficial"
+      ],
+      "dlcs": [
+        "Going East!",
+        "Scandinavia",
+        "Vive la France !",
+        "Italia",
+        "Beyond the Baltic Sea",
+        "Road to the Black Sea",
+        "West Balkans",
+        "Iberia",
+        "Greece",
+        "Nordic Horizons"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.0.5",
+      "description": "Добавляет трассу М11 в связку RusMap и Project Russia.",
+      "image": "/img/combo-builder/4948e64276db4fbe29eb2a448c36c6f58778c3f408fa40f3cad73bc5f402ad9d.webp",
+      "shareIndex": 655
+    },
+    {
+      "id": "qs-m11-project-russia-coaches-fix",
+      "title": "QS M11 + Project Russia Coaches Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/1MN13Myf6q0c5To",
+      "files": [
+        "QS_M11_ProjectRussia_Coaches_Fix"
+      ],
+      "requires": [
+        "project-moscow-petersburg",
+        "projectrussia",
+        "rusmap-def-v2-55-unofficial"
+      ],
+      "dlcs": [],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.0",
+      "description": "Восстанавливает остановки в Ногинске, Пушкино и Щёлково и отключает трафик ИИ на подъезде к автовокзалу Великого Новгорода.",
+      "image": "/img/combo-builder/ea1a19194fd79c8ebb7ab01cfe4750e9622b6ca89b2f0778a22a7e6d07922861.webp",
+      "shareIndex": 656
+    },
+    {
+      "id": "uralbusstops",
+      "title": "UralBusStops",
+      "type": "fix",
+      "link": "https://modsfire.com/TvMAEU1T4RlzN7Q",
+      "files": [
+        "Ural(BusStops)"
+      ],
+      "requires": [
+        "uralmap-18"
+      ],
+      "dlcs": [
+        "Coaches"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.62",
+      "description": "Добавляет автобусные остановки на карте Ural Map.",
+      "image": "/img/combo-builder/aa10e48b67e048c0066670cf0a74aba972769cc58bd52659f83ff934b3acf3f6.webp",
+      "shareIndex": 657
+    },
+    {
+      "id": "qs-ural-map-northern-open-spaces-coaches-fix",
+      "title": "QS Ural Map + Northern Open Spaces Coaches Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/4gnbdI9VTDm5TTG",
+      "files": [
+        "QS_Ural_NOS_Coaches_Fix"
+      ],
+      "requires": [
+        "4-in-1-northern-open-spaces-connector",
+        "uralmap-18",
+        "uralbusstops",
+        "northern-open-spaces-fixed-v13"
+      ],
+      "dlcs": [
+        "Coaches"
+      ],
+      "paid": false,
+      "addedAt": "2026-12-04",
+      "version": "1.0",
+      "description": "Возвращает автобусные остановки и посадку в Североуральске, Третьем Северном и Ивделе.",
+      "image": "/img/combo-builder/a8db7d94580a77eb939043322300cb0b683637e842b157e61ea4947b352d47c9.webp",
+      "shareIndex": 658
     }
   ],
   "order": [
@@ -7360,6 +9634,206 @@
       "logVersion": "0"
     },
     {
+      "key": "truck.dream.road.v3.00.model",
+      "name": "Truck Dream Road V3 - MODEL",
+      "logVersion": "v3.00α",
+      "image": "/img/combo-builder/b7b0c485baf9dc6c4efc1305cd8503ef862e99b2f28f59e4316ee0cf7a2f3ff6.webp"
+    },
+    {
+      "key": "truck.dream.road.v3.00.map",
+      "name": "Truck Dream Road V3 - MAP",
+      "logVersion": "v3.00α",
+      "image": "/img/combo-builder/650dbd8b2ff3def68816aee81cc5056aa3628c5196df199a389c7336d74f0e2f.webp"
+    },
+    {
+      "key": "truck.dream.road.v3.00.def",
+      "name": "Truck Dream Road V3 - DEF",
+      "logVersion": "v3.00α",
+      "image": "/img/combo-builder/a436672eb07604640815b8682bfbd43b6f3c648e667084af40f7749f69cdfb56.webp"
+    },
+    {
+      "key": "Southeast_Asia_Map_Ver 0.2.8.2 02",
+      "name": "Southeast Asia Map Ver 0.2.8.2 02",
+      "logVersion": "0.2.8.2"
+    },
+    {
+      "key": "Southeast_Asia_Map_Ver 0.2.8.2 01",
+      "name": "Southeast Asia Map Ver 0.2.8.2 01",
+      "logVersion": "0.2.8.2"
+    },
+    {
+      "key": "roc05_model2602b_comb",
+      "name": "R.O.C mod test 1.6x",
+      "logVersion": "0.6",
+      "image": "/img/combo-builder/b1688b75989e0858ae26d20beb286284ec893a0f6eec8cf9c7f7e944d60f21d9.webp"
+    },
+    {
+      "key": "roc04a_model161f",
+      "name": "R.O.C mod test 1.6x",
+      "logVersion": "0.6",
+      "image": "/img/combo-builder/b1688b75989e0858ae26d20beb286284ec893a0f6eec8cf9c7f7e944d60f21d9.webp"
+    },
+    {
+      "key": "roc04_model161",
+      "name": "R.O.C mod 1.6x",
+      "logVersion": "0.6",
+      "image": "/img/combo-builder/b1688b75989e0858ae26d20beb286284ec893a0f6eec8cf9c7f7e944d60f21d9.webp"
+    },
+    {
+      "key": "roc03_161_ui",
+      "name": "R.O.C mod UI 1.6x",
+      "logVersion": "roc 0.6",
+      "image": "/img/combo-builder/b1688b75989e0858ae26d20beb286284ec893a0f6eec8cf9c7f7e944d60f21d9.webp"
+    },
+    {
+      "key": "roc02a_ai161a_train_def",
+      "name": "R.O.C mod AI def 1.6x",
+      "logVersion": "0.6",
+      "image": "/img/combo-builder/b1688b75989e0858ae26d20beb286284ec893a0f6eec8cf9c7f7e944d60f21d9.webp"
+    },
+    {
+      "key": "roc02_261021_161fe2_def",
+      "name": "R.O.C mod def",
+      "logVersion": "ets2 1.6x",
+      "image": "/img/combo-builder/b1688b75989e0858ae26d20beb286284ec893a0f6eec8cf9c7f7e944d60f21d9.webp"
+    },
+    {
+      "key": "Roads of Chunghwa FIX",
+      "name": "Roads of Chunghwa FIX",
+      "logVersion": "1.5"
+    },
+    {
+      "key": "SEA-TDR-RCFIX",
+      "name": "SouthEast Asia - TRUCK DREAM ROAD V3 RC + FIX",
+      "logVersion": "2.3-1.62"
+    },
+    {
+      "key": "ROC-TDRv3RC",
+      "name": "Roads of Chunghwa - Truck Dream Road V3 RC Unof",
+      "logVersion": "1.1-1.61"
+    },
+    {
+      "key": "QS_Truck_Dream_Road_Mega_Fix",
+      "name": "QS Truck Dream Road + Mega Map Combo Fix",
+      "logVersion": "0.5"
+    },
+    {
+      "key": "QS_SEA_Mega_Compatibility_Fix",
+      "name": "QS Southeast Asia + Mega Map Combo Fix",
+      "logVersion": "0.2"
+    },
+    {
+      "key": "4.projectjapan-162-model3",
+      "name": "4.Project Japan - MODEL3",
+      "logVersion": "1.1.12",
+      "image": "/img/combo-builder/5dc0d02c59f9be38cf744986f87b6705bd4d1d605369ef7542c2814104bdf025.webp"
+    },
+    {
+      "key": "3.projectjapan-162-model2",
+      "name": "3.Project Japan - MODEL2",
+      "logVersion": "1.1.12",
+      "image": "/img/combo-builder/9aa80d22dde27dd31f140db9e9863e91865285e7971777233a353dabe25d551c.webp"
+    },
+    {
+      "key": "2.projectjapan-162-model1",
+      "name": "2.Project Japan - MODEL1",
+      "logVersion": "1.1.12",
+      "image": "/img/combo-builder/7ed210250950ef8bff67d1dcfc649b6e053bf8d103fa90bdf9d7c6073b36f83d.webp"
+    },
+    {
+      "key": "1.projectjapan-162-def",
+      "name": "1.Project Japan - DEF",
+      "logVersion": "1.1.12",
+      "image": "/img/combo-builder/37a2b74e04115bbc944ececff247e0eb826d1938ec5b6d174a7ad3ceaa4254e3.webp"
+    },
+    {
+      "key": "0.projectjapan-161-map-europe",
+      "name": "0.Project Japan - MAP Europe",
+      "logVersion": "1.1.11"
+    },
+    {
+      "key": "QS_Project_Japan_Fix",
+      "name": "QS Project Japan Fix",
+      "logVersion": "1.4"
+    },
+    {
+      "key": "eaa_base_share_v1",
+      "name": "EAA Share",
+      "logVersion": "10.26.0",
+      "image": "/img/combo-builder/a6ae0a90e4d3a2ca34c295b2d79849610ff48934262859246bf6f09d19583c33.webp"
+    },
+    {
+      "key": "eaa_base_v1",
+      "name": "EAA Base",
+      "logVersion": "10.26.0",
+      "image": "/img/combo-builder/3019991621eb9eac7231edc664ba56082b815c2a691036c7eac6397cb3af0112.webp"
+    },
+    {
+      "key": "eaa_map_semeuropa_v1",
+      "name": "EAA Map - SEM EUROPA",
+      "logVersion": "10.26.0",
+      "image": "/img/combo-builder/e3df926bcf0317a52ea0ad35fe807489a19c75a243bafc2fdd5f1a8b93f3b13d.webp"
+    },
+    {
+      "key": "EAA Rescaled",
+      "name": "EAA Rescaled",
+      "logVersion": "3.3a"
+    },
+    {
+      "key": "QS_EAA_Rescaled_Fix",
+      "name": "QS EAA Rescaled Fix",
+      "logVersion": "1.8"
+    },
+    {
+      "key": "PanAmerica_Assets",
+      "name": "PanAmerica Map - Assets",
+      "logVersion": "1.7",
+      "image": "/img/combo-builder/b77bc37bfcda21a72041ecfb5d19938313dbd0b31151c811cec93c7ea8f1d3b1.webp"
+    },
+    {
+      "key": "PanAmerica_DefMap",
+      "name": "PanAmerica Map - DefMap",
+      "logVersion": "1.7",
+      "image": "/img/combo-builder/d0f874dc5a71a43871cbc8c40e336f52f4c1bdad8ba298757bc2368efeef1a13.webp"
+    },
+    {
+      "key": "Panamerica Map EAA Rescaled RC",
+      "name": "Panamerica Map - EAA Rescaled RC",
+      "logVersion": "1.62.1"
+    },
+    {
+      "key": "africa_extended",
+      "name": "Africa Extended",
+      "logVersion": "1.3"
+    },
+    {
+      "key": "Africa_AssetsModels160",
+      "name": "Heart of Africa Assets",
+      "logVersion": "0.2.1",
+      "image": "/img/combo-builder/302f3f733cc427c073b46d851dff230fdc6c835146b0037e0194f6e2b12f0c2b.webp"
+    },
+    {
+      "key": "Africa_DefMap160",
+      "name": "Heart of Africa",
+      "logVersion": "0.2.1",
+      "image": "/img/combo-builder/70ac2c7e4bfa7e4f14e047fe155692566201dfad5643bacc3caceab98811246a.webp"
+    },
+    {
+      "key": "ntrl71_um_hornofafrica",
+      "name": "Horn of Africa",
+      "logVersion": "1.2"
+    },
+    {
+      "key": "QS_Horn_of_Africa_Fix",
+      "name": "QS Horn of Africa Fix",
+      "logVersion": "1.0"
+    },
+    {
+      "key": "QS_Horn_Heart_of_Africa_Fix",
+      "name": "QS Horn of Africa + Heart of Africa Fix",
+      "logVersion": "1.0"
+    },
+    {
       "key": "kaz model",
       "name": "Republic of Kazakhstan model",
       "image": "/img/combo-builder/3efaec865f507d8d744141daca492b041fd74e98dfe2d6218c7798c49dba2e60.jpg"
@@ -7373,14 +9847,14 @@
     {
       "key": "Republic of Kazakhstan FIX",
       "name": "Republic of Kazakhstan FIX",
-      "logVersion": "1.9",
+      "logVersion": "1.10",
       "image": "/img/combo-builder/05ea786ef8cbad2baa1d1aaba6c9a486ec5166a0d14a3ec1d3c7f8803c7ff33d.jpg",
       "link": "https://drive.google.com/file/d/1COECQof-I7KOE3hdRDhbOFaR1wyjhcrx/view?usp=drive_link"
     },
     {
       "key": "QS_Fix_Republic_of_Kazakhstan_FIX",
       "name": "QS Republic of Kazakhstan FIX",
-      "logVersion": "1.7",
+      "logVersion": "1.8",
       "image": "/img/combo-builder/d29358204f7667a56e2ed3355219ede9e168120732b4752c912762bedbf76677.jpg",
       "link": "https://modsfire.com/E533PccxjfajvR6"
     },
@@ -7397,6 +9871,11 @@
       "logVersion": "1.2",
       "image": "/img/combo-builder/2c134672040dad8354abb864aa0677fc885da509c66dc86f01f511f30f03a37d.jpg",
       "link": "https://modsfire.com/sk9mcXkmA4c0SxA"
+    },
+    {
+      "key": "AltaiRocRC",
+      "name": "ALTAI - R.O.C RC Unof",
+      "logVersion": "0.9-1.61"
     },
     {
       "key": "KazakhstanAltaiRC",
@@ -7591,6 +10070,11 @@
       "link": "https://modsfire.com/R5h9jUqr4ime03Y"
     },
     {
+      "key": "Trans-Siberia Truck Dream Road RC",
+      "name": "Trans-Siberia Truck Dream Road RC",
+      "logVersion": "3.1"
+    },
+    {
       "key": "Trans-Siberia SibirMap RC",
       "name": "Trans-Siberia Sibirmap RC",
       "logVersion": "3.6",
@@ -7610,6 +10094,11 @@
       "logVersion": "1.0.2.b",
       "image": "/img/combo-builder/25d5fa4232d45dd171453db0056c8e690520ae79dae170216f176cf1b178f6a8.jpg",
       "link": "https://sharemods.com/6if3crwb2zeh/amurmap102b.scs.html"
+    },
+    {
+      "key": "QS_Altai_AmurMap_Model_Fix",
+      "name": "QS Altai + AmurMap Model Fix",
+      "logVersion": "1.0"
     },
     {
       "key": "Trans-Siberia Amur Map RC",
@@ -7685,9 +10174,14 @@
       "logVersion": "3.0"
     },
     {
+      "key": "BaikalBusStops",
+      "name": "BaikalBusStops",
+      "logVersion": "1.62"
+    },
+    {
       "key": "QS_Baikal_Map_Fix",
       "name": "QS Baikal Map Fix",
-      "logVersion": "1.1"
+      "logVersion": "1.2"
     },
     {
       "key": "roundabout_addon",
@@ -7802,9 +10296,9 @@
     {
       "key": "QS_Donbass_ROEX_RC",
       "name": "QS Donbass – ROEX RC",
-      "logVersion": "1.17",
+      "logVersion": "1.18",
       "image": "/img/combo-builder/ee0bdc7cda10cbbc18da0f09d6b1bad692bf3fcab8469637acf72aed3196d690.jpg",
-      "link": "https://modsfire.com/I07d9D6HtD7Y68J"
+      "link": "https://modsfire.com/qPWh461V56jZYG5"
     },
     {
       "key": "ROEX54SR131",
@@ -7823,7 +10317,7 @@
     {
       "key": "QS_Donbass_SRMap_Compatibility_Fix",
       "name": "QS Donbass SRMap Compatibility Fix",
-      "logVersion": "1.3",
+      "logVersion": "1.4",
       "image": "/img/combo-builder/114851a1f028fcbdd07eceaf7e4a69a36728986cbcf94b13fa7616d41f19e7a4.jpg",
       "link": "https://modsfire.com/Ea6F81wPuY0L6d7"
     },
@@ -7887,6 +10381,16 @@
       "link": "https://modsfire.com/3gGDnvzDjttNddz"
     },
     {
+      "key": "Roads of Chunghwa - Beyond Connector",
+      "name": "Roads of Chunghwa - Beyond Connector unof",
+      "logVersion": "1.5"
+    },
+    {
+      "key": "QS_ROC_Beyond_Compatibility_Fix",
+      "name": "QS R.O.C. + Beyond Compatibility Fix",
+      "logVersion": "1.3"
+    },
+    {
       "key": "ntrl71_seven_rivers_map",
       "name": "Seven Rivers Map",
       "logVersion": "1.0.3",
@@ -7929,11 +10433,9 @@
       "link": "https://modsfire.com/v5bBnKiRBpn8nT8"
     },
     {
-      "key": "gmc.pm_tgs.beyond.rc.unof",
-      "name": "ProMods The Great Steppe - Beyond Road Connection unof",
-      "logVersion": "1.61-1.0.0 unof",
-      "image": "/img/combo-builder/49919d893c709363e33626e269901576f65e6fbc774f72224a1a78f880aa4ce3.jpg",
-      "link": "https://drive.google.com/file/d/1HVpCq_BxGdkcAUMHIL2MzK859zIU4s_z/view?usp=drive_link"
+      "key": "gmc.beyond.pm_tgs.rc",
+      "name": "Beyond - ProMods The Great Steppe Road Connection",
+      "logVersion": "1.62-1.0.0"
     },
     {
       "key": "QS_TGS_Beyond_RC_Fix",
@@ -7941,6 +10443,117 @@
       "logVersion": "1.0",
       "image": "/img/combo-builder/b5f458de610650457201ed50d3472a91e61e32bdeca272cc6a1b81c2f07f08c2.jpg",
       "link": "https://modsfire.com/0F0r66AcvET2725"
+    },
+    {
+      "key": "Riw_Models 2.3",
+      "name": "RIW models",
+      "logVersion": "2.3",
+      "image": "/img/combo-builder/2d9a3431873557e8fc3468500c7226224af032901546fa3a59f477f8b98fdb51.webp"
+    },
+    {
+      "key": "RIW 2.3",
+      "name": "RIW 2,3",
+      "logVersion": "2.3",
+      "image": "/img/combo-builder/4e770529a771b80540d7513bb7a54a59466337e8416b59ad48e22e74d1ebcd4f.webp"
+    },
+    {
+      "key": "QS_RIW_Country_Fix",
+      "name": "QS Road into Wilderness Country Fix",
+      "logVersion": "1.1"
+    },
+    {
+      "key": "The AfroEurAsia to SouthAmericaEAArescaled Intercontinental Friendship Bridge",
+      "name": "The AfroEurAsia to South America EAA rescaled Intercontinental Friendship Bridge",
+      "logVersion": "1.5"
+    },
+    {
+      "key": "QS_EAA_Intercontinental_Bridge_Coaches_Fix",
+      "name": "QS EAA Intercontinental Bridge Coaches Fix",
+      "logVersion": "1.0"
+    },
+    {
+      "key": "ntrl71_hoa_riw_rc",
+      "name": "Horn of Africa - Road into Wilderness road connection",
+      "logVersion": "1.0.0"
+    },
+    {
+      "key": "QS_RIW_Horn_of_Africa_Country_Fix",
+      "name": "QS RIW + Horn of Africa Country Fix",
+      "logVersion": "1.0"
+    },
+    {
+      "key": "RIW_Heart_of_Africa_RC 1.54",
+      "name": "RIW to Heart of Africa",
+      "logVersion": "1.1"
+    },
+    {
+      "key": "RIW_Beyond_RC",
+      "name": "RIW to Beyond RC",
+      "logVersion": "1.56"
+    },
+    {
+      "key": "QS_RIW_Beyond_Country_Fix",
+      "name": "QS Road into Wilderness + Beyond Country Fix",
+      "logVersion": "1.1"
+    },
+    {
+      "key": "Africa Extended - RIW Connector",
+      "name": "Africa Extended - RIW Connector Unof",
+      "logVersion": "1.3"
+    },
+    {
+      "key": "west_africa",
+      "name": "West Africa",
+      "logVersion": "0.03"
+    },
+    {
+      "key": "West Africa - RIW Connector",
+      "name": "West Africa - RIW Connector Unof",
+      "logVersion": "1.4"
+    },
+    {
+      "key": "West Africa - Africa Extended RC",
+      "name": "West Africa - Africa Extended RC",
+      "logVersion": "1.0"
+    },
+    {
+      "key": "_Eurafrica_West_1.60_F4_beta",
+      "name": "_Eurafrica_West_1.0beta_F4",
+      "logVersion": "1.0 beta",
+      "image": "/img/combo-builder/3a568e330d2a3be384f99faccce0a988b9c5af1be1c2af41dd2e8207d0e7c4a5.webp"
+    },
+    {
+      "key": "_Eurafrica_West_1.60_F3_beta",
+      "name": "_Eurafrica_West_1.0beta_F3",
+      "logVersion": "1.0 beta",
+      "image": "/img/combo-builder/17c481043cdfecfbaf5547fb4be90155e60b16d078b99905f2bc6c1e45b429d1.webp"
+    },
+    {
+      "key": "_Eurafrica_West_1.60_F2_beta",
+      "name": "_Eurafrica_West_1.0beta_F2",
+      "logVersion": "1.0 beta",
+      "image": "/img/combo-builder/500d93b384f45ce179cde446994b6c61ff1c757619960d11e789935f91362b57.webp"
+    },
+    {
+      "key": "_Eurafrica_West_1.60_F1_beta",
+      "name": "_Eurafrica_West_1.0beta_F1",
+      "logVersion": "1.0 beta",
+      "image": "/img/combo-builder/42525236e7de71dfee8e7993bc5e6b492f3c2d856e928d943465c6484e8594cb.webp"
+    },
+    {
+      "key": "QS_Beyond_Africa_Country_Fix",
+      "name": "QS Beyond Africa Country Fix",
+      "logVersion": "1.0"
+    },
+    {
+      "key": "Eurafrica West - West Africa - Africa Extended RC",
+      "name": "Eurafrica West - West Africa - Africa Extended RC",
+      "logVersion": "Beta1 - 1.0"
+    },
+    {
+      "key": "QS_Eurafrica_West_Africa_Extended_RC_Fix",
+      "name": "QS Eurafrica West + West Africa + Africa Extended RC Fix",
+      "logVersion": "1.1"
     },
     {
       "key": "promods-eu-dlcsupport-v285",
@@ -8002,6 +10615,11 @@
       "logVersion": "1.0"
     },
     {
+      "key": "QS_EAA_ProMods_Compatibility_Fix",
+      "name": "QS EAA + ProMods Compatibility Fix",
+      "logVersion": "1.1"
+    },
+    {
       "key": "promods-me-assets-v285",
       "name": "ProMods Middle-East Add-on (Assets Package)",
       "logVersion": "2.85",
@@ -8022,7 +10640,7 @@
     {
       "key": "QS_Red_Sea_Beyond_PMME_Company_Fix",
       "name": "QS Red Sea + Beyond + PMME Company Fix",
-      "logVersion": "1.1"
+      "logVersion": "1.2"
     },
     {
       "key": "RTC PRMDS RC v.2.2",
@@ -8053,9 +10671,109 @@
       "link": "https://modsfire.com/pH3L4Ea1P3Lo9tq"
     },
     {
+      "key": "Syria - a ProMods Addon",
+      "name": "Syria - a ProMods Addon",
+      "logVersion": "1.0"
+    },
+    {
+      "key": "JRR_Assets&Models1",
+      "name": "Java Road Revolution (JRR) Assets & Models 1",
+      "logVersion": "0.95",
+      "image": "/img/combo-builder/9c2ff41dec83b436883d10dfdddb7b6e45a65b82329ddf1b5e305cba3e3aeebc.webp"
+    },
+    {
+      "key": "JRR_Assets&Models2",
+      "name": "Java Road Revolution (JRR) Assets & Models 2",
+      "logVersion": "0.95",
+      "image": "/img/combo-builder/9c2ff41dec83b436883d10dfdddb7b6e45a65b82329ddf1b5e305cba3e3aeebc.webp"
+    },
+    {
+      "key": "JRR_Def&Map_DF-BG",
+      "name": "Java Road Revolution (JRR) Def & Map",
+      "logVersion": "0.95",
+      "image": "/img/combo-builder/29305b1776c22074d6e2a37c7fbd8e93b6c572a8f5697a22a4909bf89550cfa7.webp"
+    },
+    {
+      "key": "QS_JRR_Model_Fix",
+      "name": "QS JRR Model Fix",
+      "logVersion": "1.0"
+    },
+    {
+      "key": "QS_JRR_Project_Japan_Fix",
+      "name": "QS JRR + Project Japan Fix",
+      "logVersion": "1.0"
+    },
+    {
+      "key": "QS_JRR_EAA_Compatibility_Fix",
+      "name": "QS JRR + EAA Compatibility Fix",
+      "logVersion": "1.0"
+    },
+    {
+      "key": "coach-horizons-map-v0011",
+      "name": "Coach Horizons (MAP)",
+      "logVersion": "v0.01.1",
+      "image": "/img/combo-builder/b506087f51aa84f946d5fcffd74f96d09d44f8fe3fdbbc4d0c4898fd8dfeaa0b.webp"
+    },
+    {
+      "key": "coach-horizons-def-v0011",
+      "name": "Coach Horizons (DEF)",
+      "logVersion": "v0.01.1",
+      "image": "/img/combo-builder/9e02a7a045bf318eeffb40aa0d5b7dc86935e5211f71d8f0b177eed088405550.webp"
+    },
+    {
       "key": "Ivalo Garage 1.62",
       "name": "Ivalo_Scania_Garage_1.62",
       "logVersion": "1.62"
+    },
+    {
+      "key": "Northern_Cyprus_Addon",
+      "name": "Northern Cyprus Add-on",
+      "logVersion": "1.2"
+    },
+    {
+      "key": "QS_Northern_Cyprus_Traffic_Fix",
+      "name": "QS Northern Cyprus Traffic Fix",
+      "logVersion": "1.0"
+    },
+    {
+      "key": "vivamalta162",
+      "name": "Viva Malta",
+      "logVersion": "3.0"
+    },
+    {
+      "key": "MedMap_0.1_-_Def",
+      "name": "MedMap v0.1",
+      "logVersion": "v0.1"
+    },
+    {
+      "key": "QS_MedMap_Compatibility_Fix",
+      "name": "QS MedMap Compatibility Fix",
+      "logVersion": "1.1"
+    },
+    {
+      "key": "senj_map_addon",
+      "name": "Senj Map Add-on (Promods Compatible)",
+      "logVersion": "1.4"
+    },
+    {
+      "key": "QS_Senj_ProMods_Road_Fix",
+      "name": "QS Senj + ProMods Road Fix",
+      "logVersion": "1.0"
+    },
+    {
+      "key": "bginfocus-all-v1.39a",
+      "name": "Bulgaria in Focus",
+      "logVersion": "1.39a"
+    },
+    {
+      "key": "QS_Bulgaria_In_Focus_Service_Fix",
+      "name": "QS Bulgaria in Focus Service Fix",
+      "logVersion": "1.0"
+    },
+    {
+      "key": "QS_Bulgaria_In_Focus_Coaches_Fix",
+      "name": "QS Bulgaria in Focus Coaches Fix",
+      "logVersion": "1.0"
     },
     {
       "key": "promods_eu_285_ib_rw_162_v141",
@@ -8067,9 +10785,9 @@
     {
       "key": "QS_Iberia_RW_Fix",
       "name": "QS Iberia RW Fix",
-      "logVersion": "1.7",
+      "logVersion": "1.8",
       "image": "/img/combo-builder/c2a87e01a637c25c337d9f58f8e0fbc3b14714c70ec16d503201c4461c0b3223.jpg",
-      "link": "https://modsfire.com/y2cOZ0t4VSI182W"
+      "link": "https://modsfire.com/030j2wUsygAa3t1"
     },
     {
       "key": "PmBarcelonaExp",
@@ -8079,11 +10797,156 @@
       "link": "https://modsfire.com/u9b1MZp1sl5RlZ0"
     },
     {
+      "key": "QS_Barcelona_EXP_Iberia_RW_RC_Fix",
+      "name": "QS Barcelona EXP + Iberia RW RC Fix",
+      "logVersion": "1.0"
+    },
+    {
       "key": "QS_Barcelona_EXP_Coaches_Fix",
       "name": "QS Barcelona EXP Coaches Fix",
       "logVersion": "1.1",
       "image": "/img/combo-builder/462ba6c3898ed06a0ffcaf0508621bad17412526c474a77996d6241a4f89d38f.jpg",
       "link": "https://modsfire.com/3H4vYUc6gB0Ix1v"
+    },
+    {
+      "key": "Portugal_Rebuild_v0.2_PM_addon",
+      "name": "PT Rebuild 0.2 PM Addon",
+      "logVersion": "0.2_pm_addon"
+    },
+    {
+      "key": "QS_Portugal_Rebuild_Fix",
+      "name": "QS Portugal Rebuild Fix",
+      "logVersion": "1.3"
+    },
+    {
+      "key": "wbpd_addon_map_main",
+      "name": "West Balkans Path-breaker’s Direction (WBPD) Map Mod",
+      "logVersion": "5.82"
+    },
+    {
+      "key": "wbpd_pm_rc",
+      "name": "WBPD - ProMods RC",
+      "logVersion": "1.10"
+    },
+    {
+      "key": "QS_WBPD_ProMods_RC_Fix",
+      "name": "QS WBPD + ProMods RC Fix",
+      "logVersion": "1.1"
+    },
+    {
+      "key": "Danmark_Refined_v2.5",
+      "name": "Danmark Refined v2.5",
+      "logVersion": "2.5"
+    },
+    {
+      "key": "QS_Danmark_Refined_Fix",
+      "name": "QS Danmark Refined Fix",
+      "logVersion": "1.0"
+    },
+    {
+      "key": "Isle Of Colonsay 2.0",
+      "name": "Isle Of Colonsay V2.0",
+      "logVersion": "2.0"
+    },
+    {
+      "key": "QS_Isle_of_Colonsay_Garage_Fix",
+      "name": "QS Isle of Colonsay Garage Fix",
+      "logVersion": "1.0"
+    },
+    {
+      "key": "Canada v-0.2.5-def",
+      "name": "def canada v 0.2.5",
+      "logVersion": "0.2.5"
+    },
+    {
+      "key": "Canada Map FIX",
+      "name": "Canada Map FIX",
+      "logVersion": "1.8"
+    },
+    {
+      "key": "QS_Canada_Map_Garage_Fix",
+      "name": "QS Canada Map Garage Fix",
+      "logVersion": "1.0"
+    },
+    {
+      "key": "Project Caribbean",
+      "name": "Project Caribbean",
+      "logVersion": "1.1"
+    },
+    {
+      "key": "QS_Project_Caribbean_Beyond_Country_Fix",
+      "name": "QS Project Caribbean + Beyond Country Fix",
+      "logVersion": "1.0"
+    },
+    {
+      "key": "xiaoan.pjcom",
+      "name": "Project Comoros 1.62-1.0",
+      "logVersion": "1.62-1.0"
+    },
+    {
+      "key": "SFIGC - a ProMods Addon",
+      "name": "SFIGC - Promods Addon",
+      "logVersion": "0.6"
+    },
+    {
+      "key": "QS_SFIGC_Traffic_Fix",
+      "name": "QS SFIGC Traffic Fix",
+      "logVersion": "1.0"
+    },
+    {
+      "key": "ntrl71_sjmap",
+      "name": "SJMap",
+      "logVersion": "R9"
+    },
+    {
+      "key": "SJMap - ProMods FIX",
+      "name": "SJMap - ProMods FIX",
+      "logVersion": "1.8"
+    },
+    {
+      "key": "QS_SJMap_Sign_Fix",
+      "name": "QS SJMap Sign Fix",
+      "logVersion": "1.0"
+    },
+    {
+      "key": "QS_SJMap_SFIGC_Country_Fix",
+      "name": "QS SJMap + SFIGC Country Fix",
+      "logVersion": "1.1"
+    },
+    {
+      "key": "PmIceland",
+      "name": "Promods Iceland Restoration",
+      "logVersion": "0.1"
+    },
+    {
+      "key": "latvia-rebuild-v1_28-for-PM-v2_85",
+      "name": "Latvia rebuild v1.28 for PM 2.85",
+      "logVersion": "1.28"
+    },
+    {
+      "key": "QS_Latvia_Rebuild_Coaches_Fix",
+      "name": "QS Latvia Rebuild Coaches Fix",
+      "logVersion": "1.4"
+    },
+    {
+      "key": "santiago17",
+      "name": "Santiago de Compostela añadido",
+      "logVersion": "17.0"
+    },
+    {
+      "key": "_v2.1__PUBLIC_Sud_de_France_by_Charly",
+      "name": "Sud de France",
+      "logVersion": "2.1"
+    },
+    {
+      "key": "S2F & Promods Fix v1.1.1 by Adyox",
+      "name": "Sud de France & Promods Fix",
+      "logVersion": "1.1.1"
+    },
+    {
+      "key": "QS_Sud_de_France_Coaches_Fix",
+      "name": "QS Sud de France Coaches Fix",
+      "logVersion": "1.2"
     },
     {
       "key": "Ukraine_Expansion_v0.13",
@@ -8147,6 +11010,11 @@
       "link": "https://discord.gg/urVrukfVRE"
     },
     {
+      "key": "gmc.eurafrica_maghreb.riw.beyond.rc",
+      "name": "EurAfrica Maghreb - Road into Wilderness - Beyond Road Connection",
+      "logVersion": "1.62-1.1.0"
+    },
+    {
       "key": "QS_North_Africa_Combo_Fix",
       "name": "QS North Africa Combo Fix",
       "logVersion": "1.4",
@@ -8163,9 +11031,9 @@
     {
       "key": "QS_Maghreb_BXPTunisia_RC",
       "name": "QS Maghreb - BXP Tunisia RC Fix",
-      "logVersion": "1.4",
+      "logVersion": "1.5",
       "image": "/img/combo-builder/bec98f04ae421b55a0351e95a442683abc393e47c4897e0548828ce73e7c0168.jpg",
-      "link": "https://modsfire.com/Cx71s53xeBL091F"
+      "link": "https://modsfire.com/JWB24LebMh0zL04"
     },
     {
       "key": "Egyptian-Libyan_Gateway_v1.6",
@@ -8215,9 +11083,9 @@
     {
       "key": "QS_ProMods_RusMap_Coaches_Tourist_Fix",
       "name": "QS ProMods + RusMap Coaches Tourist Fix",
-      "logVersion": "1.2",
+      "logVersion": "1.4",
       "image": "/img/combo-builder/f388e3c81a46bdd5cc00aed8cf62aafce584ab4133cd858579924fb1af202bc3.jpg",
-      "link": "https://modsfire.com/9JmyYj6KioDm9OT"
+      "link": "https://modsfire.com/NSqVixA2lt6yl15"
     },
     {
       "key": "cnx-pm-eu-v284-rm-v259-roex-v53",
@@ -8227,11 +11095,16 @@
       "link": "https://drive.google.com/file/d/1D2acJ9KPkfoQwSJvF3x40aHR9nDvlxig/view?usp=drive_link"
     },
     {
+      "key": "QS_Bulgaria_In_Focus_ProMods_ROEX_RC_Fix",
+      "name": "QS Bulgaria in Focus + ProMods–RusMap–ROEX RC Fix",
+      "logVersion": "1.0"
+    },
+    {
       "key": "QS_PM_RusMap_ROEX_Donbass_RC",
       "name": "QS ProMods–RusMap–ROEX RC Extension – Donbass",
-      "logVersion": "1.31",
+      "logVersion": "1.36",
       "image": "/img/combo-builder/8cdab0be8e7c0243822357b33290e64a6cfe1b8dbba9f844fd9685fa04a328cc.jpg",
-      "link": "https://modsfire.com/MABpvO51175caTp"
+      "link": "https://modsfire.com/8MXp73M49hRg7SI"
     },
     {
       "key": "ukrexp - ROEX RC",
@@ -8435,6 +11308,11 @@
       "logVersion": "1.0"
     },
     {
+      "key": "QS_ProjectRussia_Kaluga_Fix",
+      "name": "QS Project Russia Kaluga Fix",
+      "logVersion": "1.0"
+    },
+    {
       "key": "Sinegorye Add-on",
       "name": "Sinegorye Add-on",
       "logVersion": "1.0"
@@ -8478,9 +11356,9 @@
     {
       "key": "QS_KirovMap_ProjectRussia_Coaches_Fix",
       "name": "QS KirovMap + Project Russia Coaches Fix",
-      "logVersion": "1.1",
+      "logVersion": "1.2",
       "image": "/img/combo-builder/f88756604b9a687bc3bfb5f91575c85dc10b0fed73a0fcc113bc84fd23ede600.jpg",
-      "link": "https://modsfire.com/y7r7pu4430eczUT"
+      "link": "https://modsfire.com/QQXH8t9mqPYErZ4"
     },
     {
       "key": "Segezha_RusMap_VK-Severodvinsk_ProjectRussia_RC_1.58",
@@ -8488,6 +11366,16 @@
       "logVersion": "1.58.1",
       "image": "/img/combo-builder/285df17f2e5d542d888a754bbda002fb1ad425be2b95261df6ac92d6f3041dad.jpg",
       "link": "https://wdfiles.ru/2QI7l"
+    },
+    {
+      "key": "project_moscow_petersburg_v1.0.5",
+      "name": "Project Moscow-Petersburg",
+      "logVersion": "1.0.5"
+    },
+    {
+      "key": "QS_M11_ProjectRussia_Coaches_Fix",
+      "name": "QS M11 + Project Russia Coaches Fix",
+      "logVersion": "1.0"
     },
     {
       "key": "RusCentryMap_1.8.1",
@@ -8506,9 +11394,9 @@
     {
       "key": "QS_KirovMap_RusCentry_Coaches_Fix",
       "name": "QS KirovMap + RusCentry Coaches Fix",
-      "logVersion": "1.4",
+      "logVersion": "1.5",
       "image": "/img/combo-builder/54d34ed243baa89b9afc7b3f20edd0ab70a735f2d268026c8e99dd354614dea3.jpg",
-      "link": "https://modsfire.com/q6CAzBpmGO8uAK9"
+      "link": "https://modsfire.com/7i6pl17727m3HIU"
     },
     {
       "key": "ulmap10",
@@ -8539,9 +11427,14 @@
       "link": "https://truckymods.io/euro-truck-simulator-2/maps/ural-map"
     },
     {
+      "key": "Ural(BusStops)",
+      "name": "UralBusStops",
+      "logVersion": "1.62"
+    },
+    {
       "key": "QS_Ural_Map_Fix",
       "name": "QS Ural Map Fix",
-      "logVersion": "1.0"
+      "logVersion": "1.1"
     },
     {
       "key": "rxx.ural_mrm_rc",
@@ -8565,16 +11458,14 @@
     {
       "key": "QS_Ural_SibirMap_RC_Fix",
       "name": "QS Ural – SibirMap RC Fix",
-      "logVersion": "1.0",
+      "logVersion": "1.1",
       "image": "/img/combo-builder/ee3039581b26c8fe296589dad7a915471a1c57e35d4649695e8234f3bb9dbe3d.jpg",
-      "link": "https://modsfire.com/t1552WIeytP4VQ6"
+      "link": "https://modsfire.com/71iHaAVgo4p8SP9"
     },
     {
-      "key": "Northern_Open_Spaces_fixed_v13",
-      "name": "Northern open spaces FIXED Cargo and Trailers",
-      "logVersion": "13",
-      "image": "/img/combo-builder/0675cfe5d9429c584cf51b2a44a7842a30edc962a261d169d5e34131f736020d.jpg",
-      "link": "https://sharemods.com/iy7sdwegm9wa/Northern_Open_Spaces_fixed_v13.scs.html"
+      "key": "Northern_Open_Spaces_fixed",
+      "name": "Northern open spaces FIXED Traffic, Cargo and Trailers",
+      "logVersion": "13 1.62.1"
     },
     {
       "key": "Off the Grid Russia - Northern Open Spaces Connector",
@@ -8598,11 +11489,16 @@
       "link": "https://drive.google.com/file/d/1WnKnJ_R7WZ0hNO82JisyDV37taRAw0vf/view?usp=drive_link"
     },
     {
+      "key": "QS_Ural_NOS_Coaches_Fix",
+      "name": "QS Ural Map + Northern Open Spaces Coaches Fix",
+      "logVersion": "1.0"
+    },
+    {
       "key": "QS_KirovMap_NOS_Coaches_Fix",
       "name": "QS KirovMap + Northern Open Spaces Coaches Fix",
-      "logVersion": "1.3",
+      "logVersion": "1.4",
       "image": "/img/combo-builder/0b1a9eb0d028d9d2a3c475aa514098b5301e9907613f122154c7b2d8852c8463.jpg",
-      "link": "https://modsfire.com/cm14id7KNT5OZLg"
+      "link": "https://modsfire.com/kho0Z854u2Z8I3X"
     },
     {
       "key": "QS_ProjectRussia_NOS_RC_Fix",
@@ -8626,9 +11522,9 @@
     {
       "key": "QS_ProMods_FLD_Combo_Fix",
       "name": "QS ProMods FLD Combo Fix",
-      "logVersion": "1.8",
+      "logVersion": "1.10",
       "image": "/img/combo-builder/0df2b48357bf91c901f4beb7d96baf4847574074e9119da9b28c7ffe213d4c0b.jpg",
-      "link": "https://modsfire.com/6MHlE3cy7A1nZ74"
+      "link": "https://modsfire.com/L9GlRKim4vIAELe"
     },
     {
       "key": "QS_Beyond_Combo_Fix",
@@ -8650,9 +11546,9 @@
     {
       "key": "QS_Map_Final_Fix",
       "name": "QS Map Final Fix",
-      "logVersion": "7.4.1",
+      "logVersion": "7.4.6",
       "image": "/img/combo-builder/abe982b7481af7afa5c4b0ae00c05682be2403ed50e82bb575c673681590d973.jpg",
-      "link": "https://modsfire.com/3E1Qw4qBI5UkH7I"
+      "link": "https://modsfire.com/hOHy2GWX8LAGefv"
     },
     {
       "key": "Arnooks Container Pack",
@@ -8669,7 +11565,7 @@
     {
       "key": "Sound Fixes Pack - ETS2",
       "name": "Sound Fixes Pack 26.66",
-      "logVersion": "26.81",
+      "logVersion": "26.83",
       "image": "/img/combo-builder/14f5ec148228cf5c3c3f642520da27fc22b4ca5082be5f438a2249d3d656d1e1.webp"
     },
     {

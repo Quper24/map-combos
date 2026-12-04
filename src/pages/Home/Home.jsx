@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import { useTranslation } from '../../i18n/Language';
 import { Link } from 'react-router-dom';
 import { combosByVersion, currentComboVersion } from '../../data/comboIndex';
@@ -43,8 +44,9 @@ export default function Home() {
   const { t } = useTranslation();
   const boosty = site.socialLinks.find((link) => link.platform === 'boosty');
   const currentCombos = (combosByVersion[currentComboVersion] || []).filter(isCatalogCombo);
-  const featured =
-    currentCombos.find((combo) => combo.id.startsWith('quper-map-')) || currentCombos[0];
+  const [featured] = useState(
+    () => currentCombos[Math.floor(Math.random() * currentCombos.length)],
+  );
   const latest = [...currentCombos]
     .sort((a, b) => dateValue(b.date) - dateValue(a.date))
     .slice(0, 3);
