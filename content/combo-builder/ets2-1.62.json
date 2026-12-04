@@ -7313,18 +7313,19 @@
       "id": "qs-gold-russia-final-fix",
       "title": "QS Gold Russia Final Fix",
       "type": "resource",
-      "link": "https://modsfire.com/Jr2seh0aIF0Dmh6",
+      "link": "https://modsfire.com/XL4Ee7jWibm0jwY",
       "image": "/img/combo-builder/15041a1fd6c1279a0c1be96beae93cffc960e43247fd294e7a74fb516e008957.webp",
-      "version": "1.0.1",
+      "description": "Общие ресурсы для QS Gold Russia Combo Fix в Gold Russia Combo на ETS2 1.62.x. Ставьте непосредственно над QS Gold Russia Combo Fix.",
+      "version": "1.0.5",
       "addedAt": "2026-11-30",
+      "updatedAt": "2026-12-04",
       "paid": false,
       "files": [
         "QS_Gold_Russia_Final_Fix"
       ],
       "requires": [],
       "dlcs": [],
-      "shareIndex": 536,
-      "description": "Общие ресурсы для QS Gold Russia Combo Fix в Gold Russia Combo на ETS2 1.62.x. Ставьте непосредственно над QS Gold Russia Combo Fix."
+      "shareIndex": 663
     },
     {
       "id": "gmc-beyond-promods-rc-fix",
@@ -9619,6 +9620,28 @@
       "description": "Возвращает автобусные остановки и посадку в Североуральске, Третьем Северном и Ивделе.",
       "image": "/img/combo-builder/a8db7d94580a77eb939043322300cb0b683637e842b157e61ea4947b352d47c9.webp",
       "shareIndex": 658
+    },
+    {
+      "id": "qs-rusmap-pinsk-fix",
+      "title": "QS RusMap Pinsk Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/GGPqyGJMD51eU1Q",
+      "image": "/img/combo-builder/ef098dde8245634dd0a648983143b7e8bc643ede14b3153e79c260309a1fe7f4.webp",
+      "version": "1.0",
+      "addedAt": "2026-12-04",
+      "paid": false,
+      "files": [
+        "QS_RusMap_Pinsk_Fix"
+      ],
+      "requires": [
+        "rusmap-def-v2-55-unofficial"
+      ],
+      "disabledByMaps": [
+        "roex-54-free",
+        "roex54core"
+      ],
+      "dlcs": [],
+      "shareIndex": 662
     }
   ],
   "order": [
@@ -11121,6 +11144,11 @@
       "link": "https://modsfire.com/9V06eAARHyvd6c7"
     },
     {
+      "key": "QS_RusMap_Pinsk_Fix",
+      "name": "QS RusMap Pinsk Fix",
+      "logVersion": "1.0"
+    },
+    {
       "key": "nhSCS-rmVK-rc-1.61",
       "name": "SCS Nordic Horizons - RusmapVK_2.59 RC",
       "logVersion": "1.2(1.61)"
@@ -11541,7 +11569,7 @@
     {
       "key": "QS_Gold_Russia_Final_Fix",
       "name": "QS Gold Russia Final Fix",
-      "logVersion": "1.0.1"
+      "logVersion": "1.0.5"
     },
     {
       "key": "QS_Map_Final_Fix",
