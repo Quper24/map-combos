@@ -9,16 +9,16 @@
       "link": "https://truckymods.io/american-truck-simulator/maps/coast-to-coast",
       "image": "/img/combo-builder/7d491af24f744ef58eaa9e2e309bd39f6d6dcb4424cb9240dee2e3dcfeae70a7.webp",
       "description": "Эта карта, начатая в 2016 году, добавляет все смежные штаты, не охваченные базовой игрой и дополнениями к ней. Карта всё ещё находится в разработке, так что наслаждайтесь ею такой, какая она есть!",
-      "version": "2.24.62.1",
+      "version": "2.24.62.2",
       "addedAt": "2026-11-08",
-      "updatedAt": "2026-11-15",
+      "updatedAt": "2026-12-04",
       "paid": false,
       "files": [
-        "Coast_to_Coast_v2.24.62.1"
+        "Coast_to_Coast_v2.24.62.2"
       ],
       "requires": [],
       "dlcs": [],
-      "shareIndex": 0
+      "shareIndex": 319
     },
     {
       "id": "promods-ats",
@@ -4496,11 +4496,11 @@
       "id": "qs-ats-great-america-compatibility-fix",
       "title": "QS ATS Great America Compatibility Fix",
       "type": "fix",
-      "link": "https://sharemods.com/p1hqa4snzmmg/QS_ATS_Great_America_Compatibility_Fix.scs.html",
+      "link": "https://modsfire.com/LPr93283246X3fQ",
       "image": "/img/combo-builder/d91ed72507ab59edfb58ddd771e03904d642da844a10a5b13e6b8f8cef61a2a6.webp",
-      "version": "0.6.2",
+      "version": "0.6.3",
       "addedAt": "2026-11-22",
-      "updatedAt": "2026-11-25",
+      "updatedAt": "2026-12-04",
       "paid": false,
       "files": [
         "QS_ATS_Great_America_Compatibility_Fix"
@@ -4513,7 +4513,7 @@
         "coast-to-coast-v2-24-62-0"
       ],
       "dlcs": [],
-      "shareIndex": 313
+      "shareIndex": 318
     },
     {
       "id": "american-open-spaces-v2-3",
@@ -4926,9 +4926,9 @@
       "logVersion": "0.1.0"
     },
     {
-      "key": "Coast_to_Coast_v2.24.62.1",
-      "name": "Coast to Coast v2.24.62.1",
-      "logVersion": "2.24.62.1"
+      "key": "Coast_to_Coast_v2.24.62.2",
+      "name": "Coast to Coast v2.24.62.2",
+      "logVersion": "2.24.62.2"
     },
     {
       "key": "QS_Mexico_AIO",
@@ -5017,7 +5017,7 @@
     {
       "key": "QS_ATS_Great_America_Compatibility_Fix",
       "name": "QS ATS Great America Compatibility Fix",
-      "logVersion": "0.6.2"
+      "logVersion": "0.6.3"
     },
     {
       "key": "Discover_Oregon_Revived_v1.0.1",
