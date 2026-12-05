@@ -5599,7 +5599,7 @@
       "link": "https://wdfiles.ru/1v7hv",
       "image": "/img/combo-builder/ea679bf92d9551dd93edc5565a4a5ce466186f31638c124f2d42e4a6a0a36cca.jpg",
       "description": "Неофициальный коннектор Donbass Map и Southern Region Map. В этой редакции исправлен вылет, возникавший с предыдущим файлом.",
-      "version": "1.59 (исправленная редакция)",
+      "version": "1.59",
       "addedAt": "2026-11-26",
       "updatedAt": "2026-12-05",
       "paid": false,
@@ -5611,7 +5611,7 @@
         "srmod-v13-1"
       ],
       "dlcs": [],
-      "shareIndex": 401
+      "shareIndex": 664
     },
     {
       "id": "roex54sr131",
@@ -8749,8 +8749,14 @@
       "title": "Bulgaria in Focus",
       "type": "map",
       "link": "https://truckymods.io/euro-truck-simulator-2/maps/bulgaria-in-focus",
+      "image": "/img/combo-builder/033773110d526937a562cdb7726c1908d9cdf65d47390155ee57fefef93ec3a7.webp",
+      "description": "Расширяет карту Болгарии, включая Карнобат, Ямбол и Средец.",
+      "version": "1.39a",
+      "addedAt": "2026-12-04",
+      "updatedAt": "2026-12-05",
+      "paid": false,
       "files": [
-        "bginfocus-all-v1.39a"
+        "bginfocus-all-v1.39b"
       ],
       "requires": [
         "promods-eu-def-v285"
@@ -8767,12 +8773,7 @@
         "Greece",
         "Nordic Horizons"
       ],
-      "paid": false,
-      "addedAt": "2026-12-04",
-      "version": "1.39a",
-      "description": "Расширяет карту Болгарии, включая Карнобат, Ямбол и Средец.",
-      "image": "/img/combo-builder/033773110d526937a562cdb7726c1908d9cdf65d47390155ee57fefef93ec3a7.webp",
-      "shareIndex": 620
+      "shareIndex": 666
     },
     {
       "id": "qs-bulgaria-in-focus-service-fix",
@@ -9073,7 +9074,13 @@
       "id": "qs-canada-map-garage-fix",
       "title": "QS Canada Map Garage Fix",
       "type": "fix",
-      "link": "https://modsfire.com/6p56TMBf49HPMoS",
+      "link": "https://modsfire.com/RN806N3U20i2yK3",
+      "image": "/img/combo-builder/d5210d25989cf74f193a6043549dfbf9ed054cb194339ee209abd1a32c7efaee.webp",
+      "description": "Возвращает гаражные префабы ProMods в игровых настройках Canada Map FIX.",
+      "version": "1.1",
+      "addedAt": "2026-12-04",
+      "updatedAt": "2026-12-05",
+      "paid": false,
       "files": [
         "QS_Canada_Map_Garage_Fix"
       ],
@@ -9082,12 +9089,7 @@
         "promods-eu-def-v285"
       ],
       "dlcs": [],
-      "paid": false,
-      "addedAt": "2026-12-04",
-      "version": "1.0",
-      "description": "Возвращает гаражные префабы ProMods в игровых настройках Canada Map FIX.",
-      "image": "/img/combo-builder/d5210d25989cf74f193a6043549dfbf9ed054cb194339ee209abd1a32c7efaee.webp",
-      "shareIndex": 635
+      "shareIndex": 667
     },
     {
       "id": "project-caribbean",
@@ -10785,9 +10787,9 @@
       "logVersion": "1.0"
     },
     {
-      "key": "bginfocus-all-v1.39a",
+      "key": "bginfocus-all-v1.39b",
       "name": "Bulgaria in Focus",
-      "logVersion": "1.39a"
+      "logVersion": "1.39b"
     },
     {
       "key": "QS_Bulgaria_In_Focus_Service_Fix",
@@ -10890,7 +10892,7 @@
     {
       "key": "QS_Canada_Map_Garage_Fix",
       "name": "QS Canada Map Garage Fix",
-      "logVersion": "1.0"
+      "logVersion": "1.1"
     },
     {
       "key": "Project Caribbean",
