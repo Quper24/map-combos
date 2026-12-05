@@ -5598,9 +5598,10 @@
       "type": "connector",
       "link": "https://wdfiles.ru/1v7hv",
       "image": "/img/combo-builder/ea679bf92d9551dd93edc5565a4a5ce466186f31638c124f2d42e4a6a0a36cca.jpg",
-      "description": "Неофициальный коннектор Donbass Map и Southern Region Map.",
-      "version": "1.59",
+      "description": "Неофициальный коннектор Donbass Map и Southern Region Map. В этой редакции исправлен вылет, возникавший с предыдущим файлом.",
+      "version": "1.59 (исправленная редакция)",
       "addedAt": "2026-11-26",
+      "updatedAt": "2026-12-05",
       "paid": false,
       "files": [
         "db_SRfix_159U"
@@ -10335,7 +10336,7 @@
       "name": "db_SRfix_159(UNOFFICIAL)",
       "logVersion": "1.59",
       "image": "/img/combo-builder/ea679bf92d9551dd93edc5565a4a5ce466186f31638c124f2d42e4a6a0a36cca.jpg",
-      "link": "https://truckymods.io/euro-truck-simulator-2/map-patches/donbass-map-southern-region-fix-260276"
+      "link": "https://wdfiles.ru/1v7hv"
     },
     {
       "key": "QS_Donbass_SRMap_Compatibility_Fix",
