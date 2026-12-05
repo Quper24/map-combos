@@ -147,10 +147,10 @@ export default function ComboEditor() {
       catalogs: saved.catalogs.map((item) => restoreProjectPresets(item, builderCatalogs)),
     };
   });
-  const catalog =
-    drafts.catalogs.find((item) => catalogKey(item) === drafts.active) ||
-    builderCatalogs.find((item) => catalogKey(item) === catalogKey(blank)) ||
-    blank;
+  const activeKey = drafts.active || catalogKey(blank);
+  const activeDraft = drafts.catalogs.find((item) => catalogKey(item) === activeKey);
+  const projectCatalog = builderCatalogs.find((item) => catalogKey(item) === activeKey);
+  const catalog = activeDraft || projectCatalog || blank;
   const [notice, setNotice] = useState('');
   const [pending, setPending] = useState(null);
   const [logVersions, setLogVersions] = useState(null);
@@ -166,6 +166,19 @@ export default function ComboEditor() {
     setEntryRequest(({ key }) => ({ id, files, key: key + 1 }));
     requestAnimationFrame(() => document.getElementById('combo-entry-editor')?.focus());
   }
+  function saveDrafts(next, successNotice) {
+    setDrafts(next);
+    try {
+      if (next.catalogs.length) {
+        localStorage.setItem(builderDraftKey, JSON.stringify(next));
+      } else {
+        localStorage.removeItem(builderDraftKey);
+      }
+      setNotice(successNotice);
+    } catch {
+      setNotice('Хранилище браузера недоступно. Скачай черновик JSON.');
+    }
+  }
   function commit(next, successNotice = 'Черновик сохранён в этом браузере.') {
     next = ensureShareIndexes(next);
     try {
@@ -175,21 +188,13 @@ export default function ComboEditor() {
       return false;
     }
     const active = catalogKey(next);
-    const updated = {
-      active,
-      catalogs: [...drafts.catalogs.filter((item) => catalogKey(item) !== active), next],
-    };
-    setDrafts(updated);
-    try {
-      localStorage.setItem(builderDraftKey, JSON.stringify(updated));
-      setNotice(successNotice);
-    } catch {
-      setNotice('Хранилище браузера недоступно. Скачай черновик JSON.');
-    }
+    saveDrafts(
+      { active, catalogs: [...drafts.catalogs.filter((item) => catalogKey(item) !== active), next] },
+      successNotice,
+    );
     return true;
   }
-  function openRelease(next, presetId = '') {
-    if (!commit(restoreProjectPresets(next, builderCatalogs))) return;
+  function resetEditorForms(presetId = '') {
     setPending(null);
     setLogVersions(null);
     setUpdateVersions(false);
@@ -197,6 +202,19 @@ export default function ComboEditor() {
     setShowPreview(false);
     setOpenedPresetId(presetId);
     setRevision((number) => number + 1);
+  }
+  function openRelease(next, presetId = '') {
+    if (commit(restoreProjectPresets(next, builderCatalogs))) resetEditorForms(presetId);
+  }
+  function resetActiveDraft() {
+    if (!activeDraft || !projectCatalog) return;
+    if (!window.confirm(t('Скачать копию и сбросить черновик текущего каталога?'))) return;
+    downloadJson(activeDraft, `${activeKey}-draft.json`);
+    saveDrafts(
+      { active: activeKey, catalogs: drafts.catalogs.filter((item) => catalogKey(item) !== activeKey) },
+      'Черновик сброшен. Открыта версия каталога из проекта.',
+    );
+    resetEditorForms();
   }
   async function loadOrder(file) {
     setPending(null);
@@ -393,6 +411,16 @@ export default function ComboEditor() {
             <button className="button button-secondary" onClick={() => exportCatalog(false)}>
               {t('Скачать черновик JSON')}
             </button>
+            {projectCatalog && (
+              <button
+                type="button"
+                className="button button-secondary"
+                onClick={resetActiveDraft}
+                disabled={busy || !activeDraft}
+              >
+                {t('Сбросить на версию из проекта')}
+              </button>
+            )}
             <button className="button" onClick={() => exportCatalog(true)}>
               {t('Выгрузить общий каталог')}
             </button>

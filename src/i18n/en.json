@@ -1,4 +1,7 @@
 {
+  "Скачать копию и сбросить черновик текущего каталога?": "Download a backup and reset the draft for the current catalog?",
+  "Черновик сброшен. Открыта версия каталога из проекта.": "Draft reset. The project version of the catalog is now open.",
+  "Сбросить на версию из проекта": "Reset to project version",
   "1.59 (исправленная редакция)": "1.59 (Revised)",
   "Неофициальный коннектор Donbass Map и Southern Region Map. В этой редакции исправлен вылет, возникавший с предыдущим файлом.": "Unofficial connector for Donbass Map and Southern Region Map. This revision fixes a crash that occurred with the previous file.",
   "Показать вставку с категориями перед": "Show the mod category guide before",
