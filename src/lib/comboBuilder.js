@@ -881,6 +881,9 @@ export function validateCatalog(catalog, draft = false, { linkPresets = catalog?
           presetTags.includes(tag),
         ) &&
         validImage(preset.image) &&
+        (preset.modPlacementBefore === undefined ||
+          (typeof preset.modPlacementBefore === 'string' &&
+            idPattern.test(preset.modPlacementBefore))) &&
         (preset.updatedAt === undefined || validDate(preset.updatedAt)),
       `Invalid preset metadata: ${preset.id}`,
     );

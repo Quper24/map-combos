@@ -270,6 +270,14 @@
   color: var(--green);
 }
 
+.order > .modPlacementGuide {
+  list-style: none;
+  max-width: 360px;
+  margin: 12px auto;
+  border: 0;
+  background: none;
+}
+
 .orderTitle > :is(strong, code, small) {
   display: block;
 }

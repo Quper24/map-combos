@@ -3,6 +3,7 @@ import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { useTranslation } from '../../i18n/Language';
 import ExternalLink from '../../components/ui/ExternalLink';
 import AutoProfileInstall from '../../components/AutoProfileInstall/AutoProfileInstall';
+import { ImageBlock } from '../../components/ImageBlock/ImageBlock';
 import { combosByVersion, releases } from '../../data/comboIndex';
 import { loadBuilderCatalog, loadBuilderPreset } from '../../data/comboDetails';
 import {
@@ -330,7 +331,16 @@ export function Builder({
                   {t('Требуемые DLC')} · {result.dlcs.join(', ')}
                 </p>
               )}
-              <OrderList result={result} byId={byId} />
+              <OrderList
+                result={result}
+                byId={byId}
+                modPlacementGuide={
+                  (catalog.version === '1.62' || Boolean(preset?.modPlacementBefore)) &&
+                  !preset?.tags?.includes('server') &&
+                  preset?.selection.some((id) => byId.get(id)?.type === 'map')
+                }
+                modPlacementBefore={preset?.modPlacementBefore}
+              />
               {!result.conflicts.length && (
                 <OrderDownloads catalog={catalog} files={result.files} title={orderTitle}>
                   <h3>{t('Автоматическая расстановка')}</h3>
@@ -462,6 +472,8 @@ export function OrderList({
   byId,
   showLinks = true,
   compact = false,
+  modPlacementGuide = false,
+  modPlacementBefore,
   removals,
   onRemove,
 }) {
@@ -469,17 +481,38 @@ export function OrderList({
   const descriptionGroup = useId();
   const [openDescription, setOpenDescription] = useState(null);
   const topFile = new Map(files.map((file) => [file.entry.id, file.key]));
+  const loadOrder = [...files].reverse();
+  const configuredIndex = modPlacementBefore
+    ? loadOrder.findIndex(({ entry }) => entry.id === modPlacementBefore)
+    : -1;
+  const guideIndex =
+    modPlacementGuide && files.some(({ entry }) => entry.type === 'map')
+      ? configuredIndex >= 0
+        ? configuredIndex
+        : loadOrder.findIndex(({ entry }) => {
+            if (entry.type === 'map' || entry.type === 'connector') return true;
+            if (entry.type !== 'fix') return false;
+            return (
+              entry.autoWithMaps ||
+              [
+                ...(entry.requires || []),
+                ...(entry.requiresAny || []),
+                ...(entry.autoWithAllMaps || []),
+              ].some((id) => ['map', 'connector'].includes(byId.get(id)?.type))
+            );
+          })
+      : -1;
   return (
     <ol className={s.order}>
-      {[...files].reverse().map((file) => {
+      {loadOrder.map((file, index) => {
         const because = !manual.has(file.entry.id) && reasons.get(file.entry.id);
         const image = fileImage(file);
         const link = file.link || file.entry.link;
         const linkVisible = typeof showLinks === 'function' ? showLinks(file.entry) : showLinks;
         const removal =
           topFile.get(file.entry.id) === file.key ? removals?.get(file.entry.id) : undefined;
-        return (
-          <li key={file.key}>
+        const row = (
+          <li key={file.key} value={index === guideIndex ? index + 1 : undefined}>
             <div className={s.orderRow}>
               {image && (
                 <div className={s.orderCover}>
@@ -552,6 +585,13 @@ export function OrderList({
             </div>
           </li>
         );
+        if (index !== guideIndex) return row;
+        return [
+          <li key="mod-placement-guide" className={s.modPlacementGuide} role="presentation">
+            <ImageBlock />
+          </li>,
+          row,
+        ];
       })}
     </ol>
   );

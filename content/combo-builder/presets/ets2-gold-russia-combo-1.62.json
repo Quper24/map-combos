@@ -3,6 +3,7 @@
   "version": "1.62",
   "preset": {
     "id": "gold-russia-combo",
+    "modPlacementBefore": "qs-gold-russia-final-fix",
     "title": "Gold Russia Combo ETS2",
     "fileSlug": "gold-russia-combo",
     "version": "0.3",

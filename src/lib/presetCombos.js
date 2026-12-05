@@ -40,6 +40,7 @@ export function combinedPresetPairs(catalog) {
         version: mapPreset.version || modPreset.version,
         boosty: modPreset.boosty || mapPreset.boosty,
         image: mapPreset.image,
+        modPlacementBefore: mapPreset.modPlacementBefore,
         hiddenFromCatalog: mapPreset.hiddenFromCatalog || modPreset.hiddenFromCatalog || undefined,
         tags: [...new Set([...(mapPreset.tags || []), ...(modPreset.tags || [])])].filter(
           (tag) => tag !== 'server',

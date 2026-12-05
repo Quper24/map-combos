@@ -322,6 +322,12 @@ export default function PresetContent({ catalog: fullCatalog, preset, share = tr
             byId={byId}
             showLinks={server ? (entry) => optionalIds.has(entry.id) : true}
             compact
+            modPlacementGuide={
+              (catalog.version === '1.62' || Boolean(preset.modPlacementBefore)) &&
+              !server &&
+              defaultSelection.some((id) => byId.get(id)?.type === 'map')
+            }
+            modPlacementBefore={preset.modPlacementBefore}
             removals={removals}
             onRemove={setSelection}
           />

@@ -3,6 +3,7 @@
   "version": "1.62",
   "preset": {
     "id": "gold-and-mods",
+    "modPlacementBefore": "qs-gold-russia-final-fix",
     "title": "Gold Russia Combo + Best Mods",
     "fileSlug": "gold-and-mods",
     "version": "0.3",

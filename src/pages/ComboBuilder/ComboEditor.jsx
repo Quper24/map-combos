@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react';
+import { useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { builderCatalogs } from '../../data/builderCatalogs';
 import site from '../../../content/site.json';
@@ -1588,6 +1588,9 @@ function PresetEditor({ catalog, commit, onExport, initialId, onOpenProject, bus
               company: valueOf(form, 'company'),
               video: valueOf(form, 'video'),
               videoRutube: valueOf(form, 'videoRutube'),
+              modPlacementBefore: tags.includes('server')
+                ? undefined
+                : valueOf(form, 'modPlacementBefore'),
               image: valueOf(form, 'image'),
               hiddenFromCatalog: form.get('hiddenFromCatalog') === 'on' || undefined,
               tags,
@@ -1707,6 +1710,7 @@ function PresetEditor({ catalog, commit, onExport, initialId, onOpenProject, bus
             catalog={catalog}
             initialSelection={preset?.selection}
             initialOptionalSelection={preset?.optionalSelection}
+            initialModPlacementBefore={preset?.modPlacementBefore}
             server={server}
           />
           <div className={s.actions}>
@@ -1782,6 +1786,7 @@ function PresetSelection({
   catalog,
   initialSelection = [],
   initialOptionalSelection = [],
+  initialModPlacementBefore,
   server,
 }) {
   return server ? (
@@ -1791,13 +1796,23 @@ function PresetSelection({
       initialOptionalSelection={initialOptionalSelection}
     />
   ) : (
-    <StandardPresetSelection catalog={catalog} initialSelection={initialSelection} />
+    <StandardPresetSelection
+      catalog={catalog}
+      initialSelection={initialSelection}
+      initialModPlacementBefore={initialModPlacementBefore}
+    />
   );
 }
 
-function StandardPresetSelection({ catalog, initialSelection = [] }) {
+function StandardPresetSelection({ catalog, initialSelection = [], initialModPlacementBefore }) {
   const { t } = useTranslation();
   const [selection, setSelection] = useState(initialSelection);
+  const [modPlacementBefore, setModPlacementBefore] = useState(initialModPlacementBefore || '');
+  const { files } = useMemo(() => resolveCombo(catalog, selection), [catalog, selection]);
+  const loadOrder = new Map(
+    files.slice().reverse().map(({ entry }) => [entry.id, entry]),
+  );
+  const hasMaps = [...loadOrder.values()].some(({ type }) => type === 'map');
   const [query, setQuery] = useState('');
   const [profile, setProfile] = useState(null);
   const [error, setError] = useState('');
@@ -1909,6 +1924,25 @@ function StandardPresetSelection({ catalog, initialSelection = [] }) {
       {selection.map((id) => (
         <input key={id} type="hidden" name="selection" value={id} />
       ))}
+      {hasMaps && (
+        <label className={s.field}>
+          {t('Показать вставку с категориями перед')}
+          <select
+            name="modPlacementBefore"
+            value={loadOrder.has(modPlacementBefore) ? modPlacementBefore : ''}
+            onChange={(event) => setModPlacementBefore(event.target.value)}
+          >
+            <option value="">
+              {t(catalog.version === '1.62' ? 'Автоматически перед блоком карт' : 'Без вставки')}
+            </option>
+            {[...loadOrder.values()].map(({ id, title }) => (
+              <option key={id} value={id}>
+                {t(title)}
+              </option>
+            ))}
+          </select>
+        </label>
+      )}
       <div className={s.presetSelectionColumns}>
         {[
           ['Доступные карты и моды', false, selectable.length - selected.size],
