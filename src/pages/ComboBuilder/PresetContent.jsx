@@ -471,7 +471,7 @@ function ReleaseHistory({ releases }) {
   });
   return (
     <ol className={s.releaseHistory}>
-      {[...releases].reverse().map(({ version, date, entries }, index) => {
+      {[...releases].reverse().map(({ version, date, entries, note }, index) => {
         const previous = releases[releases.length - index - 2];
         return (
           <li key={version}>
@@ -481,6 +481,7 @@ function ReleaseHistory({ releases }) {
               </h3>
               <time dateTime={date}>{formatDate.format(new Date(date))}</time>
             </header>
+            {note && <p>{t(note)}</p>}
             {previous ? (
               <ReleaseChanges previous={previous.entries} current={entries} />
             ) : (

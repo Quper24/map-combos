@@ -919,9 +919,10 @@ export function validateCatalog(catalog, draft = false, { linkPresets = catalog?
             text,
           ) &&
           releases.every(
-            ({ date, entries }, index) =>
+            ({ date, entries, note }, index) =>
               validDate(date) &&
               (index === 0 || date >= releases[index - 1].date) &&
+              (note === undefined || text(note)) &&
               Array.isArray(entries) &&
               uniqueList(
                 entries.map((entry) => entry?.id),
