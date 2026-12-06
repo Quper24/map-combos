@@ -1107,6 +1107,12 @@ function EntryActivationFields({ entry, dependencies }) {
         selected={entry?.disabledByMaps}
         items={dependencies.filter((item) => item.type === 'map')}
       />
+      <Choices
+        label="Исключения: не отключать при подключении любой из этих карт"
+        name="disabledByMapsUnless"
+        selected={entry?.disabledByMapsUnless}
+        items={dependencies.filter((item) => item.type === 'map')}
+      />
     </>
   );
 }
@@ -1224,6 +1230,7 @@ function EntryEditor({ catalog, commit, request, unassigned, onError }) {
           const alternatives = form.getAll('requiresAny');
           const replacementsForFix = form.getAll('replaces');
           const disabledByMaps = form.getAll('disabledByMaps');
+          const disabledByMapsUnless = form.getAll('disabledByMapsUnless');
           const autoWithAllMaps = form.getAll('autoWithAllMaps');
           const activateWithAll = form.getAll('activateWithAll');
           const activateWithAny = form.getAll('activateWithAny');
@@ -1260,6 +1267,10 @@ function EntryEditor({ catalog, commit, request, unassigned, onError }) {
             requiresAny: alternatives.length ? alternatives : undefined,
             replaces: replacementsForFix.length ? replacementsForFix : undefined,
             disabledByMaps: disabledByMaps.length ? disabledByMaps : undefined,
+            disabledByMapsUnless:
+              disabledByMaps.length && disabledByMapsUnless.length
+                ? disabledByMapsUnless
+                : undefined,
             dlcs: (valueOf(form, 'dlcs') || '')
               .split(',')
               .map((dlc) => dlc.trim())

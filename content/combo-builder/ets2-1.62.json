@@ -5055,7 +5055,7 @@
       "id": "bxpscstunisia162",
       "title": "BXP SCS Tunisia 162.0",
       "type": "map",
-      "description": "Расширяет Тунис и добавляет несколько городов Алжира. Основано на AfroMap.",
+      "description": "Расширяет Тунис и добавляет несколько городов Алжира. Основано на AfroMap. При включённой Road into Wilderness для совместного использования нужен Maghreb.",
       "version": "BXP",
       "link": "https://mods.to/dPPI6af1d1faa7f9e",
       "image": "/img/combo-builder/6f429eadd2eae3dae68b15f5966e988471599bb2d5e40afff178b06b89022822.jpg",
@@ -5063,6 +5063,8 @@
         "BXPscsTunisia162"
       ],
       "requires": [],
+      "disabledByMaps": ["road-into-wilderness"],
+      "disabledByMapsUnless": ["maghreb"],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 319

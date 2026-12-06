@@ -126,7 +126,13 @@ export function resolveCombo(catalog, selection, { server = false } = {}) {
   );
   if (!server) {
     for (const id of active) {
-      if (entries.get(id).disabledByMaps?.some((map) => active.has(map))) disabled.add(id);
+      const { disabledByMaps, disabledByMapsUnless } = entries.get(id);
+      if (
+        disabledByMaps?.some((map) => active.has(map)) &&
+        !disabledByMapsUnless?.some((map) => active.has(map))
+      ) {
+        disabled.add(id);
+      }
     }
   }
   if (disabled.size) {
@@ -631,6 +637,7 @@ export function validateCatalog(catalog, draft = false, { linkPresets = catalog?
       requiresAny = [],
       replaces = [],
       disabledByMaps = [],
+      disabledByMapsUnless = [],
       dlcs = [],
       family,
       variant,
@@ -750,7 +757,12 @@ export function validateCatalog(catalog, draft = false, { linkPresets = catalog?
           byId.get(dep)?.type === 'map' &&
           !requires.includes(dep) &&
           !requiresAny.includes(dep),
-      ),
+      ) &&
+        uniqueList(
+          disabledByMapsUnless,
+          (dep) => dep !== id && byId.get(dep)?.type === 'map' && !disabledByMaps.includes(dep),
+        ) &&
+        (!disabledByMapsUnless.length || disabledByMaps.length),
       `Проверь список карт, отключающих позицию. Запись — ${id}`,
     );
     check(uniqueList(dlcs, text), `Invalid DLC list: ${id}`);
@@ -782,6 +794,7 @@ export function validateCatalog(catalog, draft = false, { linkPresets = catalog?
       requiresAny = [],
       replaces = [],
       disabledByMaps = [],
+      disabledByMapsUnless = [],
       autoWithAllMaps = [],
       activateWith,
     } = byId.get(id);
@@ -790,6 +803,7 @@ export function validateCatalog(catalog, draft = false, { linkPresets = catalog?
       ...requiresAny,
       ...replaces,
       ...disabledByMaps,
+      ...disabledByMapsUnless,
       ...autoWithAllMaps,
       ...(activateWith?.all || []),
       ...(activateWith?.any || []),

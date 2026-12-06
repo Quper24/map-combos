@@ -736,6 +736,33 @@ test('the 4 in 1 Northern Open Spaces Connector stays in the combo with either S
   }
 });
 
+test('BXP Tunisia can coexist with Road into Wilderness when Maghreb is active', () => {
+  const catalog = JSON.parse(
+    readFileSync(new URL('../content/combo-builder/ets2-1.62.json', import.meta.url), 'utf8'),
+  );
+  const bxp = 'bxpscstunisia162';
+  const riw = 'road-into-wilderness';
+  const maghreb = 'maghreb';
+  const connector = 'eurafrica-bxp-tunisia-rc';
+  for (const [maps, expected] of [
+    [[], true],
+    [[riw], false],
+    [[maghreb], true],
+    [[riw, maghreb], true],
+  ]) {
+    const result = resolveCombo(catalog, [bxp, ...maps]);
+    assert.equal(result.active.has(bxp), expected);
+    assert.equal(result.active.has(connector), maps.includes(maghreb));
+    for (const id of maps) assert.ok(result.active.has(id));
+  }
+  const selection = [bxp, riw, maghreb];
+  const { active } = resolveCombo(catalog, selection);
+  const free = resolveCombo(catalog, removePaidEntries(catalog, selection, active));
+  assert.ok(free.active.has(riw));
+  assert.ok(!free.active.has(bxp));
+  assert.ok(!free.active.has(connector));
+});
+
 test('Donbass extensions pull in dependencies with either ROEX edition', () => {
   const release = JSON.parse(
     readFileSync(new URL('../content/combo-builder/ets2-1.62.json', import.meta.url), 'utf8'),
