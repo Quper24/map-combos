@@ -25,6 +25,13 @@
     "Вводи названия городов, баз, грузов и остановок прямо в полях выбора. Список фильтруется по мере ввода, выбор работает мышью, стрелками и Enter."
   ],
   "installation": [
+    {
+      "text": "Для работы Cargo Control установи или обнови Microsoft Visual C++ Redistributable (x64) до последней версии.",
+      "link": {
+        "label": "Скачать Microsoft Visual C++ Redistributable (x64)",
+        "url": "https://aka.ms/vc14/vc_redist.x64.exe"
+      }
+    },
     "При закрытой игре замени CargoControl.dll в папке bin/win_x64/plugins. Сохрани файлы CargoControl.ini и CargoControl.delivery-time.txt. В папке должна остаться одна DLL Cargo Control.",
     "Запусти игру в режиме DirectX 11 и открой меню Cargo Control. Для Road Trip и Coaches установи соответствующий DLC."
   ],

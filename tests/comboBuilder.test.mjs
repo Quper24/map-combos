@@ -709,6 +709,33 @@ test('a shared combo without Coaches preserves mixed fixes and excludes dependen
   assert.deepEqual(new Set(readSharedSelection(shared.hash, catalog)), new Set(selection));
 });
 
+test('the 4 in 1 Northern Open Spaces Connector stays in the combo with either SibirMap edition', () => {
+  const load = (file) =>
+    JSON.parse(readFileSync(new URL(`../content/combo-builder/${file}`, import.meta.url), 'utf8'));
+  const catalog = load('ets2-1.62.json');
+  const { preset } = load('presets/ets2-quper-map-combo-ets2-1.62.json');
+  const free = 'sibirmap2132fv-for162';
+  const support = 'sibirmap2132sv-for162';
+  const connector = '4-in-1-northern-open-spaces-connector';
+  const converted = addToCombo(catalog, preset.selection, support, { replaceConflicts: true });
+  assert.deepEqual(converted.conflicts, []);
+
+  for (const [selection, edition, other] of [
+    [preset.selection, free, support],
+    [converted.selection, support, free],
+  ]) {
+    const result = resolveCombo(catalog, selection);
+    assert.ok(result.active.has(edition));
+    assert.ok(!result.active.has(other));
+    assert.ok(result.active.has('hmaomap1-0'));
+    assert.ok(result.files.some(({ entry }) => entry.id === connector));
+    const withoutUral = removeFromCombo(catalog, selection, 'uralmap-18', result.active);
+    const reduced = resolveCombo(catalog, withoutUral.selection);
+    assert.ok(!reduced.active.has('uralmap-18'));
+    assert.ok(!reduced.active.has(connector));
+  }
+});
+
 test('Donbass extensions pull in dependencies with either ROEX edition', () => {
   const release = JSON.parse(
     readFileSync(new URL('../content/combo-builder/ets2-1.62.json', import.meta.url), 'utf8'),

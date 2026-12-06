@@ -3925,7 +3925,7 @@
       "id": "4-in-1-northern-open-spaces-connector",
       "title": "4 in 1 Northern Open Spaces Connector",
       "type": "connector",
-      "description": "Объединяет четыре дорожных соединения для Northern Open Spaces в одном файле.",
+      "description": "Объединяет четыре дорожных соединения между Northern Open Spaces, Ural Map, KirovMap, XmaoMap и SibirMap. Поддерживаются бесплатная и платная редакции SibirMap.",
       "version": "1.6",
       "link": "https://drive.google.com/file/d/1WnKnJ_R7WZ0hNO82JisyDV37taRAw0vf/view?usp=drive_link",
       "image": "/img/combo-builder/820c2fb9f7a7758506baf6f8afd2cb16391acf1c3e9efdf5ad93178d659840f5.jpg",
@@ -3935,7 +3935,12 @@
       "requires": [
         "hmaomap1-0",
         "northern-open-spaces-fixed-v13",
-        "kirovmap-17-free"
+        "kirovmap-17-free",
+        "uralmap-18"
+      ],
+      "requiresAny": [
+        "sibirmap2132fv-for162",
+        "sibirmap2132sv-for162"
       ],
       "dlcs": [],
       "addedAt": "2026-11-26",

@@ -1846,6 +1846,7 @@ function StandardPresetSelection({ catalog, initialSelection = [], initialModPla
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
   const selectable = entriesByLoadOrder(catalog).filter(isSelectable);
+  const selectableById = new Map(selectable.map((entry) => [entry.id, entry]));
   const selected = new Set(selection);
   const filter = query.trim().toLowerCase();
   const matches = selectable.filter(({ id, title }) =>
@@ -1983,15 +1984,19 @@ function StandardPresetSelection({ catalog, initialSelection = [], initialModPla
             <div className={s.choiceList}>
               {matches
                 .filter(({ id }) => selected.has(id) === checked)
-                .map(({ id, title }) => (
+                .map(({ id, title, family }) => (
                   <label key={id}>
                     <input
                       type="checkbox"
                       checked={checked}
                       onChange={() =>
-                        setSelection((ids) =>
-                          checked ? ids.filter((item) => item !== id) : [...ids, id],
-                        )
+                        setSelection((ids) => {
+                          if (checked) return ids.filter((item) => item !== id);
+                          const remaining = family
+                            ? ids.filter((item) => selectableById.get(item)?.family !== family)
+                            : ids;
+                          return [...remaining, id];
+                        })
                       }
                     />{' '}
                     {t(title)}

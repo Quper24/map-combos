@@ -136,9 +136,18 @@ export default function Mod() {
         {mod.installation && (
           <>
             <h2>{t('Установка')}</h2>
-            {mod.installation.map((text, index) => (
-              <p key={index}>{t(text)}</p>
-            ))}
+            {mod.installation.map((step, index) =>
+              typeof step === 'string' ? (
+                <p key={index}>{t(step)}</p>
+              ) : (
+                <div key={index}>
+                  <p>{t(step.text)}</p>
+                  <p>
+                    <ExternalLink href={step.link.url}>{t(step.link.label)}</ExternalLink>
+                  </p>
+                </div>
+              ),
+            )}
           </>
         )}
       </section>
