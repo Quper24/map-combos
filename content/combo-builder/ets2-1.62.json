@@ -8252,7 +8252,8 @@
       "dlcs": [],
       "paid": false,
       "addedAt": "2026-12-04",
-      "version": "1.1",
+      "updatedAt": "2026-12-06",
+      "version": "1.2",
       "description": "Восстанавливает привязку шести городов Beyond к определениям стран Road into Wilderness.",
       "image": "/img/combo-builder/a497bf0e19eb7de064f0c93718a476a6d6f4ddf645e9a651712cba000cbe8474.webp",
       "shareIndex": 597
