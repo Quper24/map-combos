@@ -1,0 +1,321 @@
+{
+  "game": "ets2",
+  "version": "1.62",
+  "preset": {
+    "id": "server-ets2-main",
+    "title": "ETS2 CONVOY COMBO",
+    "fileSlug": "server-ets2-main",
+    "version": "12.08",
+    "boosty": "https://boosty.to/qupersimulator/posts/3c60f9d3-3aca-49fa-a88a-573c3a2e0677",
+    "profile": "https://modsfire.com/EasIteExy6wGFy6",
+    "image": "/img/combo-builder/42d078f5741def2bd40f6810a1920785d29068ca90771ae116f29e1e559c7bdd.webp",
+    "tags": [
+      "server"
+    ],
+    "updatedAt": "2026-12-08",
+    "selection": [
+      "qs-final-server",
+      "qs-environment",
+      "qs-interior",
+      "qs-exterior",
+      "qs-resourse-interior-and-environment",
+      "mod-ets2-162-111",
+      "mod-ets2-162-109",
+      "spectransgroup-trailer",
+      "mod-ets2-162-102",
+      "mod-ets2-162-101",
+      "mercedes-mp5",
+      "mod-ets2-162-093",
+      "mod-ets2-162-100",
+      "mod-ets2-162-097",
+      "mod-ets2-162-096",
+      "mod-ets2-162-094",
+      "mod-ets2-162-095",
+      "mod-ets2-162-092",
+      "mod-ets2-162-091",
+      "mod-ets2-162-090",
+      "mod-ets2-162-089",
+      "mod-ets2-162-088",
+      "mod-ets2-162-087",
+      "mod-ets2-162-086",
+      "mod-ets2-162-085",
+      "mod-ets2-162-084",
+      "qs-wheels-and-tires",
+      "mod-ets2-162-077",
+      "mod-ets2-162-076",
+      "qs-traffic",
+      "qs-resource-traffic-and-wheels",
+      "qs-soundandbetter",
+      "qs-map-final-fix",
+      "qs-mapspack-07",
+      "eurafrica-rc-beyond",
+      "qs-mapspack-06",
+      "qs-resource-02",
+      "qs-mapspack-05",
+      "qs-mapspack-04",
+      "qs-mapspack-03",
+      "roex54core",
+      "qs-mapspack-02",
+      "volgamap-1-5-3",
+      "sibirmap2132fv-for162",
+      "qs-mapspack-01-2",
+      "srmod-v13-1",
+      "qs-mapspack-01-1",
+      "altai-map-1-7-3",
+      "qs-resource-01"
+    ],
+    "optionalSelection": [],
+    "releases": [
+      {
+        "version": "12.08",
+        "date": "2026-12-08",
+        "entries": [
+          {
+            "id": "mod-ets2-162-076",
+            "title": "Flarepack for ETS2",
+            "version": "26.0"
+          },
+          {
+            "id": "mod-ets2-162-077",
+            "title": "EU Trailer Pack Wheels",
+            "version": "3.2.1"
+          },
+          {
+            "id": "mod-ets2-162-084",
+            "title": "EU Trailer Pack Container Trailer",
+            "version": "3.2.1"
+          },
+          {
+            "id": "mod-ets2-162-085",
+            "title": "EU Trailer Pack Refrigerated Trailer",
+            "version": "3.2.1"
+          },
+          {
+            "id": "mod-ets2-162-086",
+            "title": "EU Trailer Pack Food Tank Trailer",
+            "version": "3.2.1"
+          },
+          {
+            "id": "mod-ets2-162-087",
+            "title": "EU Trailer Pack Curtain Trailer",
+            "version": "3.2.1"
+          },
+          {
+            "id": "mod-ets2-162-088",
+            "title": "EU Trailer Pack Tipper Trailer",
+            "version": "3.2.1"
+          },
+          {
+            "id": "mod-ets2-162-089",
+            "title": "KamAZ 5460/6460/65117/65201",
+            "version": "7.3"
+          },
+          {
+            "id": "mod-ets2-162-090",
+            "title": "[mTG] KamAZ Pack v3.2 ETS2",
+            "version": "3.2"
+          },
+          {
+            "id": "mod-ets2-162-091",
+            "title": "KamAZ 5490+65206 Neo ETS2",
+            "version": "2.9.1"
+          },
+          {
+            "id": "mod-ets2-162-092",
+            "title": "MAZ 6422 (1981) ETS2",
+            "version": "17.06.2026"
+          },
+          {
+            "id": "mod-ets2-162-093",
+            "title": "MAN F2000 Evo - COG Patched",
+            "version": "2.5"
+          },
+          {
+            "id": "mod-ets2-162-094",
+            "title": "scania_pgr_series_161"
+          },
+          {
+            "id": "mod-ets2-162-095",
+            "title": "RJL Scania G, R & Streamline",
+            "version": "23.6.25"
+          },
+          {
+            "id": "mod-ets2-162-096",
+            "title": "actros_mp2_159",
+            "version": "1.6.5"
+          },
+          {
+            "id": "mod-ets2-162-097",
+            "title": "actros_mp3_159",
+            "version": "1.3.5"
+          },
+          {
+            "id": "mod-ets2-162-100",
+            "title": "Ford Trucks F-MAX",
+            "version": "1.62"
+          },
+          {
+            "id": "mod-ets2-162-101",
+            "title": "Torpedo NextGen",
+            "version": "4.2"
+          },
+          {
+            "id": "mod-ets2-162-102",
+            "title": "Torpedo NextGen/SpecTransGroup Trailer",
+            "version": "4.2"
+          },
+          {
+            "id": "mod-ets2-162-109",
+            "title": "HVT - MB New Travego 15 SHD (BASE)",
+            "version": "1.0"
+          },
+          {
+            "id": "mod-ets2-162-111",
+            "title": "HVT - Neoplan Tourliner (BASE)",
+            "version": "1.0"
+          },
+          {
+            "id": "qs-map-final-fix",
+            "title": "QS Map Final Fix",
+            "version": "7.4.8"
+          },
+          {
+            "id": "eurafrica-rc-beyond",
+            "title": "Eurafrica RC Beyond",
+            "version": "4.0"
+          },
+          {
+            "id": "roex54core",
+            "title": "ROEX Premium",
+            "version": "5.4"
+          },
+          {
+            "id": "volgamap-1-5-3",
+            "title": "VolgaMap 1.5.3",
+            "version": "1.5.3"
+          },
+          {
+            "id": "sibirmap2132fv-for162",
+            "title": "SibirMap 2.13.2 FREE Version for 1.62",
+            "version": "2.13.2 FV"
+          },
+          {
+            "id": "srmod-v13-1",
+            "title": "SRmap v.13.1",
+            "version": "13.1"
+          },
+          {
+            "id": "altai-map-1-7-3",
+            "title": "Altai Map",
+            "version": "1.7.3"
+          },
+          {
+            "id": "spectransgroup-trailer",
+            "title": "SpecTransGroup/Torpedo NextGen Trailer",
+            "version": "7.0"
+          },
+          {
+            "id": "qs-final-server",
+            "title": "QS Final Server",
+            "version": "1.0"
+          },
+          {
+            "id": "qs-interior",
+            "title": "QS Interior",
+            "version": "1.0"
+          },
+          {
+            "id": "qs-environment",
+            "title": "QS Environment",
+            "version": "1.0"
+          },
+          {
+            "id": "qs-exterior",
+            "title": "QS Exterior",
+            "version": "1.0"
+          },
+          {
+            "id": "qs-resourse-interior-and-environment",
+            "title": "QS Resource Interior and Environment",
+            "version": "1.0"
+          },
+          {
+            "id": "qs-resource-traffic-and-wheels",
+            "title": "QS Resource Traffic and Wheels",
+            "version": "1.0"
+          },
+          {
+            "id": "qs-resource-01",
+            "title": "QS Resource 01",
+            "version": "1.0"
+          },
+          {
+            "id": "qs-resource-02",
+            "title": "QS Resource 02",
+            "version": "1.0"
+          },
+          {
+            "id": "mercedes-mp5",
+            "title": "Mercedes MP5 Prestige Line",
+            "version": "0.8.36-Asteria4"
+          },
+          {
+            "id": "qs-mapspack-01-1",
+            "title": "QS MapsPack 01-1",
+            "version": "1.0"
+          },
+          {
+            "id": "qs-mapspack-01-2",
+            "title": "QS MapsPack 01-2",
+            "version": "1.0"
+          },
+          {
+            "id": "qs-mapspack-02",
+            "title": "QS MapsPack 02",
+            "version": "1.0"
+          },
+          {
+            "id": "qs-mapspack-03",
+            "title": "QS MapsPack 03",
+            "version": "1.0"
+          },
+          {
+            "id": "qs-mapspack-04",
+            "title": "QS MapsPack 04",
+            "version": "1.0"
+          },
+          {
+            "id": "qs-mapspack-05",
+            "title": "QS MapsPack 05",
+            "version": "1.0"
+          },
+          {
+            "id": "qs-mapspack-06",
+            "title": "QS MapsPack 06",
+            "version": "1.0"
+          },
+          {
+            "id": "qs-mapspack-07",
+            "title": "QS MapsPack 07",
+            "version": "1.0"
+          },
+          {
+            "id": "qs-wheels-and-tires",
+            "title": "QS Wheels and Tires",
+            "version": "1.0"
+          },
+          {
+            "id": "qs-traffic",
+            "title": "QS Traffic",
+            "version": "1.0"
+          },
+          {
+            "id": "qs-soundandbetter",
+            "title": "QS SoundAndBetter",
+            "version": "1.0"
+          }
+        ]
+      }
+    ]
+  }
+}

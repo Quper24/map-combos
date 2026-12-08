@@ -41,7 +41,7 @@ for (const catalog of attachPresetFiles(
         updated: preset.updatedAt,
         page: new URL(comboPath(record), domain).href,
         dlcs,
-        mods: files.map(({ key, name, filename }) => ({ key, name, filename })),
+        mods: files.map(({ key, name, filename, sha256 }) => ({ key, name, filename, sha256 })),
       });
   }
 }

@@ -346,6 +346,8 @@
   "Импорт порядка": "Import load order",
   "Импорт в каталог": "Import into catalog",
   "Загрузить game.log.txt": "Load game.log.txt",
+  "Загрузить JSON из TruckKit Mod Scanner": "Load JSON from TruckKit Mod Scanner",
+  "Выбери mods-scan.json с порядком, версиями и SHA-256 файлов. Игра и версия берутся из открытого каталога.": "Select mods-scan.json with the load order, versions, and file SHA-256 hashes. The game and version come from the open catalog.",
   "В журнале не найдены версии загруженных модов.": "No loaded mod versions were found in the game log.",
   "Файлов с версией из журнала —": "Files with a version from the game log —",
   "Загрузи профиль из той же игры и с теми же модами.": "Load a profile from the same game with the same mods.",

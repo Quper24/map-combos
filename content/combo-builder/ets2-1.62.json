@@ -3796,19 +3796,19 @@
         "rusmap-def-v2-55-unofficial",
         "promods-eu-def-v285"
       ],
-      "link": "https://modsfire.com/hOHy2GWX8LAGefv",
+      "link": "https://modsfire.com/c2jCD87XQPF9m15",
       "image": "/img/combo-builder/abe982b7481af7afa5c4b0ae00c05682be2403ed50e82bb575c673681590d973.jpg",
       "description": "Уточняет российские номерные знаки, ограничения скорости и состав трафика. Восстанавливает шрифты дорожных знаков и белорусских номеров. Обязателен в Quper Map Combo и Mega Map Combo. В ETS2 1.62.x автоматически подключается при совместном использовании RusMap и ProMods Europe. В других сборках его можно подключить вручную, в том числе без карт и дополнительных DLC. Отключите оба Gold-фикса.",
-      "version": "7.4.6",
+      "version": "7.4.8",
       "addedAt": "2026-11-26",
-      "updatedAt": "2026-12-04",
+      "updatedAt": "2026-12-08",
       "paid": false,
       "files": [
         "QS_Map_Final_Fix"
       ],
       "requires": [],
       "dlcs": [],
-      "shareIndex": 544
+      "shareIndex": 692
     },
     {
       "id": "qs-beyond-combo-fix",
@@ -5063,8 +5063,12 @@
         "BXPscsTunisia162"
       ],
       "requires": [],
-      "disabledByMaps": ["road-into-wilderness"],
-      "disabledByMapsUnless": ["maghreb"],
+      "disabledByMaps": [
+        "road-into-wilderness"
+      ],
+      "disabledByMapsUnless": [
+        "maghreb"
+      ],
       "dlcs": [],
       "addedAt": "2026-11-26",
       "shareIndex": 319
@@ -9653,9 +9657,335 @@
       ],
       "dlcs": [],
       "shareIndex": 662
+    },
+    {
+      "id": "spectransgroup-trailer",
+      "title": "SpecTransGroup/Torpedo NextGen Trailer",
+      "type": "mod",
+      "link": "https://byjonruda.ru/torpedo-nextgen.html",
+      "version": "7.0",
+      "addedAt": "2026-12-08",
+      "paid": false,
+      "files": [
+        "SpecTransGroup Trailer"
+      ],
+      "requires": [
+        "mod-ets2-162-101"
+      ],
+      "dlcs": [],
+      "shareIndex": 670
+    },
+    {
+      "id": "qs-final-server",
+      "title": "QS Final Server",
+      "type": "server",
+      "image": "/img/combo-builder/92ee2a63a8cb8768ea705085beb622da594ee696a342358414817e936de8cb5e.webp",
+      "version": "1.0",
+      "addedAt": "2026-12-08",
+      "paid": false,
+      "files": [
+        "QS_Final_Server"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "shareIndex": 671
+    },
+    {
+      "id": "qs-interior",
+      "title": "QS Interior",
+      "type": "server",
+      "image": "/img/combo-builder/5f627b7d06e7e149881d68943fd1e6524f68bce0d03df358c0a342aadf1ad3f8.webp",
+      "version": "1.0",
+      "addedAt": "2026-12-08",
+      "paid": false,
+      "files": [
+        "QS_Interior"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "shareIndex": 672
+    },
+    {
+      "id": "qs-environment",
+      "title": "QS Environment",
+      "type": "server",
+      "image": "/img/combo-builder/a89a369effa6bef4998ce876c43c5071744ed696457d2704172f23adc5b8d1be.webp",
+      "version": "1.0",
+      "addedAt": "2026-12-08",
+      "paid": false,
+      "files": [
+        "QS_Environment"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "shareIndex": 673
+    },
+    {
+      "id": "qs-exterior",
+      "title": "QS Exterior",
+      "type": "server",
+      "image": "/img/combo-builder/f2db0e344cd1e3ce660aace53f6a89570e2b6e0b0decd0fd28bb096f9caab3ea.webp",
+      "version": "1.0",
+      "addedAt": "2026-12-08",
+      "paid": false,
+      "files": [
+        "QS_Exterior"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "shareIndex": 674
+    },
+    {
+      "id": "qs-resourse-interior-and-environment",
+      "title": "QS Resource Interior and Environment",
+      "type": "server",
+      "image": "/img/combo-builder/9d33ec3203a8bd8bd0456438b40f9453a930686d311ddaa8efb1bf5b2848f129.webp",
+      "version": "1.0",
+      "addedAt": "2026-12-08",
+      "paid": false,
+      "files": [
+        "QS_Resourse_Interior_and_Environment"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "shareIndex": 675
+    },
+    {
+      "id": "qs-resource-traffic-and-wheels",
+      "title": "QS Resource Traffic and Wheels",
+      "type": "server",
+      "image": "/img/combo-builder/9d33ec3203a8bd8bd0456438b40f9453a930686d311ddaa8efb1bf5b2848f129.webp",
+      "version": "1.0",
+      "addedAt": "2026-12-08",
+      "paid": false,
+      "files": [
+        "QS_Resource_Traffic_and_Wheels"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "shareIndex": 676
+    },
+    {
+      "id": "qs-resource-01",
+      "title": "QS Resource 01",
+      "type": "server",
+      "image": "/img/combo-builder/9d33ec3203a8bd8bd0456438b40f9453a930686d311ddaa8efb1bf5b2848f129.webp",
+      "version": "1.0",
+      "addedAt": "2026-12-08",
+      "paid": false,
+      "files": [
+        "QS_Resource_01"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "shareIndex": 677
+    },
+    {
+      "id": "qs-resource-02",
+      "title": "QS Resource 02",
+      "type": "server",
+      "image": "/img/combo-builder/9d33ec3203a8bd8bd0456438b40f9453a930686d311ddaa8efb1bf5b2848f129.webp",
+      "version": "1.0",
+      "addedAt": "2026-12-08",
+      "paid": false,
+      "files": [
+        "QS_Resource_02"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "shareIndex": 678
+    },
+    {
+      "id": "mercedes-mp5",
+      "title": "Mercedes MP5 Prestige Line",
+      "type": "mod",
+      "link": "https://modsfire.com/32z2PYJwhz5YTAx",
+      "image": "/img/combo-builder/efe3f9ef175289ffa40b934a63c74778ca24491c7e9cfe1c459787871e5cc7e2.webp",
+      "description": "Mercedes MP5 Prestige Line. Восемь расцветок салона и цифровая приборная панель. Автор сборки: Геннадий. Дополнительные аксессуары — QS.",
+      "version": "0.8.36-Asteria4",
+      "addedAt": "2026-12-08",
+      "paid": false,
+      "files": [
+        "Mercedes_MP5"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "shareIndex": 679
+    },
+    {
+      "id": "qs-mapspack-01-1",
+      "title": "QS MapsPack 01-1",
+      "type": "server",
+      "image": "/img/combo-builder/ccca2911c91b2c19d6d6edae83f675d0e332ef851735ceb399976d4a311b169b.webp",
+      "version": "1.0",
+      "addedAt": "2026-12-08",
+      "paid": false,
+      "files": [
+        "QS_MapsPack_01-1"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "shareIndex": 680
+    },
+    {
+      "id": "qs-mapspack-01-2",
+      "title": "QS MapsPack 01-2",
+      "type": "server",
+      "image": "/img/combo-builder/f33375b2d71706d630cad118fbd4d17a2020d8b766c1ceb1600d2cd8ebe71456.webp",
+      "version": "1.0",
+      "addedAt": "2026-12-08",
+      "paid": false,
+      "files": [
+        "QS_MapsPack_01-2"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "shareIndex": 681
+    },
+    {
+      "id": "qs-mapspack-02",
+      "title": "QS MapsPack 02",
+      "type": "server",
+      "image": "/img/combo-builder/980558b288483cb11e697e2b4bee2a82c861d657c085ab202b307369eb3f513d.webp",
+      "version": "1.0",
+      "addedAt": "2026-12-08",
+      "paid": false,
+      "files": [
+        "QS_MapsPack_02"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "shareIndex": 682
+    },
+    {
+      "id": "qs-mapspack-03",
+      "title": "QS MapsPack 03",
+      "type": "server",
+      "image": "/img/combo-builder/8586c14f6fcc58910f83fb766ed53cd3f4221a6b0192f0b5346ebd769f4b08aa.webp",
+      "version": "1.0",
+      "addedAt": "2026-12-08",
+      "paid": false,
+      "files": [
+        "QS_MapsPack_03"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "shareIndex": 691
+    },
+    {
+      "id": "qs-mapspack-04",
+      "title": "QS MapsPack 04",
+      "type": "server",
+      "image": "/img/combo-builder/f0cb31a335ee982d2485d82c658f338976d929bf6762e679c8a85f4b1aa76169.webp",
+      "version": "1.0",
+      "addedAt": "2026-12-08",
+      "paid": false,
+      "files": [
+        "QS_MapsPack_04"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "shareIndex": 684
+    },
+    {
+      "id": "qs-mapspack-05",
+      "title": "QS MapsPack 05",
+      "type": "server",
+      "image": "/img/combo-builder/fc68d4347e1471133cb916e24efcf9fd7d91e11d38915f2ac2da2e8b1f392c7a.webp",
+      "version": "1.0",
+      "addedAt": "2026-12-08",
+      "paid": false,
+      "files": [
+        "QS_MapsPack_05"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "shareIndex": 685
+    },
+    {
+      "id": "qs-mapspack-06",
+      "title": "QS MapsPack 06",
+      "type": "server",
+      "image": "/img/combo-builder/4e1266e26386260583e95b46ff996b292d2150287e5b14bf0418a29d7133eded.webp",
+      "version": "1.0",
+      "addedAt": "2026-12-08",
+      "paid": false,
+      "files": [
+        "QS_MapsPack_06"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "shareIndex": 686
+    },
+    {
+      "id": "qs-mapspack-07",
+      "title": "QS MapsPack 07",
+      "type": "server",
+      "image": "/img/combo-builder/befecb7eae2100713d042fa85bdf9648963c2265eb060068227179c3466835da.webp",
+      "version": "1.0",
+      "addedAt": "2026-12-08",
+      "paid": false,
+      "files": [
+        "QS_MapsPack_07"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "shareIndex": 687
+    },
+    {
+      "id": "qs-wheels-and-tires",
+      "title": "QS Wheels and Tires",
+      "type": "server",
+      "image": "/img/combo-builder/eb46f2eabeee07acfc8b6365ee90e4e325c1e3ea692bfda72a4036b76fed039f.webp",
+      "version": "1.0",
+      "addedAt": "2026-12-08",
+      "paid": false,
+      "files": [
+        "QS_Wheels_and_Tires"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "shareIndex": 688
+    },
+    {
+      "id": "qs-traffic",
+      "title": "QS Traffic",
+      "type": "server",
+      "image": "/img/combo-builder/b19dd525e05aeca1ee8cb6e92e6b95c8097c84002ddb49093055380294126f53.webp",
+      "version": "1.0",
+      "addedAt": "2026-12-08",
+      "paid": false,
+      "files": [
+        "QS_Traffic"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "shareIndex": 689
+    },
+    {
+      "id": "qs-soundandbetter",
+      "title": "QS SoundAndBetter",
+      "type": "server",
+      "image": "/img/combo-builder/eceb59de60117a5e16457156aa6a40d7f6b3e5e7d136ddece12a93ba345c889a.webp",
+      "version": "1.0",
+      "addedAt": "2026-12-08",
+      "paid": false,
+      "files": [
+        "QS_SoundAndBetter"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "shareIndex": 690
     }
   ],
   "order": [
+    {
+      "key": "QS_Resource_01",
+      "name": "QS Resource 01",
+      "filename": "QS_Resource_01.scs",
+      "sha256": "8abda2b0eb091f7f29b1f400ba68626d6781357c32f4178f97f108270089ef15",
+      "logVersion": "1.0"
+    },
     {
       "key": "PNG_PE_BASE_1",
       "name": "PNG: PE-BASE1",
@@ -9897,7 +10227,16 @@
       "name": "Altai Map",
       "logVersion": "1.7.3",
       "image": "/img/combo-builder/d802efdc64dd49c2dcd6eba8f468db556179e95e78c2935bc53054850d52a6c6.jpg",
-      "link": "https://sharemods.com/mx3nvhph35bx/Altai_Map_1.7.3.scs.html"
+      "link": "https://sharemods.com/mx3nvhph35bx/Altai_Map_1.7.3.scs.html",
+      "filename": "Altai_Map 1.7.3.scs",
+      "sha256": "d855e529fb8b814b2ee4bf68559e5918ca787e1772b7a11decfaf818d2d507d0"
+    },
+    {
+      "key": "QS_MapsPack_01-1",
+      "name": "QS MapsPack 01-1",
+      "filename": "QS_MapsPack_01-1.scs",
+      "sha256": "b0c0c3daabcd74a54a7f076e8beb8423093653f2567dd08ffd2da9b592c957f5",
+      "logVersion": "1.0"
     },
     {
       "key": "QS_Altai_Fix",
@@ -9930,7 +10269,16 @@
       "name": "SRmap v.13.1",
       "logVersion": "13.1",
       "image": "/img/combo-builder/9e25409d627d50400ebbce84e5a739a207b800e394649fd47f3e4a26de482152.jpg",
-      "link": "https://modsfire.com/6Hd64rb873NhhlF"
+      "link": "https://modsfire.com/6Hd64rb873NhhlF",
+      "filename": "SRMod_v13_1.scs",
+      "sha256": "f0c9675468672ac1555e32a51bf73da4f6b55354fd9ed306653c734cbfc04c2c"
+    },
+    {
+      "key": "QS_MapsPack_01-2",
+      "name": "QS MapsPack 01-2",
+      "filename": "QS_MapsPack_01-2.scs",
+      "sha256": "a3104f784a7326f1d16bde61a3be4571dc53ebff7935b11e5e064263c4923d0d",
+      "logVersion": "1.0"
     },
     {
       "key": "QS_SRMap_Fix",
@@ -9994,7 +10342,9 @@
       "name": "SibirMap 2.13.2 FREE Version for 1.62",
       "logVersion": "2.13.2 FV",
       "image": "/img/combo-builder/3271421087e5462b91131fcc5b66f431d34ce176b7e90e5017583b23945da3f9.jpg",
-      "link": "https://modsfire.com/PUl1L2MPAt9TC7h"
+      "link": "https://modsfire.com/PUl1L2MPAt9TC7h",
+      "filename": "sibirmap2132fv_for162.scs",
+      "sha256": "a1f92b3583452519b5ed61a472a50feea132710aa83141b96b31a7d56bada4bb"
     },
     {
       "key": "sibirmap2132sv_for162",
@@ -10006,7 +10356,16 @@
       "name": "VolgaMap 1.5.3",
       "logVersion": "1.5.3",
       "image": "/img/combo-builder/ef85363366d4adc16e87b44c92fb9bca5e24a59aec4a579c4bf458f622e95248.jpg",
-      "link": "https://sharemods.com/t6apnjzlg9fb/VolgaMap_1_5_3.scs.html"
+      "link": "https://sharemods.com/t6apnjzlg9fb/VolgaMap_1_5_3.scs.html",
+      "filename": "VolgaMap_1_5_3.scs",
+      "sha256": "84ba0656c3114d0518d208322a31a45a2a4fb4495e83d670efcd8bf1814d4cf7"
+    },
+    {
+      "key": "QS_MapsPack_02",
+      "name": "QS MapsPack 02",
+      "filename": "QS_MapsPack_02.scs",
+      "sha256": "169b9b00f840782e1d5e8ed1e497cb00e3a93e9fab947583e2bf65b388162c36",
+      "logVersion": "1.0"
     },
     {
       "key": "QS_SibirMap_Fix",
@@ -10276,32 +10635,77 @@
       "key": "ROEX54main4",
       "name": "ROEX54Main4",
       "logVersion": "5.4",
-      "image": "/img/combo-builder/c453e9a720418c8855f57b1685e1769a1104bc2a0eebb3abaa787bc297933ff8.jpg"
+      "image": "/img/combo-builder/c453e9a720418c8855f57b1685e1769a1104bc2a0eebb3abaa787bc297933ff8.jpg",
+      "filename": "ROEX54main4.scs",
+      "sha256": "3d140c2d622104f1cb651618808511d64eb13990c60be8a87d6965c8aacf0e05"
     },
     {
       "key": "ROEX54main3",
       "name": "ROEX54Main3",
       "logVersion": "5.4",
-      "image": "/img/combo-builder/1b11d0cc182ebc8dde98e52ac8f48de5c17c60535e6f00e7a464f9ca694c1ee9.jpg"
+      "image": "/img/combo-builder/1b11d0cc182ebc8dde98e52ac8f48de5c17c60535e6f00e7a464f9ca694c1ee9.jpg",
+      "filename": "ROEX54main3.scs",
+      "sha256": "7b5c03e0650e055548f2965c15ddea1d7a6140ae032b6435a30c40ce346009fa"
     },
     {
       "key": "ROEX54main2",
       "name": "ROEX54Main2",
       "logVersion": "5.4",
-      "image": "/img/combo-builder/db75e61aee57d5ac0a038879d2496f6d4eaf6b4c4a8388eb067651b881d412a4.jpg"
+      "image": "/img/combo-builder/db75e61aee57d5ac0a038879d2496f6d4eaf6b4c4a8388eb067651b881d412a4.jpg",
+      "filename": "ROEX54main2.scs",
+      "sha256": "fc7b9c7f2e1f9855c65605ed32c2a10d01b59f1a9709261a3ce3615747bfc7b3"
     },
     {
       "key": "ROEX54main1",
       "name": "ROEX54Main1",
       "logVersion": "5.4",
-      "image": "/img/combo-builder/b09c9fc3cb8f2f328c4389db8ce6f131e025eb242303dcc385777799f8dc27d0.jpg"
+      "image": "/img/combo-builder/b09c9fc3cb8f2f328c4389db8ce6f131e025eb242303dcc385777799f8dc27d0.jpg",
+      "filename": "ROEX54main1.scs",
+      "sha256": "b8146ad881a0339867e654260363413259a65af04373ed92897fee680e039383"
     },
     {
       "key": "ROEX54core",
       "name": "ROEX54Core",
       "logVersion": "5.4",
       "image": "/img/combo-builder/12805dbdb94e5ef6b81fad832bac293934538b4f49992f66c151c22f811956a8.jpg",
-      "link": "https://roextended.ro/roextended.html"
+      "link": "https://roextended.ro/roextended.html",
+      "filename": "ROEX54core.scs",
+      "sha256": "e3ce5568a50f42d070c30e5e9eb049ca8f9b4564fc46a2d8e553a9fca45f6182"
+    },
+    {
+      "key": "QS_MapsPack_03",
+      "name": "QS MapsPack 03",
+      "filename": "QS_MapsPack_03.scs",
+      "sha256": "6b764cbfab6be5eddf9837e5e0f5305f59c4e179fef5df7d7f3ef60528fe6b8c",
+      "logVersion": "1.0"
+    },
+    {
+      "key": "QS_MapsPack_04",
+      "name": "QS MapsPack 04",
+      "filename": "QS_MapsPack_04.scs",
+      "sha256": "91b87514ef8596dd5d0f335a3a33b8d389b1162f32b18d9dd833374565e21c89",
+      "logVersion": "1.0"
+    },
+    {
+      "key": "QS_MapsPack_05",
+      "name": "QS MapsPack 05",
+      "filename": "QS_MapsPack_05.scs",
+      "sha256": "1c91f004381064cd85e946d96727673833b180951af3301045cc5ac6b3f36d0c",
+      "logVersion": "1.0"
+    },
+    {
+      "key": "QS_Resource_02",
+      "name": "QS Resource 02",
+      "filename": "QS_Resource_02.scs",
+      "sha256": "f92ba128bbe169dafe64a775489d915756b814320dc3f059f4e8cf73acce28f4",
+      "logVersion": "1.0"
+    },
+    {
+      "key": "QS_MapsPack_06",
+      "name": "QS MapsPack 06",
+      "filename": "QS_MapsPack_06.scs",
+      "sha256": "27dc255d94bb082803b89768ac4401448616bf17f9d903f5b7abc4718cb02b40",
+      "logVersion": "1.0"
     },
     {
       "key": "54RXF4",
@@ -11041,7 +11445,16 @@
       "name": "Eurafrica RC Beyond",
       "logVersion": "4.0",
       "image": "/img/combo-builder/71ee6497f03aff0d0ce8c34482366a625e179632fe41bb8078e4fcf674d50d4e.jpg",
-      "link": "https://discord.gg/urVrukfVRE"
+      "link": "https://discord.gg/urVrukfVRE",
+      "filename": "_Eurafrica_RC_Beyond.scs",
+      "sha256": "535e82255125c16d3aa2f5cc6f1f920b70836c565359f5f487c08346f2a86c64"
+    },
+    {
+      "key": "QS_MapsPack_07",
+      "name": "QS MapsPack 07",
+      "filename": "QS_MapsPack_07.scs",
+      "sha256": "3db78895adff4b6d61123f1571205ba43847bd7c8d5127ae3dd22f24f7118733",
+      "logVersion": "1.0"
     },
     {
       "key": "gmc.eurafrica_maghreb.riw.beyond.rc",
@@ -11585,9 +11998,32 @@
     {
       "key": "QS_Map_Final_Fix",
       "name": "QS Map Final Fix",
-      "logVersion": "7.4.6",
+      "logVersion": "7.4.8",
       "image": "/img/combo-builder/abe982b7481af7afa5c4b0ae00c05682be2403ed50e82bb575c673681590d973.jpg",
-      "link": "https://modsfire.com/hOHy2GWX8LAGefv"
+      "link": "https://modsfire.com/hOHy2GWX8LAGefv",
+      "filename": "QS_Map_Final_Fix.scs",
+      "sha256": "b8bfef52f66ed6073ea9e519bc3c220631064c93edf1288f3de70d6bf28b2128"
+    },
+    {
+      "key": "QS_SoundAndBetter",
+      "name": "QS SoundAndBetter",
+      "filename": "QS_SoundAndBetter.scs",
+      "sha256": "d2b30e4ed7cd2497bc0b1bcf1f10ee4a283482a0326f23a35f05a31ea10fcdfb",
+      "logVersion": "1.0"
+    },
+    {
+      "key": "QS_Resource_Traffic_and_Wheels",
+      "name": "QS Resource Traffic and Wheels",
+      "filename": "QS_Resource_Traffic_and_Wheels.scs",
+      "sha256": "5764e107b839998b2868afc5769dfe1034475f63199d91484e8c1c4809b582d8",
+      "logVersion": "1.0"
+    },
+    {
+      "key": "QS_Traffic",
+      "name": "QS Traffic",
+      "filename": "QS_Traffic.scs",
+      "sha256": "2232beda6ba87d1f5ebe46c06df65541f6d01edea23dcdc0d630bd3fe7b0a043",
+      "logVersion": "1.0"
     },
     {
       "key": "Arnooks Container Pack",
@@ -12022,13 +12458,24 @@
       "key": "ETS2 Flarepack",
       "name": "Flarepack for ETS2",
       "logVersion": "26.0",
-      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-076.jpg"
+      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-076.jpg",
+      "filename": "ETS2 Flarepack.scs",
+      "sha256": "3afff48ae40cc0153815479578e01aeed81801efcbd1c57b5b9e1a02cc5dc46c"
     },
     {
       "key": "EU Trailer Pack Wheels",
       "name": "EU Trailer Pack Wheels",
       "logVersion": "3.2.1",
-      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-077.jpg"
+      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-077.jpg",
+      "filename": "EU Trailer Pack Wheels.scs",
+      "sha256": "890a15d97aea1994f9aa675df6257f7c1e40daa6e5a6bbdf8651be90d8bfc298"
+    },
+    {
+      "key": "QS_Wheels_and_Tires",
+      "name": "QS Wheels and Tires",
+      "filename": "QS_Wheels_and_Tires.scs",
+      "sha256": "678acf06b14a73648b38a7adea97594d53e41bd20ae1610f5f62358c27b27418",
+      "logVersion": "1.0"
     },
     {
       "key": "Dirt tires and rims pack",
@@ -12075,84 +12522,104 @@
       "key": "EU Trailer Pack Container Trailer",
       "name": "EU Trailer Pack Container Trailer",
       "logVersion": "3.2.1",
-      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-084.jpg"
+      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-084.jpg",
+      "filename": "EU Trailer Pack Container Trailer.scs",
+      "sha256": "8614aaf4e69ec8921878038ef800748d06ae962072ea34f20bbb136c44bf3259"
     },
     {
       "key": "EU Trailer Pack Refrigerated Trailer",
       "name": "EU Trailer Pack Refrigerated Trailer",
       "logVersion": "3.2.1",
-      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-085.jpg"
+      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-085.jpg",
+      "filename": "EU Trailer Pack Refrigerated Trailer.scs",
+      "sha256": "d6b8f34c799a3d21ede329176ed122e6164c90e241a20c83818f32cd9fc33fee"
     },
     {
       "key": "EU Trailer Pack Food Tank Trailer",
       "name": "EU Trailer Pack Food Tank Trailer",
       "logVersion": "3.2.1",
-      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-086.jpg"
+      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-086.jpg",
+      "filename": "EU Trailer Pack Food Tank Trailer.scs",
+      "sha256": "28edeacd454202615ca990d9ef4b0e28037ed0acc5239b065963db09769d7119"
     },
     {
       "key": "EU Trailer Pack Curtain Trailer",
       "name": "EU Trailer Pack Curtain Trailer",
       "logVersion": "3.2.1",
-      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-087.jpg"
+      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-087.jpg",
+      "filename": "EU Trailer Pack Curtain Trailer.scs",
+      "sha256": "8b8119883142b0cb0c020ad22994356996bd0a54398c98d2db94f0cbc2547a1f"
     },
     {
       "key": "EU Trailer Pack Tipper Trailer",
       "name": "EU Trailer Pack Tipper Trailer",
       "logVersion": "3.2.1",
-      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-088.jpg"
+      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-088.jpg",
+      "filename": "EU Trailer Pack Tipper Trailer.scs",
+      "sha256": "91649d3e9c7ca9f0c122d39df50a64922729f91d4accff96a2f6ba0dff6b3d75"
     },
     {
       "key": "KamAZ_8x1",
       "name": "KamAZ 5460/6460/65117/65201",
       "logVersion": "7.3",
-      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-089.jpg"
+      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-089.jpg",
+      "filename": "KamAZ_8x1.scs",
+      "sha256": "cfc0c202b9e213d1b8c665bcb357eb0eaa598df6fa0c22a5aa0ca37b6cbef580"
     },
     {
       "key": "KamAZ Pack v3.2 ETS2",
       "name": "[mTG] KamAZ Pack v3.2 ETS2",
       "logVersion": "3.2",
-      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-090.jpg"
+      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-090.jpg",
+      "filename": "KamAZ Pack v3.2 ETS2.scs",
+      "sha256": "435d0317be88df21142b040a99e4fa9b541df81d6861b32d01227620bed5ef25"
     },
     {
       "key": "KamAZ 5490-65206 Neo v3",
       "name": "KamAZ 5490+65206 Neo ETS2",
       "logVersion": "2.9.1",
-      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-091.jpg"
+      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-091.jpg",
+      "filename": "KamAZ 5490-65206 Neo v3.scs",
+      "sha256": "309ca51ac5d39fae87e5c450997814ebf406024b63f33a11a1511df0f91a12ba"
     },
     {
       "key": "MAZ 6422 (1981) ETS2 v1.60.x",
       "name": "MAZ 6422 (1981) ETS2",
       "logVersion": "17.06.2026",
-      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-092.jpg"
-    },
-    {
-      "key": "MAN_F2000_xbs_kiesi",
-      "name": "MAN F2000 Evo - COG Patched",
-      "logVersion": "2.5",
-      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-093.jpg"
-    },
-    {
-      "key": "scania_pgr_series_161",
-      "name": "scania_pgr_series_161",
-      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-094.jpg"
+      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-092.jpg",
+      "filename": "MAZ 6422 (1981) ETS2 v1.60.x.scs",
+      "sha256": "34630b157f57fd519f31cdc37b8bc952fbd681b9f2f416a187f7871bf82bddb9"
     },
     {
       "key": "RJL Scania G, R, R 4-series & Streamline",
       "name": "RJL Scania G, R & Streamline",
       "logVersion": "23.6.25",
-      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-095.jpg"
+      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-095.jpg",
+      "filename": "RJL Scania G, R, R 4-series & Streamline.zip",
+      "sha256": "396459d03d7a9c081c8316e0d50531be4981780f19c99f0671627ad3aaf87eaa"
+    },
+    {
+      "key": "scania_pgr_series_161",
+      "name": "scania_pgr_series_161",
+      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-094.jpg",
+      "filename": "scania_pgr_series_161.scs",
+      "sha256": "f518e359d629d7a14b0a4ac48068592a634204cffd7139cd111fec36d6eac021"
     },
     {
       "key": "actros_mp2_159",
       "name": "actros_mp2_159",
       "logVersion": "1.6.5",
-      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-096.jpg"
+      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-096.jpg",
+      "filename": "actros_mp2_159.zip",
+      "sha256": "059ea4bfc599b2e64a0aa1ef2e3255754c19e1cf83c08a4344db9fd38cb5120a"
     },
     {
       "key": "actros_mp3_159",
       "name": "actros_mp3_159",
       "logVersion": "1.3.5",
-      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-097.jpg"
+      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-097.jpg",
+      "filename": "actros_mp3_159.zip",
+      "sha256": "e25c128a4846249150ee8c9e3caf1b67c62ef1b2e6b01c1dc17498b5194e55b0"
     },
     {
       "key": "HW - Actros 2019 - 2021",
@@ -12170,19 +12637,47 @@
       "key": "Ford Trucks F-MAX v1.62",
       "name": "Ford Trucks F-MAX",
       "logVersion": "1.62",
-      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-100.jpg"
+      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-100.jpg",
+      "filename": "Ford Trucks F-MAX v1.62.scs",
+      "sha256": "87d4babc9cbea47cf22f361dd903331e9cfeaca30f0347772e937656a2a03c8a"
+    },
+    {
+      "key": "MAN_F2000_xbs_kiesi",
+      "name": "MAN F2000 Evo - COG Patched",
+      "logVersion": "2.5",
+      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-093.jpg",
+      "filename": "MAN_F2000_xbs_kiesi.scs",
+      "sha256": "b2bb35ace3ac83d04136e3e558e0c10fd9d4af07fdd112c8ff8d177f17391c32"
+    },
+    {
+      "key": "Mercedes_MP5",
+      "name": "Mercedes MP5 Prestige Line",
+      "filename": "Mercedes_MP5.scs",
+      "sha256": "eec38d328e6d94a9f44b374f3cab4167e64350aa22764aa4e1cc25a1615b4ae2",
+      "logVersion": "0.8.36-Asteria4"
     },
     {
       "key": "Torpedo NextGen",
       "name": "Torpedo NextGen",
       "logVersion": "4.2",
-      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-101.jpg"
+      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-101.jpg",
+      "filename": "Torpedo NextGen.scs",
+      "sha256": "8f3109b95b5796c77b78b896965471f580c2d305eca1d0d1e6e410effc977de0"
     },
     {
       "key": "Torpedo NextGen Trailer",
       "name": "Torpedo NextGen/SpecTransGroup Trailer",
       "logVersion": "4.2",
-      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-102.jpg"
+      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-102.jpg",
+      "filename": "Torpedo NextGen Trailer.scs",
+      "sha256": "56e15c5893deaca6d813bad7e8fd877fddbbd704fe653c1967d140082ad4d3d2"
+    },
+    {
+      "key": "SpecTransGroup Trailer",
+      "name": "SpecTransGroup/Torpedo NextGen Trailer",
+      "filename": "SpecTransGroup Trailer.scs",
+      "sha256": "85c85f9a7592d2059d27fcdb2c6178ddc09f3455203ad7f68acb66f17bb40d8b",
+      "logVersion": "7.0"
     },
     {
       "key": "HVT_Neoplan_Cityliner_BASE",
@@ -12224,25 +12719,68 @@
       "key": "HVT_MB_New_Travego_15_BASE",
       "name": "HVT - MB New Travego 15 SHD (BASE)",
       "logVersion": "1.0",
-      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-109.jpg"
+      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-109.jpg",
+      "filename": "HVT_MB_New_Travego_15_BASE.scs",
+      "sha256": "15b0b10c27a8159a99b52e1c457e62c098a84b3257d7109fafd6018b2ead09eb"
     },
     {
       "key": "HVT_MB_New_Travego_15_DEF",
       "name": "HVT - MB New Travego 15 SHD (DEF)",
       "logVersion": "1.0",
-      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-110.jpg"
+      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-110.jpg",
+      "filename": "HVT_MB_New_Travego_15_DEF.scs",
+      "sha256": "58ad4e7ec8016a4efd6fb8def9eaffb52ece49c15082c8422b78ac8698acf051"
     },
     {
       "key": "HVT_Neoplan_Tourliner_BASE",
       "name": "HVT - Neoplan Tourliner (BASE)",
       "logVersion": "1.0",
-      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-111.jpg"
+      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-111.jpg",
+      "filename": "HVT_Neoplan_Tourliner_BASE.scs",
+      "sha256": "16a4917bc6416623808f67117c7f9ceccdbcd98c86f1169d167d93df2c565b33"
     },
     {
       "key": "HVT_Neoplan_Tourliner_DEF",
       "name": "HVT - Neoplan Tourliner (DEF)",
       "logVersion": "1.0",
-      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-112.jpg"
+      "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-112.jpg",
+      "filename": "HVT_Neoplan_Tourliner_DEF.scs",
+      "sha256": "8d4c1353c38ae2dc65cad19e37ac214067b85acc65e71450d53ada7d6ee4a240"
+    },
+    {
+      "key": "QS_Resourse_Interior_and_Environment",
+      "name": "QS Resource Interior and Environment",
+      "filename": "QS_Resourse_Interior_and_Environment.scs",
+      "sha256": "8e1ce318799353446bea69001c61c0d36ca5f5c7b1d7a3c69fc31c85215597b1",
+      "logVersion": "1.0"
+    },
+    {
+      "key": "QS_Exterior",
+      "name": "QS Exterior",
+      "filename": "QS_Exterior.scs",
+      "sha256": "1006b42dd77db0b7b770680341e9b34ffc2db7ee5618d057d8d48fbb503584b8",
+      "logVersion": "1.0"
+    },
+    {
+      "key": "QS_Interior",
+      "name": "QS Interior",
+      "filename": "QS_Interior.scs",
+      "sha256": "31f756d729e106b6bbedd23e2a59920564a99252a398bba358093891ad250de7",
+      "logVersion": "1.0"
+    },
+    {
+      "key": "QS_Environment",
+      "name": "QS Environment",
+      "filename": "QS_Environment.scs",
+      "sha256": "6e7b0029122edf9f823614ae28eed491ba665abb9681fb0407e5cc5440073931",
+      "logVersion": "1.0"
+    },
+    {
+      "key": "QS_Final_Server",
+      "name": "QS Final Server",
+      "filename": "QS_Final_Server.scs",
+      "sha256": "54ed76185e0567b2b72565a70514344e3ee1015a3c62e3a224eadd162bec7efe",
+      "logVersion": "1.0"
     },
     {
       "key": "HVT_Gen3_BASE",

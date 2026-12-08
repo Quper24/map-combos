@@ -15,7 +15,6 @@ import {
   isSelectable,
   mergeModOrders,
   moveMod,
-  readGameLogVersions,
   parseModOrder,
   reconcilePresetSelections,
   replaceEntryFiles,
@@ -217,23 +216,26 @@ export default function ComboEditor() {
     resetEditorForms();
   }
   async function loadOrder(file) {
-    setPending(null);
+    const { schema, order } = JSON.parse(await file.text());
+    if (
+      schema !== 1 ||
+      !Array.isArray(order) ||
+      !order.length ||
+      order.some(
+        (row) =>
+          !row ||
+          typeof row.key !== 'string' ||
+          typeof row.name !== 'string' ||
+          (row.sha256 !== null &&
+            (typeof row.sha256 !== 'string' || !/^[a-f0-9]{64}$/.test(row.sha256))),
+      ) ||
+      new Set(order.map(({ key }) => key)).size !== order.length
+    ) {
+      throw new Error('Invalid mod scan JSON');
+    }
     setUpdateVersions(false);
-    const isProfile = file.name.toLowerCase().endsWith('.sii');
-    if (isProfile && (!file.size || file.size > MAX_PROFILE_SIZE))
-      throw new Error('Выбери непустой profile.sii размером до 300 КБ.');
-    const source = isProfile ? await processProfile(await file.arrayBuffer()) : await file.text();
-    const files = parseModOrder(source);
-    if (!files.length) throw new Error('The template contains no files');
-    setPending(files);
-  }
-  async function loadGameLog(file) {
-    setLogVersions(null);
-    setUpdateVersions(false);
-    const versions = await readGameLogVersions(file);
-    if (![...versions.values()].some(Boolean))
-      throw new Error('В журнале не найдены версии загруженных модов.');
-    setLogVersions(versions);
+    setLogVersions(new Map(order.map(({ key, logVersion }) => [key, logVersion])));
+    setPending(order.map(({ key, name, filename, sha256 }) => ({ key, name, filename, sha256 })));
     setNotice('');
   }
   async function readInput(event, handler, maxSize = 5 * 1024 * 1024) {
@@ -265,9 +267,23 @@ export default function ComboEditor() {
   }
   function applyImport(preferImported) {
     const { order } = mergeModOrders(catalog.order, pending || [], preferImported);
+    const scanned = new Map(
+      (pending || []).filter((file) => Object.hasOwn(file, 'sha256')).map((file) => [file.key, file]),
+    );
     const nextOrder = order.map((file) => {
       const logVersion = logVersions?.get(file.key);
-      return logVersion ? { ...file, logVersion } : file;
+      const scan = scanned.get(file.key);
+      if (!scan) {
+        if (!logVersion) return file;
+        const sha256 = file.logVersion && file.logVersion !== logVersion ? undefined : file.sha256;
+        return { ...file, logVersion, sha256 };
+      }
+      return {
+        ...file,
+        filename: scan.filename || file.filename,
+        sha256: scan.sha256 ?? undefined,
+        logVersion: logVersion || file.logVersion,
+      };
     });
     const entries = updateVersions
       ? catalog.entries.map((entry) => {
@@ -440,23 +456,16 @@ export default function ComboEditor() {
           </p>
           <p>
             {t(
-              'Выбери profile.sii или TXT с active_mods. Игра берётся из открытого каталога. Редактор покажет порядок перед импортом.',
+              'Выбери mods-scan.json с порядком, версиями и SHA-256 файлов. Игра и версия берутся из открытого каталога.',
             )}
           </p>
           <div className={s.toolbar}>
             <Field
-              label="Загрузить шаблон"
+              label="Загрузить JSON из TruckKit Mod Scanner"
               type="file"
-              accept=".txt,.sii"
+              accept=".json"
               disabled={busy}
               onChange={(event) => readInput(event, ([file]) => loadOrder(file))}
-            />
-            <Field
-              label="Загрузить game.log.txt"
-              type="file"
-              accept=".txt,.log"
-              disabled={busy}
-              onChange={(event) => readInput(event, ([file]) => loadGameLog(file), Infinity)}
             />
           </div>
           {(pending || logVersions) && (
