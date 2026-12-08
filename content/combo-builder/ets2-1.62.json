@@ -9663,6 +9663,7 @@
       "title": "SpecTransGroup/Torpedo NextGen Trailer",
       "type": "mod",
       "link": "https://byjonruda.ru/torpedo-nextgen.html",
+      "image": "/img/combo-builder/2a33043e8678556e29e81b93787befae54b1edc798238b07586bf5e9c8e2f7e9.webp",
       "version": "7.0",
       "addedAt": "2026-12-08",
       "paid": false,
@@ -9673,7 +9674,7 @@
         "mod-ets2-162-101"
       ],
       "dlcs": [],
-      "shareIndex": 670
+      "shareIndex": 693
     },
     {
       "id": "qs-final-server",
