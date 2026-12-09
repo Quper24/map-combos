@@ -28,9 +28,9 @@ for (const catalog of attachPresetFiles(
   validateCatalog(catalog);
   for (const preset of catalog.presets) {
     const record = presetCombo(catalog, preset);
-    const { files, dlcs } = resolveCombo(catalog, preset.selection, {
-      server: preset.tags?.includes('server'),
-    });
+    const server = preset.tags?.includes('server');
+    const optionalIds = new Set(preset.optionalSelection);
+    const { files, dlcs } = resolveCombo(catalog, preset.selection, { server });
     if (files.length)
       combos.push({
         id: record.id,
@@ -41,7 +41,13 @@ for (const catalog of attachPresetFiles(
         updated: preset.updatedAt,
         page: new URL(comboPath(record), domain).href,
         dlcs,
-        mods: files.map(({ key, name, filename, sha256 }) => ({ key, name, filename, sha256 })),
+        mods: files.map(({ key, name, filename, sha256, link, entry }) => ({
+          key,
+          name,
+          filename,
+          sha256,
+          link: !server || optionalIds.has(entry.id) ? link || entry.link : undefined,
+        })),
       });
   }
 }
