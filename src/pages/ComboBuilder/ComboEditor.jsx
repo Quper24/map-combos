@@ -11,6 +11,7 @@ import {
   entryTypeLabels,
   entriesByLoadOrder,
   ensureShareIndexes,
+  fileDownloadLink,
   isFixOrConnector,
   isSelectable,
   mergeModOrders,
@@ -724,12 +725,12 @@ function readFileFields(form, key, prefix = '') {
     key,
     name: form.get(`${prefix}name`),
     filename: valueOf(form, `${prefix}filename`),
-    link: valueOf(form, `${prefix}link`),
+    ...(form.has(`${prefix}link`) && { link: valueOf(form, `${prefix}link`) }),
     image: valueOf(form, `${prefix}image`),
   };
 }
 
-function FileFields({ file, prefix = '' }) {
+function FileFields({ file, prefix = '', showLink = true }) {
   return (
     <>
       <Field
@@ -743,7 +744,9 @@ function FileFields({ file, prefix = '' }) {
         name={`${prefix}filename`}
         defaultValue={file?.filename}
       />
-      <Field label="Ссылка на файл" type="url" name={`${prefix}link`} defaultValue={file?.link} />
+      {showLink && (
+        <Field label="Ссылка на файл" type="url" name={`${prefix}link`} defaultValue={file?.link} />
+      )}
       <EditorImageField
         name={`${prefix}image`}
         initialPath={file?.image}
@@ -761,7 +764,7 @@ function OrderEditor({ catalog, commit }) {
   const dragging = useRef(null);
   const { order } = catalog;
   const owners = new Map(
-    catalog.entries.flatMap((entry) => entry.files.map((key) => [key, entry.title])),
+    catalog.entries.flatMap((entry) => entry.files.map((key) => [key, entry])),
   );
   const rows = [...order].reverse();
   const file = order.find(({ key }) => key === fileKey);
@@ -791,7 +794,7 @@ function OrderEditor({ catalog, commit }) {
           <dt>{t('Ссылка на файл')}</dt>
           <dd>
             {t(
-              'Необязательная отдельная ссылка. По умолчанию файл использует общую ссылку карты или мода.',
+              'Для модификаций с несколькими файлами можно указать отдельные ссылки. Если поле пустое, используется общая ссылка.',
             )}
           </dd>
           <dt>{t('Загрузить картинку файла')}</dt>
@@ -859,7 +862,7 @@ function OrderEditor({ catalog, commit }) {
               >
                 {index + 1}. {item.name}
               </button>
-              <small>{owners.get(item.key) || t('Без привязки')}</small>
+              <small>{owners.get(item.key)?.title || t('Без привязки')}</small>
             </li>
           ))}
         </ol>
@@ -919,7 +922,7 @@ function OrderEditor({ catalog, commit }) {
             readOnly={Boolean(file)}
             required
           />
-          <FileFields file={file} />
+          <FileFields file={file} showLink={owners.get(fileKey)?.files.length !== 1} />
           <div className={s.actions}>
             <button className="button">{t('Сохранить файл')}</button>
             {file && !owners.has(file.key) && (
@@ -976,7 +979,9 @@ function EntryFiles({ order, selected }) {
               <h3>{t('Картинки и настройки отдельных файлов')}</h3>
               <p>
                 {t(
-                  'Картинка каждого файла попадёт в свою строку PNG. Чтобы использовать одну общую ссылку, оставь ссылки на файлы пустыми.',
+                  checked.size === 1
+                    ? 'Картинка файла попадёт в свою строку PNG. Ссылка берётся из поля «Общая ссылка на скачивание».'
+                    : 'Картинка каждого файла попадёт в свою строку PNG. Чтобы использовать одну общую ссылку, оставь ссылки на файлы пустыми.',
                 )}
               </p>
             </>
@@ -992,7 +997,7 @@ function EntryFiles({ order, selected }) {
                   disabled={!checked.has(file.key)}
                 >
                   <legend>{file.name}</legend>
-                  <FileFields file={file} prefix={filePrefix(file.key)} />
+                  <FileFields file={file} prefix={filePrefix(file.key)} showLink={checked.size > 1} />
                 </fieldset>
               ))}
           </div>
@@ -1168,6 +1173,14 @@ function EntryEditor({ catalog, commit, request, unassigned, onError }) {
   const owned = new Set(
     catalog.entries.filter((item) => item.id !== id).flatMap((item) => item.files),
   );
+  const selectedFiles = [...new Set([...(entry?.files || []), ...seedFiles])];
+  const initialLink =
+    selectedFiles.length === 1
+      ? fileDownloadLink({
+          link: byKey.get(selectedFiles[0])?.link,
+          entry: { link: entry?.link, files: selectedFiles },
+        })
+      : entry?.link;
   return (
     <section className={s.panel}>
       <h2 id="combo-entry-editor" tabIndex={-1}>
@@ -1232,6 +1245,15 @@ function EntryEditor({ catalog, commit, request, unassigned, onError }) {
             onError(error.message);
             return;
           }
+          let link = valueOf(form, 'link');
+          if (fileChanges.files.length === 1) {
+            const [onlyFile] = fileChanges.files;
+            if (!link && !initialLink)
+              link = fileChanges.order.find(({ key }) => key === onlyFile)?.link;
+            fileChanges.order = fileChanges.order.map((file) =>
+              file.key === onlyFile ? { ...file, link: undefined } : file,
+            );
+          }
           const addedAt = valueOf(form, 'addedAt') || (!entry ? catalogDate() : undefined);
           const modVersion = valueOf(form, 'modVersion');
           const reviewed = event.nativeEvent.submitter?.value === 'reviewed';
@@ -1259,7 +1281,7 @@ function EntryEditor({ catalog, commit, request, unassigned, onError }) {
               activateWithAll.length || activateWithAny.length
                 ? { all: activateWithAll, any: activateWithAny }
                 : undefined,
-            link: valueOf(form, 'link'),
+            link,
             image: valueOf(form, 'image'),
             description: valueOf(form, 'description'),
             version: modVersion,
@@ -1315,7 +1337,7 @@ function EntryEditor({ catalog, commit, request, unassigned, onError }) {
           label="Общая ссылка на скачивание"
           name="link"
           type="url"
-          defaultValue={entry?.link}
+          defaultValue={initialLink}
         />
         <Field
           label="Версия мода"
@@ -1374,7 +1396,7 @@ function EntryEditor({ catalog, commit, request, unassigned, onError }) {
           </label>
         )}
         <EntryFiles
-          selected={[...(entry?.files || []), ...seedFiles]}
+          selected={selectedFiles}
           order={[...catalog.order].reverse().filter(({ key }) => !owned.has(key))}
         />
         {entry?.files.length > 0 && unassigned.length > 0 && (

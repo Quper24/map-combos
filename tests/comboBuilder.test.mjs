@@ -7,6 +7,7 @@ import {
   catalogWithoutDlc,
   catalogDate,
   entryBadge,
+  fileDownloadLink,
   isSelectable,
   mergeModOrders,
   moveMod,
@@ -223,6 +224,20 @@ test('an active map disables its optional fix and fixes that depend on it', () =
     resolveCombo(catalog, ['baja']).files.map(({ key }) => key),
     ['reforma', 'baja'],
   );
+});
+
+test('download links prefer the shared link for a single file and individual links for multiple files', () => {
+  const sharedLink = 'https://example.test/mod';
+  const individualLink = 'https://example.test/file';
+  const single = { link: sharedLink, files: ['part1'] };
+  const multipart = { ...single, files: ['part1', 'part2'] };
+  assert.equal(fileDownloadLink({ link: individualLink, entry: single }), sharedLink);
+  assert.equal(
+    fileDownloadLink({ link: individualLink, entry: { ...single, link: undefined } }),
+    individualLink,
+  );
+  assert.equal(fileDownloadLink({ link: individualLink, entry: multipart }), individualLink);
+  assert.equal(fileDownloadLink({ entry: multipart }), sharedLink);
 });
 
 test('a multipart mod uses distinct load-order images and shares one entry and download link', () => {

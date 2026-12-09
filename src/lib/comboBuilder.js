@@ -17,6 +17,8 @@ export const isSelectable = (entry) =>
   (entry.type === 'map' || entry.type === 'mod' || (entry.type === 'fix' && entry.manualSelection));
 export const isAutoWithAllMaps = (entry, active) =>
   Boolean(entry.autoWithAllMaps?.length && entry.autoWithAllMaps.every((id) => active.has(id)));
+export const fileDownloadLink = ({ link, entry }) =>
+  entry.files.length === 1 ? entry.link || link : link || entry.link;
 const matchesActivation = (rule, active) =>
   rule && rule.all.every((id) => active.has(id)) && rule.any.some((id) => active.has(id));
 

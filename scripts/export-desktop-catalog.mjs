@@ -10,7 +10,7 @@ const load = (path) => readFile(join(root, path), 'utf8');
 const json = async (path) => JSON.parse(await load(path));
 const list = async (path) =>
   (await readdir(join(root, path))).filter((name) => name.endsWith('.json'));
-const { resolveCombo, parseModOrder, validateCatalog } = await import(
+const { fileDownloadLink, resolveCombo, parseModOrder, validateCatalog } = await import(
   pathToFileURL(join(root, 'src/lib/comboBuilder.js'))
 );
 const { attachPresetFiles, presetCombo, comboPath } = await import(
@@ -46,7 +46,7 @@ for (const catalog of attachPresetFiles(
           name,
           filename,
           sha256,
-          link: !server || optionalIds.has(entry.id) ? link || entry.link : undefined,
+          link: !server || optionalIds.has(entry.id) ? fileDownloadLink({ link, entry }) : undefined,
         })),
       });
   }

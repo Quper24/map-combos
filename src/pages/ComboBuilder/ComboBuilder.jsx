@@ -12,6 +12,7 @@ import {
   entryBadge,
   entryTypeLabels,
   entriesByLoadOrder,
+  fileDownloadLink,
   isAutoWithAllMaps,
   isSelectable,
   removeFromCombo,
@@ -507,7 +508,7 @@ export function OrderList({
       {loadOrder.map((file, index) => {
         const because = !manual.has(file.entry.id) && reasons.get(file.entry.id);
         const image = fileImage(file);
-        const link = file.link || file.entry.link;
+        const link = fileDownloadLink(file);
         const linkVisible = typeof showLinks === 'function' ? showLinks(file.entry) : showLinks;
         const removal =
           topFile.get(file.entry.id) === file.key ? removals?.get(file.entry.id) : undefined;
