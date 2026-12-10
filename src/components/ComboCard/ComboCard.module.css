@@ -1,6 +1,5 @@
 .card {
   position: relative;
-  overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 8px;
   background: var(--surface);
@@ -16,6 +15,7 @@
 .imageLink {
   display: block;
   overflow: hidden;
+  border-radius: 7px 7px 0 0;
   aspect-ratio: 16/9;
   background: var(--surface-raised);
 }

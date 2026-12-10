@@ -4,6 +4,7 @@ import { Link, NavLink, Outlet, useLocation } from 'react-router-dom';
 import site from '../../content/site.json';
 import Icon from '../components/ui/Icon';
 import ExternalLink from '../components/ui/ExternalLink';
+import WinterSnow from '../components/WinterSnow/WinterSnow';
 import s from './Layout.module.css';
 const navigation = [
   ['/', 'Главная'],
@@ -38,6 +39,7 @@ export default function Layout() {
   }, [open]);
   return (
     <>
+      {pathname !== '/combos/builder/editor' && <WinterSnow />}
       <a className="skip-link" href="#main">
         {t('К содержимому')}
       </a>

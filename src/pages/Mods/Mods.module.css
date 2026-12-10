@@ -33,7 +33,6 @@
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: 8px;
-  overflow: hidden;
   transition: border-color 0.2s;
 }
 .modCard:hover {
@@ -43,6 +42,7 @@
   display: block;
   aspect-ratio: 16/9;
   overflow: hidden;
+  border-radius: 7px 0 0 7px;
   align-self: center;
 }
 .cover img {
@@ -191,6 +191,9 @@
 @media (max-width: 600px) {
   .modCard {
     grid-template-columns: 1fr;
+  }
+  .cover {
+    border-radius: 7px 7px 0 0;
   }
   .modBody {
     padding: 24px;

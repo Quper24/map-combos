@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
 import { mods } from '../../lib/mods';
 import { GAME_NAMES } from '../../lib/content';
 import Icon from '../../components/ui/Icon';
+import winter from '../../components/WinterSnow/WinterSnow.module.css';
 import s from './Mods.module.css';
 export default function Mods() {
   const { t } = useTranslation();
@@ -77,7 +78,7 @@ export default function Mods() {
       </p>
       <div className={s.list}>
         {result.map((mod, index) => (
-          <article key={mod.id} className={s.modCard}>
+          <article key={mod.id} className={`${s.modCard} ${winter.cap}`}>
             <Link to={`/mods/${mod.id}`} className={s.cover} tabIndex={-1} aria-hidden="true">
               <img
                 src={mod.cover}

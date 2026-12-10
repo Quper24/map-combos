@@ -1,0 +1,84 @@
+.snow {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.flake,
+.crystal {
+  position: absolute;
+  top: -18px;
+  left: var(--x);
+  opacity: var(--alpha);
+  animation: fall var(--duration) var(--delay) linear infinite;
+}
+
+.flake {
+  width: var(--size);
+  height: var(--size);
+  border-radius: 50%;
+  background: #e4f2fb;
+}
+
+.crystal {
+  color: #e4f2fb;
+  font: var(--size) / 1 system-ui, sans-serif;
+}
+
+@keyframes fall {
+  from {
+    transform: translate3d(0, 0, 0) rotate(0);
+  }
+  50% {
+    transform: translate3d(var(--drift), 52vh, 0) rotate(32deg);
+  }
+  to {
+    transform: translate3d(calc(var(--drift) * 0.45), calc(100vh + 36px), 0) rotate(70deg);
+  }
+}
+
+.cap {
+  position: relative;
+}
+
+.cap::before,
+.cap::after {
+  position: absolute;
+  z-index: 1;
+  top: -12px;
+  width: 108px;
+  height: 24px;
+  content: '';
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 30% 26%, #fff 5%, transparent 60%),
+    linear-gradient(#f6fbff 23%, #e5f1f8 56%, #bdd3e2 87%, #90adbf);
+  clip-path: path(
+    'M 0 15 C 1 11 5 10 8 8 C 13 3 19 1 27 3 C 36 4 39 1 47 2 C 55 2 58 7 65 7 C 74 7 80 5 87 8 C 93 9 95 11 102 11 C 109 11 109 14 103 15 C 93 17 85 13 77 16 C 69 19 69 22 62 22 C 55 21 55 17 48 17 C 42 17 39 20 34 19 C 27 18 26 15 20 17 C 13 20 9 20 7 17 C 4 18 0 18 0 15 Z'
+  );
+}
+
+.cap::before {
+  left: 3px;
+}
+
+.cap::after {
+  right: -2px;
+  transform: scale(-0.65, 0.8);
+  transform-origin: 50% 12px;
+  translate: 19px 0;
+}
+
+@media (max-width: 640px) {
+  .snow > :nth-child(n + 17) {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .snow {
+    display: none;
+  }
+}
