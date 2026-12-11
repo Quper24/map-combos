@@ -22,6 +22,7 @@ import {
 } from '../../lib/comboBuilder';
 import {
   comboBuilderPath,
+  readCompactSelection,
   readSharedSelection,
   restoreSharedSelection,
 } from '../../lib/comboShare';
@@ -29,6 +30,12 @@ import { catalogKey } from '../../lib/presetCombos';
 import { download, fileImage, orderImage, previewSize } from './downloads';
 import ShareCombo from './ShareCombo';
 import s from './ComboBuilder.module.css';
+
+let compactLink;
+function compactSelection(code) {
+  if (compactLink?.code !== code) compactLink = { code, result: readCompactSelection(code) };
+  return compactLink.result;
+}
 
 export default function ComboBuilder() {
   const { t } = useTranslation();
@@ -54,7 +61,10 @@ export default function ComboBuilder() {
           file: presetFile,
         }))
     : [];
-  const shared = readSharedSelection(hash, requestedRelease ? release : undefined);
+  const compactCode = new URLSearchParams(hash.slice(1)).get('s3');
+  const shared = compactCode !== null
+    ? use(compactSelection(compactCode))
+    : readSharedSelection(hash, requestedRelease ? release : undefined);
   const initial =
     shared && requestedRelease
       ? restoreSharedSelection(playable, shared)

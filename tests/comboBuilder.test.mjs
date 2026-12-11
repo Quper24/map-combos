@@ -574,7 +574,57 @@ test('a shared selection keeps its release and recalculates dependencies, even w
   assert.equal(readSharedSelection('#map-order'), null);
   const longSelection = Array.from({ length: 200 }, (_, index) => `map-entry-number-${index}`);
   const large = new URL(comboSharePath(release, longSelection), 'https://example.org');
+  assert.ok(large.hash.startsWith('#s2='));
   assert.deepEqual(readSharedSelection(large.hash), longSelection);
+  const updated = {
+    ...release,
+    entries: longSelection.slice(1).reverse().map((id, shareIndex) => ({
+      id, shareIndex, type: 'mod', title: 'Updated', version: '2', link: 'https://example.org/mod',
+    })),
+  };
+  assert.deepEqual(restoreSharedSelection(updated, readSharedSelection(large.hash, updated)), {
+    selection: longSelection.slice(1),
+    missing: 1,
+  });
+});
+
+test('a retired mod ID cannot be assigned to an entry again', () => {
+  const retiredIds = [catalog.entries[0].id];
+  assert.throws(() => validateCatalog({ ...catalog, retiredIds }, true), /reused retired mod ID/);
+});
+
+test('stable share survives catalog edits and keeps legacy links readable', () => {
+  for (const game of ['ets2', 'ats']) {
+    const release = {
+      ...catalog,
+      game,
+      entries: catalog.entries.map((entry, shareIndex) => ({ ...entry, shareIndex })),
+    };
+    const selected = ['sibir-fv', 'kazakhstan'];
+    const withoutCoaches = game === 'ets2';
+    const url = new URL(comboSharePath(release, selected, { withoutCoaches }), 'https://example.org');
+    assert.equal(url.searchParams.get('release'), game + '-1.62');
+    assert.equal(url.searchParams.has('withoutCoaches'), withoutCoaches);
+    const changed = {
+      ...release,
+      entries: release.entries.slice().reverse().map((entry) => ({
+        ...entry,
+        shareIndex: entry.shareIndex + 700,
+        title: 'Updated ' + entry.title,
+        version: '2.0',
+        link: 'https://example.org/download',
+      })),
+      order: release.order.slice().reverse(),
+    };
+    const ids = readSharedSelection(url.hash, changed);
+    assert.deepEqual(restoreSharedSelection(changed, ids), { selection: selected, missing: 0 });
+    assert.deepEqual(restoreSharedSelection({
+      ...changed, entries: changed.entries.filter(({ id }) => id !== selected[0]),
+    }, ids), { selection: [selected[1]], missing: 1 });
+    assert.deepEqual(readSharedSelection('#s1=AA', release), [release.entries[0].id]);
+    assert.deepEqual(readSharedSelection('#mods=sibir-fv,kazakhstan', release), selected);
+    assert.deepEqual(readSharedSelection('#s2=AAAA'), ['invalid-share-code']);
+  }
 });
 
 test('common mods and fixes are hidden from selection and activate with any map in the template order', () => {

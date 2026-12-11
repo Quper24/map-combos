@@ -1454,7 +1454,11 @@ function EntryEditor({ catalog, commit, request, unassigned, onError }) {
               className="button button-secondary"
               onClick={() => {
                 if (
-                  commit({ ...catalog, entries: catalog.entries.filter((item) => item.id !== id) })
+                  commit({
+                    ...catalog,
+                    entries: catalog.entries.filter((item) => item.id !== id),
+                    retiredIds: [...(catalog.retiredIds || []), id],
+                  })
                 )
                   setId('');
               }}

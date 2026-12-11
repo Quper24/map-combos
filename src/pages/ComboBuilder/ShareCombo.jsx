@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { useTranslation } from '../../i18n/Language';
-import { comboSharePath } from '../../lib/comboShare';
+import { comboSharePath, compactSharePath } from '../../lib/comboShare';
 import s from './ComboBuilder.module.css';
 
 export default function ShareCombo({ catalog, selection, shortPath, withoutCoaches }) {
@@ -10,7 +10,8 @@ export default function ShareCombo({ catalog, selection, shortPath, withoutCoach
   const current = shared?.path === path ? shared : null;
 
   async function share() {
-    const url = new URL(path, window.location.origin);
+    const sharePath = shortPath || await compactSharePath(catalog, selection, { withoutCoaches });
+    const url = new URL(sharePath, window.location.origin);
     const local = !shortPath && ['localhost', '127.0.0.1', '[::1]'].includes(url.hostname);
     const snapshot = { path, url: url.href, local, copied: false };
     setShared(snapshot);

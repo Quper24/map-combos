@@ -21,19 +21,57 @@ const decodeBase64Url = (value) => {
   }
 };
 
-function encodeIndexes(indexes) {
+const maxShareBytes = 65535;
+const stableId = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+
+// s2 encodes ASCII IDs separated by commas. A zero byte introduces a
+// backreference: two bytes of distance (big endian), then one byte of length.
+function encodeIds(source) {
   const bytes = [];
-  let previous = 0;
-  for (const index of indexes) {
-    let delta = index - previous;
-    previous = index;
-    while (delta >= 0x80) {
-      bytes.push((delta & 0x7f) | 0x80);
-      delta >>>= 7;
+  const previous = new Map();
+  for (let index = 0; index < source.length; ) {
+    const token = source.slice(index, index + 4);
+    const start = previous.get(token);
+    let length = 0;
+    if (start !== undefined && token.length === 4) {
+      while (length < 255 && index + length < source.length &&
+        source[start + length] === source[index + length]) length++;
     }
-    bytes.push(delta);
+    if (length > 4) {
+      const distance = index - start;
+      bytes.push(0, distance >> 8, distance & 255, length);
+    } else {
+      length = 1;
+      bytes.push(source.charCodeAt(index));
+    }
+    for (let end = index + length; index < end; index++) {
+      previous.set(source.slice(index, index + 4), index);
+    }
   }
   return encodeBase64Url(bytes);
+}
+
+function decodeIds(code) {
+  if (code.length > Math.ceil(maxShareBytes * 4 / 3)) return null;
+  const bytes = decodeBase64Url(code);
+  if (!bytes) return null;
+  let source = '';
+  for (let index = 0; index < bytes.length; index++) {
+    const byte = bytes[index];
+    if (byte) {
+      source += String.fromCharCode(byte);
+    } else {
+      if (index + 3 >= bytes.length) return null;
+      const distance = (bytes[++index] << 8) | bytes[++index];
+      const length = bytes[++index];
+      if (!distance || distance > source.length || length < 5 ||
+        source.length + length > maxShareBytes) return null;
+      for (let count = 0; count < length; count++) source += source[source.length - distance];
+    }
+    if (source.length > maxShareBytes) return null;
+  }
+  const ids = source ? source.split(',') : [];
+  return ids.every((id) => stableId.test(id)) ? [...new Set(ids)] : null;
 }
 
 function decodeIndexes(value) {
@@ -61,17 +99,20 @@ function decodeIndexes(value) {
 export function comboSharePath(catalog, selection, { withoutCoaches = false } = {}) {
   const query = new URLSearchParams({ release: catalogKey(catalog) });
   if (withoutCoaches) query.set('withoutCoaches', '1');
-  const entries = new Map(catalog.entries.map(({ id, shareIndex }) => [id, shareIndex]));
-  const indexes = [...new Set(selection.map((id) => entries.get(id)))].sort((a, b) => a - b);
-  if (indexes.some((index) => !Number.isSafeInteger(index) || index < 0)) {
-    const mods = selection.map(encodeURIComponent).join(',');
-    return `${comboBuilderPath}?${query}#mods=${mods}`;
-  }
-  return `${comboBuilderPath}?${query}#s1=${encodeIndexes(indexes)}`;
+  const ids = [...new Set(selection)];
+  const mods = ids.map(encodeURIComponent).join(',');
+  const compressed =
+    mods.length <= maxShareBytes && ids.every((id) => stableId.test(id)) ? encodeIds(mods) : null;
+  const hash = compressed !== null && compressed.length + 3 < mods.length + 5
+    ? `s2=${compressed}`
+    : `mods=${mods}`;
+  return `${comboBuilderPath}?${query}#${hash}`;
 }
 
 export function readSharedSelection(hash, catalog) {
   const params = new URLSearchParams(hash.slice(1));
+  const stable = params.get('s2');
+  if (stable !== null) return decodeIds(stable) ?? ['invalid-share-code'];
   const code = params.get('s1');
   if (code !== null) {
     const indexes = decodeIndexes(code);
@@ -84,6 +125,50 @@ export function readSharedSelection(hash, catalog) {
   }
   const mods = params.get('mods');
   return mods === null ? null : [...new Set(mods.split(',').filter(Boolean))];
+}
+
+export async function compactSharePath(catalog, selection, options) {
+  const fallback = comboSharePath(catalog, selection, options);
+  const ids = [...new Set(selection)];
+  const source = ids.join(',');
+  if (source.length < 128 || source.length > maxShareBytes || !ids.every((id) => stableId.test(id)))
+    return fallback;
+  try {
+    const stream = new Blob([ids.sort().join(',')]).stream()
+      .pipeThrough(new CompressionStream('deflate-raw'));
+    const code = encodeBase64Url(new Uint8Array(await new Response(stream).arrayBuffer()));
+    const path = fallback.split('#')[0] + '#s3=' + code;
+    return path.length < fallback.length ? path : fallback;
+  } catch {
+    return fallback;
+  }
+}
+
+export async function readCompactSelection(code) {
+  const invalid = ['invalid-share-code'];
+  if (!code || code.length > Math.ceil(maxShareBytes * 4 / 3)) return invalid;
+  const bytes = decodeBase64Url(code);
+  if (!bytes) return invalid;
+  try {
+    const reader = new Blob([bytes]).stream()
+      .pipeThrough(new DecompressionStream('deflate-raw')).getReader();
+    let source = '';
+    const decoder = new TextDecoder('utf-8', { fatal: true });
+    for (;;) {
+      const { value, done } = await reader.read();
+      if (done) break;
+      source += decoder.decode(value, { stream: true });
+      if (source.length > maxShareBytes) {
+        await reader.cancel();
+        return invalid;
+      }
+    }
+    source += decoder.decode();
+    const ids = source.split(',');
+    return ids.every((id) => stableId.test(id)) ? [...new Set(ids)] : invalid;
+  } catch {
+    return invalid;
+  }
 }
 
 export function restoreSharedSelection(catalog, ids) {

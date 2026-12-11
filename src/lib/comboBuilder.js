@@ -601,6 +601,12 @@ export function validateCatalog(catalog, draft = false, { linkPresets = catalog?
   );
   const keys = new Set(order.map(({ key }) => key));
   const byId = new Map(entries.map((entry) => [entry.id, entry]));
+  check(
+    uniqueList(catalog.retiredIds ?? [], (id) =>
+      typeof id === 'string' && idPattern.test(id) && !byId.has(id),
+    ),
+    'Invalid or reused retired mod ID',
+  );
   const orderByKey = new Map(order.map((file) => [file.key, file]));
   const serverRequiredIds = new Set();
   const independentlyLinkedIds = new Set();
