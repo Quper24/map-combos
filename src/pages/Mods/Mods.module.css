@@ -145,24 +145,118 @@
   columns: 280px 3;
   column-gap: 20px;
 }
-.screenshots > a {
+.screenshots > .thumbnail {
   display: inline-block;
-  width: 100%;
   margin-block-end: 20px;
   vertical-align: top;
   break-inside: avoid;
+}
+.thumbnail {
+  padding: 0;
+  width: 100%;
+  align-self: start;
+  cursor: zoom-in;
+  background: var(--surface);
   border: 1px solid var(--line);
   border-radius: 8px;
   overflow: hidden;
 }
-.screenshots > a:hover,
-.screenshots > a:focus-visible {
+.thumbnail:hover,
+.thumbnail:focus-visible {
   border-color: var(--green);
 }
-.screenshots img {
+.thumbnail img {
   display: block;
   width: 100%;
   height: auto;
+}
+html:has(.viewer[open]) {
+  overflow: hidden;
+}
+.viewer {
+  width: 100%;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  padding: 12px;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+}
+.viewer::backdrop {
+  background: rgb(5 8 6 / 94%);
+}
+.viewer[open] {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr) 48px;
+  grid-template-rows: minmax(0, 1fr) auto;
+  place-items: center;
+  gap: 12px;
+}
+.viewer button {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border: 1px solid var(--green-line);
+  border-radius: 50%;
+  color: var(--green);
+  background: var(--surface-raised);
+}
+.viewer button:hover,
+.viewer button:focus-visible {
+  color: var(--ink);
+  background: var(--green);
+}
+.viewer img {
+  grid-area: 1 / 2;
+  max-width: 100%;
+  max-height: 100%;
+  min-height: 0;
+  object-fit: contain;
+  touch-action: pan-y pinch-zoom;
+}
+.close {
+  grid-area: 1 / 3;
+  align-self: start;
+}
+.prev {
+  grid-area: 1 / 1;
+}
+.prev svg {
+  transform: rotate(180deg);
+}
+.next {
+  grid-area: 1 / 3;
+}
+.caption {
+  grid-area: 2 / 2;
+  text-align: center;
+  font-size: var(--type-small);
+  line-height: 1.4;
+}
+.caption strong {
+  color: var(--green);
+  margin-right: 12px;
+  white-space: nowrap;
+}
+@media (max-width: 700px) and (orientation: portrait) {
+  .viewer[open] {
+    grid-template-rows: 46px minmax(0, 1fr) auto;
+    gap: 8px;
+  }
+  .viewer img {
+    grid-area: 2 / 1 / 3 / -1;
+  }
+  .prev,
+  .next,
+  .caption {
+    grid-row: 3;
+  }
+  .caption strong {
+    display: block;
+    margin: 0 0 4px;
+  }
 }
 @media (max-width: 850px) {
   .filters {

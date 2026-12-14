@@ -5,6 +5,7 @@ import { GAME_NAMES, videos, youtubeVideoId } from '../../lib/content';
 import Video from '../../components/Video/Video';
 import VideoCard from '../../components/VideoCard/VideoCard';
 import ExternalLink from '../../components/ui/ExternalLink';
+import ScreenshotGallery from './ScreenshotGallery';
 import s from './Mods.module.css';
 export default function Mod() {
   const { t } = useTranslation();
@@ -169,17 +170,7 @@ export default function Mod() {
       {mod.images.length > 0 && (
         <section className="section">
           <h2>{t('Скриншоты')}</h2>
-          <div className={mod.id === 'cargo-control' ? s.screenshots : 'card-grid'}>
-            {mod.images.map((image, index) => (
-              <a href={image.src || image} key={index} target="_blank" rel="noopener noreferrer">
-                <img
-                  src={image.src || image}
-                  alt={t(image.alt || `${mod.title} — скриншот ${index + 1}`)}
-                  loading="lazy"
-                />
-              </a>
-            ))}
-          </div>
+          <ScreenshotGallery key={mod.id} mod={mod} />
         </section>
       )}
       {related.length > 0 && (
