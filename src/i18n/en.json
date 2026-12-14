@@ -1938,5 +1938,13 @@
   "В карточках появились переведённые типы прицепов и требования к навыкам. Лимит дальних перевозок учитывает моды экономики. Предупреждение не блокирует создание заказа, а фильтр по навыку включается по желанию.": "Cards show localized trailer types and skill requirements. Long Distance limits account for economy mods. Warnings do not block job creation, and skill filtering is optional.",
   "Автобусы ETS2. Время отправления можно задать вручную, по умолчанию рейс отправляется в 10:00. Список остановок разделён на части.": "ETS2 coaches now have a custom departure time, defaulting to 10:00. The stop list is split into sections.",
   "Обновлены боковое меню, формы, подсказки и переводы на 18 языках. Стартовую вкладку можно выбрать в настройках. По умолчанию открываются «Рынки». В меню появилось уведомление со ссылкой на новую версию.": "Updated sidebar, forms, hints and translations in 18 languages. Choose a starting tab in Settings. Markets opens by default. Update notifications link to the new release.",
-  "Исправлено открытие меню после загрузки сохранения. После закрытия окна новые запросы не отправляются. Улучшена обработка ошибок сервиса, при недоступности домена плагин подключается по IP.": "Fixed menu access after loading a save. Closing the window stops new requests. Improved service error handling and added an IP fallback when the domain is unavailable."
+  "Исправлено открытие меню после загрузки сохранения. После закрытия окна новые запросы не отправляются. Улучшена обработка ошибок сервиса, при недоступности домена плагин подключается по IP.": "Fixed menu access after loading a save. Closing the window stops new requests. Improved service error handling and added an IP fallback when the domain is unavailable.",
+  "Создание заказа с фильтром по расстоянию и выбором груза": "Creating a job with a distance filter and cargo selection",
+  "Получение заказа по коду и выбор рынка": "Receiving a job by code and choosing a market",
+  "Перемещение на точку сбора до открытия заказа ВТК": "Travelling to the meeting point before a VTC job opens",
+  "Список рейсов конвоя ВТК и время доступа к заказам": "VTC convoy trips and job access times",
+  "Настройка расписания конвоя и точки сбора": "Setting the convoy schedule and meeting point",
+  "Библиотека сохранённых конвоев и рейсов логиста": "Dispatcher’s library of saved convoys and trips",
+  "Выбор остановок и времени отправления автобуса в ETS2": "Choosing coach stops and departure time in ETS2",
+  "Обновление заказов и грузов для собственного прицепа": "Refreshing jobs and cargo offers for your own trailer"
 }
