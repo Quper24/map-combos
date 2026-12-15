@@ -20,6 +20,21 @@ export function dateValue(value) {
   const timestamp = Date.parse(`${year}-${month}-${day}T00:00:00`);
   return Number.isNaN(timestamp) ? 0 : timestamp;
 }
+const december15ReleasePriority = new Map([
+  ['mega-map-combo@0.3.0', 0],
+  ['quper-map-combo-ets2@0.8', 1],
+]);
+
+function comboReleasePriority({ date, presetId, version }) {
+  return date === '15.12.2026'
+    ? (december15ReleasePriority.get(`${presetId}@${version}`) ?? 2)
+    : 2;
+}
+
+export function compareCombosByDate(a, b) {
+  return dateValue(b.date) - dateValue(a.date) || comboReleasePriority(a) - comboReleasePriority(b);
+}
+
 export function comboVideos(combo) {
   return videos.filter((video) => video.relatedComboIds.includes(combo.id));
 }

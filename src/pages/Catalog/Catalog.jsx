@@ -12,7 +12,7 @@ import ComboCard from '../../components/ComboCard/ComboCard';
 import useFavorites from '../../components/hooks/useFavorites';
 import Icon from '../../components/ui/Icon';
 import { tagUtils } from '../../utils/tags';
-import { dateValue } from '../../lib/content';
+import { compareCombosByDate } from '../../lib/content';
 import { isCatalogCombo } from '../../lib/presetCombos';
 import s from './Catalog.module.css';
 const compareVersions = (a, b) => b.localeCompare(a, undefined, { numeric: true });
@@ -83,7 +83,7 @@ export default function Catalog() {
       (!onlyFavorites || favorites.includes(combo.id)),
   );
   if (sort === 'date') {
-    result.sort((a, b) => dateValue(b.date) - dateValue(a.date) || a.title.localeCompare(b.title));
+    result.sort((a, b) => compareCombosByDate(a, b) || a.title.localeCompare(b.title));
   }
   const filtered = query || tags.length || onlyFavorites;
   function reset() {

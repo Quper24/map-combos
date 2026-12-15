@@ -8,7 +8,7 @@ import ComboCard from '../../components/ComboCard/ComboCard';
 import VideoCard from '../../components/VideoCard/VideoCard';
 import Icon from '../../components/ui/Icon';
 import ExternalLink from '../../components/ui/ExternalLink';
-import { assetUrl, dateValue, videos } from '../../lib/content';
+import { assetUrl, compareCombosByDate, videos } from '../../lib/content';
 import { comboPath, isCatalogCombo } from '../../lib/presetCombos';
 import winter from '../../components/WinterSnow/WinterSnow.module.css';
 import s from './Home.module.css';
@@ -48,9 +48,7 @@ export default function Home() {
   const [featured] = useState(
     () => currentCombos[Math.floor(Math.random() * currentCombos.length)],
   );
-  const latest = [...currentCombos]
-    .sort((a, b) => dateValue(b.date) - dateValue(a.date))
-    .slice(0, 3);
+  const latest = [...currentCombos].sort(compareCombosByDate).slice(0, 3);
   return (
     <div className="container">
       <section className={s.hero}>
