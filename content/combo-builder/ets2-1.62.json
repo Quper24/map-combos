@@ -4972,17 +4972,22 @@
       "id": "cnx-pm-eu-v284-rm-v259-roex-v53",
       "title": "ProMods RusMap Roextended Connector (ProMods priority version)",
       "type": "connector",
-      "description": "Соединяет ProMods, RusMap и ROEX. На участках пересечения приоритет у ProMods.",
-      "version": "1.61.1",
       "link": "https://drive.google.com/file/d/1D2acJ9KPkfoQwSJvF3x40aHR9nDvlxig/view?usp=drive_link",
       "image": "/img/combo-builder/ad77b2126c46d6c432648e15a23c022f204054ead6d921b355ce6cd2f1c3ebd9.jpg",
+      "description": "Соединяет ProMods, RusMap и ROEX. На участках пересечения приоритет у ProMods.",
+      "version": "1.61.1",
+      "addedAt": "2026-11-26",
+      "paid": false,
       "files": [
         "cnx-pm-eu-v284-rm-v259-roex-v53"
       ],
       "requires": [
-        "promods-eu-def-v285",
         "rusmap-def-v2-55-unofficial",
-        "promods-me-defmap-v285"
+        "promods-eu-def-v285"
+      ],
+      "requiresAny": [
+        "roex-54-free",
+        "roex54core"
       ],
       "dlcs": [
         "Going East!",
@@ -4996,12 +5001,7 @@
         "Greece",
         "Nordic Horizons"
       ],
-      "addedAt": "2026-11-26",
-      "shareIndex": 305,
-      "requiresAny": [
-        "roex54core",
-        "roex-54-free"
-      ]
+      "shareIndex": 826
     },
     {
       "id": "qs-promods-rusmap-coaches-tourist-fix",

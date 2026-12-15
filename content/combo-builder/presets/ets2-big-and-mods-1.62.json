@@ -6497,7 +6497,7 @@
           {
             "id": "mod-ets2-162-075",
             "title": "Real country AI spawns ADD-ON - v21.8.15",
-            "version": "21.8.15"
+            "version": "21.8.15A"
           },
           {
             "id": "mod-ets2-162-076",
@@ -7518,11 +7518,6 @@
             "version": "0.13"
           },
           {
-            "id": "promods-me-defmap-v285",
-            "title": "ProMods Middle-East Add-on",
-            "version": "2.85"
-          },
-          {
             "id": "qs-abkhazia-fix",
             "title": "QS Abkhazia Fix",
             "version": "1.0"
@@ -7807,11 +7802,6 @@
             "version": "2.04.15."
           },
           {
-            "id": "gmc-red-sea-map-beyond-pmme-rc-beyond-pm-rc-fix",
-            "title": "Red Sea Map + Beyond - PMME RC + Beyond - PM RC & Fix Unof",
-            "version": "1.62-Unof"
-          },
-          {
             "id": "qs-chernozemye-fix",
             "title": "QS Chernozemye Fix",
             "version": "1.1"
@@ -7970,6 +7960,21 @@
             "id": "qs-chukotka-legacy-areas-fix",
             "title": "QS Chukotka Legacy Areas Fix",
             "version": "1.1"
+          },
+          {
+            "id": "gmc-beyond-promods-rc-fix",
+            "title": "Beyond - ProMods RC & Fix unof",
+            "version": "1.61-1.0.0"
+          },
+          {
+            "id": "qs-promods-fld-combo-fix-no-middle-east",
+            "title": "QS ProMods FLD Combo Fix · без Middle East",
+            "version": "1.8"
+          },
+          {
+            "id": "qs-beyond-promods-rc-fix",
+            "title": "QS Beyond + ProMods RC Fix",
+            "version": "1.0"
           },
           {
             "id": "qs-altai-amurmap-model-fix",
@@ -8244,11 +8249,6 @@
             "id": "v8-logo-for-scania-ng-improved-dashboard",
             "title": "V8 logo for Scania NG Improved Dashboard",
             "version": "2.1"
-          },
-          {
-            "id": "qs-rtc-horizon-traffic-fix",
-            "title": "RTC + Horizon Traffic Fix",
-            "version": "1.0"
           }
         ]
       }
