@@ -227,6 +227,8 @@ export default function ComboEditor() {
           !row ||
           typeof row.key !== 'string' ||
           typeof row.name !== 'string' ||
+          (row.sizeBytes !== undefined &&
+            (!Number.isSafeInteger(row.sizeBytes) || row.sizeBytes < 0)) ||
           (row.sha256 !== null &&
             (typeof row.sha256 !== 'string' || !/^[a-f0-9]{64}$/.test(row.sha256))),
       ) ||
@@ -236,7 +238,15 @@ export default function ComboEditor() {
     }
     setUpdateVersions(false);
     setLogVersions(new Map(order.map(({ key, logVersion }) => [key, logVersion])));
-    setPending(order.map(({ key, name, filename, sha256 }) => ({ key, name, filename, sha256 })));
+    setPending(
+      order.map(({ key, name, filename, sha256, sizeBytes }) => ({
+        key,
+        name,
+        filename,
+        sha256,
+        sizeBytes,
+      })),
+    );
     setNotice('');
   }
   async function readInput(event, handler, maxSize = 5 * 1024 * 1024) {
@@ -283,6 +293,7 @@ export default function ComboEditor() {
         ...file,
         filename: scan.filename || file.filename,
         sha256: scan.sha256 ?? undefined,
+        sizeBytes: scan.sizeBytes ?? (scan.sha256 && scan.sha256 === file.sha256 ? file.sizeBytes : undefined),
         logVersion: logVersion || file.logVersion,
       };
     });

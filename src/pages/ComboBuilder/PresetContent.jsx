@@ -25,6 +25,7 @@ import {
   combinedPresetPairs,
   isCatalogCombo,
   presetCombo,
+  showsModPlacementGuide,
 } from '../../lib/presetCombos';
 import { diffPresetEntries } from '../../lib/presetReleases';
 import {
@@ -322,11 +323,7 @@ export default function PresetContent({ catalog: fullCatalog, preset, share = tr
             byId={byId}
             showLinks={server ? (entry) => optionalIds.has(entry.id) : true}
             compact
-            modPlacementGuide={
-              (catalog.version === '1.62' || Boolean(preset.modPlacementBefore)) &&
-              !server &&
-              defaultSelection.some((id) => byId.get(id)?.type === 'map')
-            }
+            modPlacementGuide={showsModPlacementGuide(catalog.version, preset, byId)}
             modPlacementBefore={preset.modPlacementBefore}
             removals={removals}
             onRemove={setSelection}

@@ -26,7 +26,7 @@ import {
   readSharedSelection,
   restoreSharedSelection,
 } from '../../lib/comboShare';
-import { catalogKey } from '../../lib/presetCombos';
+import { catalogKey, showsModPlacementGuide } from '../../lib/presetCombos';
 import { download, fileImage, orderImage, previewSize } from './downloads';
 import ShareCombo from './ShareCombo';
 import s from './ComboBuilder.module.css';
@@ -345,11 +345,7 @@ export function Builder({
               <OrderList
                 result={result}
                 byId={byId}
-                modPlacementGuide={
-                  (catalog.version === '1.62' || Boolean(preset?.modPlacementBefore)) &&
-                  !preset?.tags?.includes('server') &&
-                  preset?.selection.some((id) => byId.get(id)?.type === 'map')
-                }
+                modPlacementGuide={showsModPlacementGuide(catalog.version, preset, byId)}
                 modPlacementBefore={preset?.modPlacementBefore}
               />
               {!result.conflicts.length && (

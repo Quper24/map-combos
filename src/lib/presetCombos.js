@@ -4,6 +4,16 @@ export const catalogKey = ({ game, version }) => `${game}-${version}`;
 
 export const isCatalogCombo = (combo) => combo.hiddenFromCatalog !== true;
 
+export function showsModPlacementGuide(version, preset, entriesById) {
+  if (!preset || preset.tags?.includes('server') || preset.composition) return false;
+  // Older stand-alone and combined mod packs can also contain entries typed as maps.
+  if (preset.id.endsWith('-and-mods') || preset.id === 'best-mods-combo-ets2-1-62') return false;
+  return (
+    (version === '1.62' || Boolean(preset.modPlacementBefore)) &&
+    preset.selection.some((id) => entriesById.get(id)?.type === 'map')
+  );
+}
+
 const presetName = (catalog, preset) => `${catalog.game}-${preset.fileSlug || preset.id}`;
 
 export function presetFileName(catalog, preset) {

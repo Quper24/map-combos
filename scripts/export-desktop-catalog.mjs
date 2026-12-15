@@ -41,11 +41,12 @@ for (const catalog of attachPresetFiles(
         updated: preset.updatedAt,
         page: new URL(comboPath(record), domain).href,
         dlcs,
-        mods: files.map(({ key, name, filename, sha256, link, entry }) => ({
+        mods: files.map(({ key, name, filename, sha256, sizeBytes, link, entry }) => ({
           key,
           name,
           filename,
           sha256,
+          sizeBytes,
           link: !server || optionalIds.has(entry.id) ? fileDownloadLink({ link, entry }) : undefined,
         })),
       });

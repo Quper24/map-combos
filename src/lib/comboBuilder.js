@@ -628,6 +628,11 @@ export function validateCatalog(catalog, draft = false, { linkPresets = catalog?
   const familyVariants = new Set();
   for (const file of order) {
     check(
+      file.sizeBytes === undefined ||
+        (Number.isSafeInteger(file.sizeBytes) && file.sizeBytes >= 0),
+      `Invalid file size: ${file.key}`,
+    );
+    check(
       file.sha256 === undefined ||
         (typeof file.sha256 === 'string' && /^[a-f0-9]{64}$/.test(file.sha256)),
       `Invalid SHA-256: ${file.key}`,
