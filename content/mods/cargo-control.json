@@ -3,7 +3,7 @@
   "order": 0,
   "type": "plugin",
   "title": "Cargo Control",
-  "version": "2.5.9",
+  "version": "2.5.12",
   "gameVersions": ["1.61", "1.62"],
   "games": ["ets2", "ats"],
   "summary": "Убирает фризы на больших сборках при езде с собственным прицепом. Создавай заказы в ETS2 и ATS и делись ими с друзьями по коду.",
@@ -82,18 +82,28 @@
   "links": [
     {
       "platform": "modsfire",
-      "label": "Скачать 2.5.9 · ModsFire",
-      "url": "https://modsfire.com/4Sg8YoRuPinfAfM"
+      "label": "Скачать 2.5.12 · ModsFire",
+      "url": "https://modsfire.com/lcLW4fYCI5sQ1fg"
     },
     {
       "platform": "github",
       "label": "GitHub Releases",
-      "url": "https://github.com/Quper24/cargo-fix-plugin-ets2/releases/tag/v2.5.9"
+      "url": "https://github.com/Quper24/cargo-fix-plugin-ets2/releases/tag/v2.5.12"
     }
   ],
   "videoIds": ["cargo-control-ets2-ats-review"],
   "overviewVideoId": "cargo-control-ets2-ats-review",
   "changelog": [
+    {
+      "version": "2.5.12",
+      "title": "Совместимость с ETS2 1.62.4.2 и улучшения конвоев",
+      "changes": [
+        "Раздел «Автобусы» снова работает в ETS2 1.62.4.2. Расписание использует новый формат времени отправления.",
+        "Текущим заказом агентства можно поделиться по коду. Получатель может добавить тот же маршрут и груз на рынок грузоперевозок или на биржу грузов с совместимым прицепом.",
+        "Рейсы в расписании конвоя можно переставлять стрелками. Новый рейс начинается после предыдущего, а перестановка сохраняет время начала конвоя и длительность каждого рейса.",
+        "Добавлена поддержка логотипов ВТК размером 256 × 256. Чёткое изображение появится после обновления API."
+      ]
+    },
     {
       "version": "2.5.9",
       "title": "Обмен заказами, конвои ВТК и подбор маршрута",
