@@ -1184,9 +1184,7 @@
       "files": [
         "Real Tyres Mod"
       ],
-      "requires": [
-        "mod-ets2-162-240"
-      ],
+      "requires": [],
       "dlcs": [],
       "shareIndex": 248
     },
@@ -17532,6 +17530,13 @@
     }
   ],
   "conflicts": [
+    {
+      "entries": [
+        "real-companies-gas-stations",
+        "mod-ets2-162-209"
+      ],
+      "reason": "Выбери один мод на реальные компании."
+    },
     {
       "entries": [
         "qs-map-final-fix",
