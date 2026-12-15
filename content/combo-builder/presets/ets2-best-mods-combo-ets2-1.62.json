@@ -179,7 +179,6 @@
       "mod-ets2-162-079",
       "mod-ets2-162-078",
       "mod-ets2-162-076",
-      "qs-rtc-horizon-traffic-fix",
       "mod-ets2-162-075",
       "aston-martin-cognizant-aramco",
       "oracle-red-bull-rb18-2022",
@@ -7198,21 +7197,6 @@
             "version": "1.0"
           },
           {
-            "id": "rtc-v-3-1",
-            "title": "Road to Caucasus Version 3.1",
-            "version": "3.1"
-          },
-          {
-            "id": "qs-srmap-fix",
-            "title": "QS SRMap Fix",
-            "version": "1.11"
-          },
-          {
-            "id": "srmod-v13-1",
-            "title": "SRmap v.13.1",
-            "version": "13.1"
-          },
-          {
             "id": "real-coaches-companies-hd-plus-custom-parts",
             "title": "Real Coaches Companies HD Plus Custom Parts",
             "version": "1.1"
@@ -7311,11 +7295,6 @@
             "id": "freight-market-addon-mb-aerodynamic-trailer",
             "title": "MB AeroDynamic Trailer (Freight Market Addon)",
             "version": "1.2"
-          },
-          {
-            "id": "qs-rtc-bdf-traffic-fix",
-            "title": "QS RTC BDF Traffic Fix",
-            "version": "1.0"
           },
           {
             "id": "qs-real-train-formations-ets2-1-62",
@@ -7445,11 +7424,6 @@
             "id": "v8-logo-for-scania-ng-improved-dashboard",
             "title": "V8 logo for Scania NG Improved Dashboard",
             "version": "2.1"
-          },
-          {
-            "id": "qs-rtc-horizon-traffic-fix",
-            "title": "RTC + Horizon Traffic Fix",
-            "version": "1.0"
           }
         ]
       }

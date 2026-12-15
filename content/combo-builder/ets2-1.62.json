@@ -11901,7 +11901,7 @@
     {
       "id": "qs-rtc-horizon-traffic-fix",
       "title": "RTC + Horizon Traffic Fix",
-      "type": "map",
+      "type": "fix",
       "link": "https://modsfire.com/f9uQznP5Mw2l2Yo",
       "image": "/img/combo-builder/0e9c7112cfa90a3f5c00a59c50c2c4a5411b7cefcd8347aba874582d8f713c94.webp",
       "version": "1.0",

@@ -8249,6 +8249,11 @@
             "id": "v8-logo-for-scania-ng-improved-dashboard",
             "title": "V8 logo for Scania NG Improved Dashboard",
             "version": "2.1"
+          },
+          {
+            "id": "qs-rtc-horizon-traffic-fix",
+            "title": "RTC + Horizon Traffic Fix",
+            "version": "1.0"
           }
         ]
       }
