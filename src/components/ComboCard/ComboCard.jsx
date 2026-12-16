@@ -7,6 +7,7 @@ import useFavorites from '../hooks/useFavorites';
 import Icon from '../ui/Icon';
 import ExternalLink from '../ui/ExternalLink';
 import winter from '../WinterSnow/WinterSnow.module.css';
+import Icicles from '../WinterSnow/Icicles';
 import s from './ComboCard.module.css';
 export default function ComboCard({ heading = 'h3', combo }) {
   const Heading = heading;
@@ -16,7 +17,7 @@ export default function ComboCard({ heading = 'h3', combo }) {
   const path = comboPath(combo);
   return (
     <article className={`${s.card} ${winter.cap}`}>
-      <span aria-hidden="true" className={winter.icicles} />
+      <Icicles id={combo.id} />
       <Link to={path} className={s.imageLink} tabIndex={-1} aria-hidden="true">
         <img
           src={assetUrl(combo.preview || combo.image)}

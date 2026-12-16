@@ -4,13 +4,14 @@ import { GAME_NAMES, VIDEO_CATEGORIES, videoGames, formatVideoDate } from '../..
 import ExternalLink from '../ui/ExternalLink';
 import Icon from '../ui/Icon';
 import winter from '../WinterSnow/WinterSnow.module.css';
+import Icicles from '../WinterSnow/Icicles';
 import s from './VideoCard.module.css';
 export default function VideoCard({ heading = 'h3', video, showRelations = false }) {
   const Heading = heading;
   const { t, language } = useTranslation();
   return (
     <article className={`${s.card} ${winter.cap}`}>
-      <span aria-hidden="true" className={winter.icicles} />
+      <Icicles id={video.id} />
       <div className={s.preview}>
         <img src={video.thumbnail} alt={''} loading="lazy" width="480" height="270" />
         <span className={s.play}>

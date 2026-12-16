@@ -77,34 +77,25 @@
 .icicles {
   position: absolute;
   top: calc(100% - 12px);
-  right: 12%;
+  left: clamp(52px, var(--position), 100% - 52px);
+  translate: -50% 0;
   width: 84px;
   height: 66px;
   z-index: 1;
-  background: url('./icicles.svg') center / contain no-repeat;
+  background: url('./icicles.svg') center / 100% 500% no-repeat;
   pointer-events: none;
   filter: drop-shadow(0 2px 2px #071a324d);
   transform-origin: center 12px;
-  transform: scale(0.94, 0.72);
-}
-
-.cap:nth-child(3n + 2) > .icicles {
-  right: 52%;
-  transform: scale(-0.82, 0.59);
-}
-
-.cap:nth-child(3n) > .icicles {
-  right: 22%;
   transform: scale(1, 0.78);
 }
 
-.cap > .icicles.largeIce {
-  right: 15%;
+.largeIce {
+  left: clamp(68px, var(--position), 100% - 68px);
   transform: scale(1.35);
 }
 
 @media (max-width: 640px) {
-  .cap > .icicles.largeIce {
+  .largeIce {
     transform: scale(1);
   }
 

@@ -11,6 +11,7 @@ import ExternalLink from '../../components/ui/ExternalLink';
 import { assetUrl, compareCombosByDate, videos } from '../../lib/content';
 import { comboPath, isCatalogCombo } from '../../lib/presetCombos';
 import winter from '../../components/WinterSnow/WinterSnow.module.css';
+import Icicles from '../../components/WinterSnow/Icicles';
 import s from './Home.module.css';
 const directions = [
   {
@@ -88,7 +89,7 @@ export default function Home() {
         </div>
         {featured ? (
           <Link to={comboPath(featured)} className={`${s.featured} ${winter.cap}`}>
-            <span aria-hidden="true" className={`${winter.icicles} ${winter.largeIce}`} />
+            <Icicles id="featured" large />
             <div className={s.featuredImage}>
               <img
                 src={assetUrl(featured.preview)}
@@ -116,7 +117,7 @@ export default function Home() {
       <section className={s.directions} aria-label={t('Разделы проекта')}>
         {directions.map((item) => (
           <Link className={`${s.direction} ${winter.cap}`} key={item.to} to={item.to}>
-            <span aria-hidden="true" className={winter.icicles} />
+            <Icicles id={item.to} />
             <div className={s.directionTop}>
               <Icon name={item.icon} size={25} />
               <span>{item.number}</span>
@@ -151,7 +152,7 @@ export default function Home() {
       </section>
       {boosty && (
         <section className={`${s.boostyBanner} ${winter.cap}`} aria-label={t('Сборки на Boosty')}>
-          <span aria-hidden="true" className={winter.icicles} />
+          <Icicles id="boosty" />
           <div>
             <span className="eyebrow">{t('Поддержи проект — открой больше')}</span>
             <h2>{t('Сборки одним архивом — на Boosty')}</h2>
@@ -170,7 +171,7 @@ export default function Home() {
         className={`${s.launcherBanner} ${winter.cap}`}
         aria-labelledby="dq-launcher-heading"
       >
-        <span aria-hidden="true" className={winter.icicles} />
+        <Icicles id="launcher" />
         <div>
           <h2 id="dq-launcher-heading">{dqLauncher.title}</h2>
           <p>{t(dqLauncher.summary)}</p>
@@ -181,7 +182,7 @@ export default function Home() {
         </Link>
       </section>
       <section className={`${s.vtcBanner} ${winter.cap}`}>
-        <span aria-hidden="true" className={winter.icicles} />
+        <Icicles id="vtc" />
         <div className={s.vtcIdentity}>
           <img
             src="/img/logo-280.jpg"

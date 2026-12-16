@@ -5,6 +5,7 @@ import { mods } from '../../lib/mods';
 import { GAME_NAMES } from '../../lib/content';
 import Icon from '../../components/ui/Icon';
 import winter from '../../components/WinterSnow/WinterSnow.module.css';
+import Icicles from '../../components/WinterSnow/Icicles';
 import s from './Mods.module.css';
 export default function Mods() {
   const { t } = useTranslation();
@@ -79,7 +80,7 @@ export default function Mods() {
       <div className={s.list}>
         {result.map((mod, index) => (
           <article key={mod.id} className={`${s.modCard} ${winter.cap}`}>
-            <span aria-hidden="true" className={winter.icicles} />
+            <Icicles id={mod.id} />
             <Link to={`/mods/${mod.id}`} className={s.cover} tabIndex={-1} aria-hidden="true">
               <img
                 src={mod.cover}
