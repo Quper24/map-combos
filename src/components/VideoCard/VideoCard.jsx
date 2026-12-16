@@ -10,6 +10,7 @@ export default function VideoCard({ heading = 'h3', video, showRelations = false
   const { t, language } = useTranslation();
   return (
     <article className={`${s.card} ${winter.cap}`}>
+      <span aria-hidden="true" className={winter.icicles} />
       <div className={s.preview}>
         <img src={video.thumbnail} alt={''} loading="lazy" width="480" height="270" />
         <span className={s.play}>

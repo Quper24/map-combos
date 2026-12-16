@@ -43,6 +43,7 @@
 
 .cap {
   position: relative;
+  margin-bottom: 32px;
 }
 
 .cap::before,
@@ -50,14 +51,10 @@
   position: absolute;
   z-index: 1;
   top: -12px;
-  content: '';
-  pointer-events: none;
-}
-
-.cap::before {
-  left: -2px;
   width: 108px;
   height: 24px;
+  content: '';
+  pointer-events: none;
   background:
     radial-gradient(ellipse at 30% 26%, #fff 5%, transparent 60%),
     linear-gradient(#f6fbff 23%, #e5f1f8 56%, #bdd3e2 87%, #90adbf);
@@ -66,36 +63,53 @@
   );
 }
 
+.cap::before {
+  left: -2px;
+}
+
 .cap::after {
   right: -2px;
+  transform: scale(-0.65, 0.8);
+  transform-origin: 50% 12px;
+  translate: 19px 0;
+}
+
+.icicles {
+  position: absolute;
+  top: calc(100% - 12px);
+  right: 12%;
   width: 84px;
   height: 66px;
-  background: url('./icicles.svg') center top / 100% 100% no-repeat;
-  transform-origin: right 12px;
-  transform: scale(0.78, 0.52);
+  z-index: 1;
+  background: url('./icicles.svg') center / contain no-repeat;
+  pointer-events: none;
   filter: drop-shadow(0 2px 2px #071a324d);
+  transform-origin: center 12px;
+  transform: scale(0.94, 0.72);
 }
 
-.cap.largeIce::after {
-  transform: scale(1.25);
+.cap:nth-child(3n + 2) > .icicles {
+  right: 52%;
+  transform: scale(-0.82, 0.59);
 }
 
-.cap.withFavorite::after {
-  right: 48px;
-  transform: scale(0.9, 0.74);
+.cap:nth-child(3n) > .icicles {
+  right: 22%;
+  transform: scale(1, 0.78);
 }
 
-.cap:nth-child(3n + 2):not(.withFavorite, .largeIce)::after {
-  transform: scale(0.92, 0.61);
+.cap > .icicles.largeIce {
+  right: 15%;
+  transform: scale(1.35);
 }
 
 @media (max-width: 640px) {
-  .snow > :nth-child(n + 33) {
-    display: none;
+  .cap > .icicles.largeIce {
+    transform: scale(1);
   }
 
-  .cap.largeIce::after {
-    transform: scale(0.94);
+  .snow > :nth-child(n + 33) {
+    display: none;
   }
 }
 

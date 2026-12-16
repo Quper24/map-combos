@@ -79,6 +79,7 @@ export default function Mods() {
       <div className={s.list}>
         {result.map((mod, index) => (
           <article key={mod.id} className={`${s.modCard} ${winter.cap}`}>
+            <span aria-hidden="true" className={winter.icicles} />
             <Link to={`/mods/${mod.id}`} className={s.cover} tabIndex={-1} aria-hidden="true">
               <img
                 src={mod.cover}

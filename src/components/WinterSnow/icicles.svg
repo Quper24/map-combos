@@ -23,7 +23,7 @@
   <use href="#ice" transform="translate(50 12)"/>
   <use href="#ice" transform="translate(63 11) scale(.66 .48)"/>
   <use href="#ice" transform="translate(73 12) scale(.48 .3)"/>
-  <path fill="url(#frost)" d="M0 12Q8 12 13 9C20 5 24 8 30 7S39 2 49 4C57 5 61 0 71 2Q82 3 84 12Q84 16 80 16Q76 22 73 17C68 12 65 21 62 19Q58 17 57 23C55 16 51 21 48 17Q45 21 41 18Q38 15 34 18C29 21 28 15 25 19Q22 15 18 17C11 15 4 16 0 12Z"/>
-  <path fill="none" stroke="#fff" stroke-linecap="round" stroke-width="1.2" opacity=".8" d="M13 10Q18 7 24 8M35 7Q41 4 47 5M58 4Q71 -1 78 6M55 23L56 35M27 21L26 30M69 17L68 22"/>
+  <path fill="url(#frost)" d="M0 12Q8 12 13 8C20 3 24 7 30 5S39 1 49 4C57 6 62 4 69 6S75 11 84 12Q80 13 78 15Q76 22 73 17C68 12 65 21 62 19Q58 17 57 23C55 16 51 21 48 17Q45 21 41 18Q38 15 34 18C29 21 28 15 25 19Q22 15 18 17C11 15 4 16 0 12Z"/>
+  <path fill="none" stroke="#fff" stroke-linecap="round" stroke-width="1.2" opacity=".8" d="M13 9Q18 6 24 7M35 5Q41 3 47 5M58 7Q68 5 74 10M55 23L56 35M27 21L26 30M69 17L68 22"/>
   <path fill="none" stroke="#eaf7ff" stroke-width="1.6" stroke-linecap="round" stroke-dasharray=".1 5 2 9" opacity=".82" d="M16 13Q26 10 34 14T55 12T79 11M57 25L57 47"/>
 </svg>
