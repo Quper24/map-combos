@@ -59,6 +59,16 @@ export function reconcilePresetSelections(presets, entry) {
   );
 }
 
+export function removeEntryFromPresets(presets, entryId) {
+  return presets.map((preset) => {
+    const selection = preset.selection.filter((id) => id !== entryId);
+    const optionalSelection = preset.optionalSelection?.filter((id) => id !== entryId);
+    if (selection.length === preset.selection.length &&
+        (!preset.optionalSelection || optionalSelection.length === preset.optionalSelection.length)) return preset;
+    return { ...preset, selection, ...(preset.optionalSelection && { optionalSelection }) };
+  });
+}
+
 export function resolveCombo(catalog, selection, { server = false } = {}) {
   const entries = new Map(catalog.entries.map((entry) => [entry.id, entry]));
   const active = new Set();

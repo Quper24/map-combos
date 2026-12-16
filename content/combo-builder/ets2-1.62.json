@@ -61,15 +61,15 @@
       "link": "https://truckymods.io/euro-truck-simulator-2/sounds/sound-fixes-pack",
       "image": "/img/combo-builder/48f9f54aaa16816f9ecbf2aac66eed791475206ec5e9ddb7307bf7dde04249d2.webp",
       "description": "Улучшает и расширяет звуковое оформление игры: транспорта, окружения и других игровых объектов.",
-      "version": "26.85",
-      "updatedAt": "2026-12-09",
+      "version": "26.86",
+      "updatedAt": "2026-12-16",
       "paid": false,
       "files": [
         "Sound Fixes Pack - ETS2"
       ],
       "requires": [],
       "dlcs": [],
-      "shareIndex": 695
+      "shareIndex": 827
     },
     {
       "id": "mod-ets2-162-006",
@@ -1096,15 +1096,15 @@
       "link": "https://forum.scssoft.com/viewtopic.php?t=323222",
       "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-075.jpg",
       "description": "Изменяет появление трафика в зависимости от страны и региона.",
-      "version": "21.8.15A",
-      "updatedAt": "2026-12-15",
+      "version": "21.8.15.A",
+      "updatedAt": "2026-12-16",
       "paid": false,
       "files": [
         "Real_ai_spawns_addon_for_Jazzy_21.8.15.A"
       ],
       "requires": [],
       "dlcs": [],
-      "shareIndex": 818
+      "shareIndex": 828
     },
     {
       "id": "mod-ets2-162-076",
@@ -1804,20 +1804,20 @@
     },
     {
       "id": "mod-ets2-162-125",
-      "title": "Trailer light",
+      "title": "ETS2 Trailer Light",
       "type": "mod",
       "link": "https://steamcommunity.com/sharedfiles/filedetails/?id=3487598082",
       "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-125.jpg",
       "description": "Добавляет боковую и заднюю подсветку прицепов с выбором цвета и направления света.",
       "version": "1.61",
-      "updatedAt": "2026-12-15",
+      "updatedAt": "2026-12-16",
       "paid": false,
       "files": [
-        "Trailer light"
+        "ETS2 Trailer Light"
       ],
       "requires": [],
       "dlcs": [],
-      "shareIndex": 820
+      "shareIndex": 829
     },
     {
       "id": "mod-ets2-162-126",
@@ -10717,22 +10717,6 @@
       "shareIndex": 733
     },
     {
-      "id": "ikarus-250-260-coach-pack",
-      "title": "Ikarus 250 + 260 Coach DLC 1.62+",
-      "type": "mod",
-      "link": "https://kieskutscheref.gumroad.com/l/iztaub?layout=profile",
-      "image": "/img/combo-builder/ee786858d50d325a3f5feb589a45529c2d3a5cb2cc22c77f2c93f59a71087225.webp",
-      "version": "1.62",
-      "addedAt": "2026-12-09",
-      "paid": false,
-      "files": [
-        "Ikarus_250_260_Coach_Pack"
-      ],
-      "requires": [],
-      "dlcs": [],
-      "shareIndex": 734
-    },
-    {
       "id": "coaches-neon-underglow-led-strips",
       "title": "Coaches Neon Underglow & LED Strips",
       "type": "mod",
@@ -11918,6 +11902,116 @@
       ],
       "dlcs": [],
       "shareIndex": 823
+    },
+    {
+      "id": "ikarus-250-59",
+      "title": "Ikarus_250.59",
+      "type": "mod",
+      "link": "https://modsfire.com/snqLftb7Hq5Et5L",
+      "description": "Доработанный классический венгерский автобус с восстановленным 47-местным салоном, улучшенными моделями и текстурами. Ikarus представлен в игре как отдельная марка со своим логотипом в автосалоне.\n- Переработано освещение салона, кабины и приборной панели. Потолочная подсветка и подсветка прохода включаются отдельно.\n- Передняя и задняя пассажирские двери, шторки и люк аккумуляторного отсека анимированы. В моторном отсеке вращаются ремни, шкивы и вентилятор.\n- Улучшены зеркала, добавлены настраиваемые маршрутные таблички и аксессуары для салона.\n- Обновлены анимации пяти персонажей и добавлена анимированная крыса.\n- Доработаны эффекты дождя, исправлены конфликты ресурсов и оптимизирован архив мода.",
+      "version": "1.62.4.43",
+      "addedAt": "2026-12-16",
+      "paid": false,
+      "files": [
+        "Ikarus_250.59"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "shareIndex": 834
+    },
+    {
+      "id": "qs-jazzycat-car-transporter-fix",
+      "title": "Jazzycat Car Transporter Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/viQvsbRMoYFMMrO",
+      "image": "/img/combo-builder/7e7418a587130cb58aa9e2ce44d4460ec158e65a405cbc47e07537a96ae741a9.webp",
+      "description": "Исправляет поломанные сцепки для автовозов",
+      "version": "1.1",
+      "addedAt": "2026-12-16",
+      "paid": false,
+      "files": [
+        "QS_Jazzycat_Car_Transporter_Fix"
+      ],
+      "requires": [
+        "mod-ets2-162-032"
+      ],
+      "dlcs": [],
+      "shareIndex": 831
+    },
+    {
+      "id": "qs-evr-real-tyres-compatibility",
+      "title": "QS EVR + Real Tyres Compatibility",
+      "type": "fix",
+      "link": "https://modsfire.com/5rBwjj6ARmx8JXT",
+      "image": "/img/combo-builder/25f944f71a27b13e950f9f64528e11a6f7ad8373a6b1440befa5519c64881c62.webp",
+      "version": "1.0",
+      "addedAt": "2026-12-16",
+      "paid": false,
+      "files": [
+        "QS_EVR_Real_Tyres_Compatibility"
+      ],
+      "requires": [
+        "sfx-evr-truck-noises-main",
+        "mod-ets2-162-080"
+      ],
+      "dlcs": [],
+      "shareIndex": 833
+    },
+    {
+      "id": "qs-maghreb-fix-gmc",
+      "title": "QS Maghreb Fix - GMC",
+      "type": "fix",
+      "link": "https://modsfire.com/KQi7qw77eSV76Kl",
+      "image": "/img/combo-builder/1ebb7742e19d29123d4388cad7bc064ab2c09a9e350c445454f7476be7ae21b0.webp",
+      "version": "1.1",
+      "addedAt": "2026-12-16",
+      "paid": false,
+      "files": [
+        "QS_Maghreb_Fix_GMC"
+      ],
+      "requires": [
+        "eurafrica-maghreb-road-into-wilderness-beyond-road-connection",
+        "maghreb"
+      ],
+      "replaces": [
+        "qs-maghreb-fix"
+      ],
+      "dlcs": [],
+      "shareIndex": 838
+    },
+    {
+      "id": "qs-driver-plate-cyrillic",
+      "title": "QS Driver Plate Cyrillic",
+      "type": "mod",
+      "link": "https://modsfire.com/BfXciKQxe5kB4S6",
+      "image": "/img/combo-builder/dc65838843a3fb99e4140353c6e01d0130d543fcbcceef0e11c59b650ed47b14.webp",
+      "version": "1.3",
+      "addedAt": "2026-12-16",
+      "paid": false,
+      "files": [
+        "QS_Driver_Plate_Cyrillic"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "shareIndex": 836
+    },
+    {
+      "id": "qs-maghreb-fix",
+      "title": "QS Maghreb Fix",
+      "type": "fix",
+      "link": "https://modsfire.com/NueL3wazdFHzJKR",
+      "image": "/img/combo-builder/1ebb7742e19d29123d4388cad7bc064ab2c09a9e350c445454f7476be7ae21b0.webp",
+      "version": "1.1",
+      "addedAt": "2026-12-16",
+      "paid": false,
+      "files": [
+        "QS_Maghreb_Fix"
+      ],
+      "requires": [
+        "maghreb"
+      ],
+      "dlcs": [],
+      "shareIndex": 837
     }
   ],
   "order": [
@@ -14126,7 +14220,8 @@
       "logVersion": "4.0",
       "image": "/img/combo-builder/71ee6497f03aff0d0ce8c34482366a625e179632fe41bb8078e4fcf674d50d4e.jpg",
       "filename": "_Eurafrica_RC_Beyond.scs",
-      "sha256": "535e82255125c16d3aa2f5cc6f1f920b70836c565359f5f487c08346f2a86c64"
+      "sha256": "535e82255125c16d3aa2f5cc6f1f920b70836c565359f5f487c08346f2a86c64",
+      "sizeBytes": 133455169
     },
     {
       "key": "QS_MapsPack_07",
@@ -14169,6 +14264,22 @@
       "filename": "QS_Maghreb_BXPTunisia_RC.scs",
       "sha256": "28703e98bd3a7471cbb5c19896383608b681e5d464de5525e8a98db1845dc33e",
       "sizeBytes": 676343
+    },
+    {
+      "key": "QS_Maghreb_Fix_GMC",
+      "name": "QS Maghreb Fix - GMC",
+      "filename": "QS_Maghreb_Fix_GMC.scs",
+      "sha256": "4b4a727caad2485e527497ba8cd6c3bd77f017e96e2af8d7ae50ab20cce129f9",
+      "sizeBytes": 4121914,
+      "logVersion": "1.1"
+    },
+    {
+      "key": "QS_Maghreb_Fix",
+      "name": "QS Maghreb Fix",
+      "filename": "QS_Maghreb_Fix.scs",
+      "sha256": "ba2b32561f8373a0e7ffd61f25f75a5285f299d20aa753354f9ed4664bafde47",
+      "sizeBytes": 475708,
+      "logVersion": "1.1"
     },
     {
       "key": "Egyptian-Libyan_Gateway_v1.6",
@@ -14997,11 +15108,11 @@
     {
       "key": "Sound Fixes Pack - ETS2",
       "name": "Sound Fixes Pack 26.66",
-      "logVersion": "26.85",
+      "logVersion": "26.86",
       "image": "/img/combo-builder/48f9f54aaa16816f9ecbf2aac66eed791475206ec5e9ddb7307bf7dde04249d2.webp",
       "filename": "Sound Fixes Pack - ETS2.scs",
-      "sha256": "f1fe850ca4fc4d1cb54b50cb89687ed440d6bbaff802e7440c1421b2578e61f6",
-      "sizeBytes": 162482526
+      "sha256": "341f0c41a6b3e8badfb418ae586c0a569c105b5e003e5f730355992330080182",
+      "sizeBytes": 163150493
     },
     {
       "key": "QS_Real_Train_Formations_ETS2_1.62",
@@ -15253,6 +15364,14 @@
       "filename": "truck_traffic_pack_by_Jazzycat_v9.1.21.scs",
       "sha256": "c24e11e700d43eb0a13b1121a2ad5b63b1444cbf587e7c93130795b2d63b53ef",
       "sizeBytes": 559862960
+    },
+    {
+      "key": "QS_Jazzycat_Car_Transporter_Fix",
+      "name": "Jazzycat Car Transporter Fix",
+      "filename": "QS_Jazzycat_Car_Transporter_Fix.scs",
+      "sha256": "56834c90870d2632d4002b99a4f182b6bdaa9dd8c0a34c566a84d110ae8c48e1",
+      "sizeBytes": 22954,
+      "logVersion": "1.1"
     },
     {
       "key": "trailers_traffic_pack_by_TrafficManiac_v12.10.1",
@@ -16117,12 +16236,12 @@
       "sizeBytes": 329992197
     },
     {
-      "key": "Ikarus_250_260_Coach_Pack",
-      "name": "Ikarus 250 + 260 Coach DLC 1.62+",
-      "filename": "Ikarus_250_260_Coach_Pack.scs",
-      "sha256": "31abfa3bb52f64aebae0e9c90991469889bfdfe75dc5886fb25499553978dfe5",
-      "logVersion": "1.62",
-      "sizeBytes": 1375560918
+      "key": "Ikarus_250.59",
+      "name": "Ikarus_250.59",
+      "filename": "Ikarus_250.59.scs",
+      "sha256": "0c39b6603fffe11d8a3a9bbcbfe390ec229223abf50ff703a45edd43bf399456",
+      "sizeBytes": 303345406,
+      "logVersion": "1.62.4.43"
     },
     {
       "key": "HVT_Neoplan_Cityliner_BASE",
@@ -16366,9 +16485,9 @@
       "sizeBytes": 45361045
     },
     {
-      "key": "Trailer light",
-      "name": "Trailer light",
-      "filename": "Trailer light.scs",
+      "key": "ETS2 Trailer Light",
+      "name": "ETS2 Trailer Light",
+      "filename": "ETS2 Trailer Light.zip",
       "sha256": "9eb31e025ebabd08d9f2563655b6dc8daeecf8b78f56885380b42ef8e51e5812",
       "sizeBytes": 42122336,
       "logVersion": "1.61",
@@ -17329,6 +17448,14 @@
       "logVersion": "1.40.0"
     },
     {
+      "key": "QS_EVR_Real_Tyres_Compatibility",
+      "name": "QS EVR + Real Tyres Compatibility",
+      "filename": "QS_EVR_Real_Tyres_Compatibility.scs",
+      "sha256": "c3b7c49f324f9d2400cde0edc0c0023d35ea59b21c574afcf7ce52a98dc78f82",
+      "sizeBytes": 30618,
+      "logVersion": "1.0"
+    },
+    {
       "key": "QS_ETS2_Sound_addon",
       "name": "QS Sound Addon Optional 30.09",
       "logVersion": "11.12",
@@ -17487,6 +17614,14 @@
       "sizeBytes": 34011
     },
     {
+      "key": "QS_Driver_Plate_Cyrillic",
+      "name": "QS Driver Plate Cyrillic",
+      "filename": "QS_Driver_Plate_Cyrillic.scs",
+      "sha256": "862f2fef568c22ecf05084eeb01b3f147095935830e9d8845b730c5f90cc4ec5",
+      "sizeBytes": 38521,
+      "logVersion": "1.3"
+    },
+    {
       "key": "QS_Coaches_Timetable",
       "name": "QS Coaches Timetable",
       "logVersion": "1.0",
@@ -17643,5 +17778,8 @@
       "reason": "Выберите одну редакцию карты SibirMap"
     }
   ],
-  "presets": []
+  "presets": [],
+  "retiredIds": [
+    "ikarus-250-260-coach-pack"
+  ]
 }

@@ -18,6 +18,7 @@ import {
   moveMod,
   parseModOrder,
   reconcilePresetSelections,
+  removeEntryFromPresets,
   replaceEntryFiles,
   resolveCombo,
   suggestModVersion,
@@ -1468,6 +1469,7 @@ function EntryEditor({ catalog, commit, request, unassigned, onError }) {
                   commit({
                     ...catalog,
                     entries: catalog.entries.filter((item) => item.id !== id),
+                    presets: removeEntryFromPresets(catalog.presets, id),
                     retiredIds: [...(catalog.retiredIds || []), id],
                   })
                 )
