@@ -87,7 +87,10 @@ export default function Home() {
           </div>
         </div>
         {featured ? (
-          <Link to={comboPath(featured)} className={`${s.featured} ${winter.cap}`}>
+          <Link
+            to={comboPath(featured)}
+            className={`${s.featured} ${winter.cap} ${winter.largeIce}`}
+          >
             <div className={s.featuredImage}>
               <img
                 src={assetUrl(featured.preview)}
@@ -163,7 +166,10 @@ export default function Home() {
           </ExternalLink>
         </section>
       )}
-      <section className={`${s.launcherBanner} ${winter.cap}`} aria-labelledby="dq-launcher-heading">
+      <section
+        className={`${s.launcherBanner} ${winter.cap}`}
+        aria-labelledby="dq-launcher-heading"
+      >
         <div>
           <h2 id="dq-launcher-heading">{dqLauncher.title}</h2>
           <p>{t(dqLauncher.summary)}</p>

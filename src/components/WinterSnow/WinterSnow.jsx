@@ -1,6 +1,6 @@
 import s from './WinterSnow.module.css';
 
-const flakes = Array.from({ length: 28 }, (_, index) => {
+const flakes = Array.from({ length: 56 }, (_, index) => {
   const crystal = index % 6 === 0;
   const duration = 17 + ((index * 7) % 17);
   return {

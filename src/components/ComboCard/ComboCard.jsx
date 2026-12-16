@@ -15,7 +15,7 @@ export default function ComboCard({ heading = 'h3', combo }) {
   const favorite = isFavorite(combo.id);
   const path = comboPath(combo);
   return (
-    <article className={`${s.card} ${winter.cap}`}>
+    <article className={`${s.card} ${winter.cap} ${winter.withFavorite}`}>
       <Link to={path} className={s.imageLink} tabIndex={-1} aria-hidden="true">
         <img
           src={assetUrl(combo.preview || combo.image)}
