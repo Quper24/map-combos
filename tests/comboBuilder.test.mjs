@@ -29,7 +29,21 @@ import {
   isCatalogCombo,
   combinedPresetPairs,
 } from '../src/lib/presetCombos.js';
-import { diffPresetEntries, preparePresetRelease } from '../src/lib/presetReleases.js';
+import { diffPresetEntries, preparePresetRelease, recentPresetUpdates } from '../src/lib/presetReleases.js';
+
+test('only the two latest release changes are highlighted, with the newest taking priority', () => {
+  const entry = (id, version) => ({ id, version });
+  const releases = [
+    { date: '2026-12-01', entries: [entry('unchanged', '1'), entry('twice', '1')] },
+    { date: '2026-12-08', entries: [entry('unchanged', '1'), entry('twice', '2'), entry('added', '1')] },
+    { date: '2026-12-15', entries: [entry('unchanged', '1'), entry('twice', '3'), entry('added', '1')] },
+  ];
+  assert.deepEqual(recentPresetUpdates(releases), new Map([
+    ['added', { date: '2026-12-08', latest: false, badge: 'NEW' }],
+    ['twice', { date: '2026-12-15', latest: true, badge: 'UPDATE' }],
+  ]));
+  assert.equal(recentPresetUpdates(releases.slice(0, 1)).size, 0);
+});
 import {
   comboSharePath,
   readSharedSelection,
@@ -121,20 +135,20 @@ test('a new file takes the old slot and inherits the image and link, while the s
   );
 });
 
-test('badges last three Moscow calendar days; only updates after the added date take precedence', () => {
+test('badges do not expire and only updates after the added date take precedence', () => {
   const entry = { addedAt: '2026-11-08', updatedAt: '2026-11-10' };
   assert.equal(catalogDate(new Date('2026-11-08T21:00:00Z')), '2026-11-09');
   assert.equal(entryBadge(entry, '2026-11-07'), '');
   assert.equal(entryBadge(entry, '2026-11-09'), 'NEW');
   assert.equal(entryBadge(entry, '2026-11-10'), 'UPDATE');
   assert.equal(entryBadge(entry, '2026-11-12'), 'UPDATE');
-  assert.equal(entryBadge(entry, '2026-11-13'), '');
+  assert.equal(entryBadge(entry, '2026-11-13'), 'UPDATE');
   assert.equal(entryBadge({ addedAt: entry.addedAt }, '2026-11-10'), 'NEW');
-  assert.equal(entryBadge({ addedAt: entry.addedAt }, '2026-11-11'), '');
+  assert.equal(entryBadge({ addedAt: entry.addedAt }, '2026-11-11'), 'NEW');
   const sameDay = { addedAt: entry.addedAt, updatedAt: entry.addedAt };
   assert.equal(entryBadge(sameDay, '2026-11-08'), 'NEW');
   assert.equal(entryBadge(sameDay, '2026-11-10'), 'NEW');
-  assert.equal(entryBadge(sameDay, '2026-11-11'), '');
+  assert.equal(entryBadge(sameDay, '2026-11-11'), 'NEW');
   assert.equal(entryBadge({ updatedAt: entry.updatedAt }, '2026-11-10'), 'UPDATE');
   assert.equal(entryBadge({}, '2026-11-08'), '');
   for (const dates of [

@@ -426,8 +426,7 @@ function BuilderEntry({
   );
 }
 
-export function EntryBadge({ entry }) {
-  const badge = entryBadge(entry);
+export function EntryBadge({ entry, badge = entryBadge(entry) }) {
   return badge ? (
     <span className={badge === 'NEW' ? s.newBadge : s.updateBadge}>{badge}</span>
   ) : null;
@@ -476,6 +475,7 @@ function RemoveEntryButton({ entry, removal, byId, onRemove }) {
 
 export function OrderList({
   result: { files, manual, reasons },
+  updates,
   byId,
   showLinks = true,
   compact = false,
@@ -484,7 +484,13 @@ export function OrderList({
   removals,
   onRemove,
 }) {
-  const { t } = useTranslation();
+  const { t, language } = useTranslation();
+  const updateDate = useMemo(
+    () => new Intl.DateTimeFormat(language === 'en' ? 'en-GB' : 'ru-RU', {
+      day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC',
+    }),
+    [language],
+  );
   const descriptionGroup = useId();
   const [openDescription, setOpenDescription] = useState(null);
   const topFile = new Map(files.map((file) => [file.entry.id, file.key]));
@@ -513,13 +519,18 @@ export function OrderList({
     <ol className={s.order}>
       {loadOrder.map((file, index) => {
         const because = !manual.has(file.entry.id) && reasons.get(file.entry.id);
+        const update = updates?.get(file.entry.id);
         const image = fileImage(file);
         const link = fileDownloadLink(file);
         const linkVisible = typeof showLinks === 'function' ? showLinks(file.entry) : showLinks;
         const removal =
           topFile.get(file.entry.id) === file.key ? removals?.get(file.entry.id) : undefined;
         const row = (
-          <li key={file.key} value={index === guideIndex ? index + 1 : undefined}>
+          <li
+            key={file.key}
+            className={update && (update.latest ? s.latestRelease : s.previousRelease)}
+            value={index === guideIndex ? index + 1 : undefined}
+          >
             <div className={s.orderRow}>
               {image && (
                 <div className={s.orderCover}>
@@ -544,9 +555,14 @@ export function OrderList({
                     </button>
                   )}
                 </div>
+                {update && (
+                  <time className={s.releaseDate} dateTime={update.date}>
+                    {updateDate.format(new Date(update.date))}
+                  </time>
+                )}
                 <div className={s.orderBadges}>
                   <ModVersion entry={file.entry} />
-                  <EntryBadge entry={file.entry} />
+                  <EntryBadge entry={file.entry} badge={updates ? update?.badge ?? '' : undefined} />
                   {file.entry.paid && <span className={s.paid}>{t('Платная')}</span>}
                 </div>
                 <code className={s.orderFilename}>{file.filename || file.key}</code>

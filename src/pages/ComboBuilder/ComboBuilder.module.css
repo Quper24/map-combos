@@ -265,6 +265,28 @@
   overflow-wrap: anywhere;
 }
 
+.order > .latestRelease,
+.order > .previousRelease {
+  border-inline-start: 4px solid var(--release-accent);
+  background: color-mix(in srgb, var(--release-accent) 18%, var(--surface-raised));
+}
+
+.latestRelease {
+  --release-accent: var(--green);
+}
+
+.previousRelease {
+  --release-accent: #edb65f;
+}
+
+.releaseDate {
+  display: block;
+  margin-block-start: 4px;
+  color: var(--release-accent);
+  font-size: var(--type-label);
+  font-weight: 650;
+}
+
 .order li::marker,
 .importList li::marker {
   color: var(--green);

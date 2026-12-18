@@ -18,6 +18,24 @@ export function diffPresetEntries(previous, current) {
   return { added, removed, versionChanges };
 }
 
+export function recentPresetUpdates(releases = []) {
+  const updates = new Map();
+  for (let offset = 2; offset >= 1; offset--) {
+    const release = releases.at(-offset);
+    const previous = releases.at(-offset - 1);
+    if (!release || !previous) continue;
+    const { added, versionChanges } = diffPresetEntries(previous.entries, release.entries);
+    const update = { date: release.date, latest: offset === 1 };
+    for (const { id } of added) {
+      updates.set(id, { ...update, badge: 'NEW' });
+    }
+    for (const { entry } of versionChanges) {
+      updates.set(entry.id, { ...update, badge: 'UPDATE' });
+    }
+  }
+  return updates;
+}
+
 export function preparePresetRelease(catalog, preset, date = catalogDate()) {
   const releases = preset.releases ?? [];
   if (!preset.version) return { preset, needsVersion: false };

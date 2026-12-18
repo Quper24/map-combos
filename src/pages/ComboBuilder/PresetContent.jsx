@@ -27,7 +27,7 @@ import {
   presetCombo,
   showsModPlacementGuide,
 } from '../../lib/presetCombos';
-import { diffPresetEntries } from '../../lib/presetReleases';
+import { diffPresetEntries, recentPresetUpdates } from '../../lib/presetReleases';
 import {
   EntryBadge,
   ModVersion,
@@ -320,6 +320,7 @@ export default function PresetContent({ catalog: fullCatalog, preset, share = tr
         {result.files.length ? (
           <OrderList
             result={result}
+            updates={hasHistory ? recentPresetUpdates(preset.releases) : undefined}
             byId={byId}
             showLinks={server ? (entry) => optionalIds.has(entry.id) : true}
             compact
