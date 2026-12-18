@@ -3,7 +3,7 @@
   "order": 0,
   "type": "plugin",
   "title": "Cargo Control",
-  "version": "2.5.21",
+  "version": "2.5.22",
   "gameVersions": ["1.61", "1.62"],
   "games": ["ets2", "ats"],
   "summary": "Убирает фризы на больших сборках при езде с собственным прицепом. Создавай заказы в ETS2 и ATS и делись ими с друзьями по коду.",
@@ -85,18 +85,26 @@
   "links": [
     {
       "platform": "modsfire",
-      "label": "Скачать 2.5.21 · ModsFire",
-      "url": "https://modsfire.com/uq5K8rLM5S6Dozg"
+      "label": "Скачать 2.5.22 · ModsFire",
+      "url": "https://modsfire.com/RYkp4x9RwZibtcy"
     },
     {
       "platform": "github",
       "label": "GitHub Releases",
-      "url": "https://github.com/Quper24/cargo-fix-plugin-ets2/releases/tag/v2.5.21"
+      "url": "https://github.com/Quper24/cargo-fix-plugin-ets2/releases/tag/v2.5.22"
     }
   ],
   "videoIds": ["cargo-control-ets2-ats-review"],
   "overviewVideoId": "cargo-control-ets2-ats-review",
   "changelog": [
+    {
+      "version": "2.5.22",
+      "title": "Перемещение на базу в ATS 1.62.3.2",
+      "changes": [
+        "Кнопка «Переместиться на базу» теперь работает в ATS 1.62.3.2 для конвоев ВТК и заказов по коду с сохранённой точкой сбора.",
+        "Перед переносом плагин проверяет, свободно ли место, а после переноса глушит двигатель. При включённой настройке сбрасываются усталость и таймер обязательного перерыва."
+      ]
+    },
     {
       "version": "2.5.21",
       "title": "Перемещение в ETS2 и подбор грузов по прицепу",
