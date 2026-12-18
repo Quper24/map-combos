@@ -765,7 +765,7 @@ test('a shared combo without Coaches preserves mixed fixes and excludes dependen
   assert.ok(base.active.has('qs-rfex-sibirmap-coaches-fix'));
   assert.ok(result.active.has('qs-rfex-sibirmap-coaches-fix'));
   assert.ok(base.active.has('qs-kirovmap-ruscentry-coaches-fix'));
-  assert.ok(!result.active.has('qs-kirovmap-ruscentry-coaches-fix'));
+  assert.ok(result.active.has('qs-kirovmap-ruscentry-coaches-fix'));
   const shared = new URL(
     comboSharePath(filtered, selection, { withoutCoaches: true }),
     'https://example.test',

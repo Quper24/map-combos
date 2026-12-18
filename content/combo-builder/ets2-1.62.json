@@ -4219,7 +4219,6 @@
       ],
       "requires": [
         "ruscentrymap-kirov-map-sibirmap-rc",
-        "kirovbus",
         "ruscentrymap-1-8-1",
         "kirovmap-17-free"
       ],
@@ -4653,9 +4652,7 @@
         "m12-sibirmap-rc",
         "m12-vostok-v-3-0"
       ],
-      "dlcs": [
-        "Coaches"
-      ],
+      "dlcs": [],
       "shareIndex": 781
     },
     {
@@ -5378,9 +5375,7 @@
         "pmbarcelonaexp",
         "promods-eu-def-v285"
       ],
-      "dlcs": [
-        "Coaches"
-      ],
+      "dlcs": [],
       "shareIndex": 775
     },
     {
@@ -10804,8 +10799,7 @@
       "requires": [
         "northern-open-spaces-fixed-v13",
         "kirovmap-17-free",
-        "4-in-1-northern-open-spaces-connector",
-        "kirovbus"
+        "4-in-1-northern-open-spaces-connector"
       ],
       "dlcs": [],
       "shareIndex": 784
