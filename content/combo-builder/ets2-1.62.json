@@ -5209,25 +5209,6 @@
       "shareIndex": 315
     },
     {
-      "id": "qs-maghreb-gate-fix",
-      "title": "QS Maghreb Gate Fix",
-      "type": "fix",
-      "description": "Открывает ворота завода Coca в Марракеше.",
-      "version": "1.0",
-      "link": "https://modsfire.com/78qan7m6jQ32500",
-      "image": "/img/combo-builder/79b58f4d6a1ea87676772aabcf924346a0a1679414162674e959b37837bf0444.jpg",
-      "files": [
-        "QS_Maghreb_Gate_Fix"
-      ],
-      "requires": [
-        "maghreb"
-      ],
-      "dlcs": [],
-      "addedAt": "2026-11-26",
-      "shareIndex": 316,
-      "requiresAny": []
-    },
-    {
       "id": "maghreb",
       "title": "Maghreb",
       "type": "map",
@@ -11682,24 +11663,6 @@
       "shareIndex": 804
     },
     {
-      "id": "qs-maghreb-tunnel-vent-fix",
-      "title": "QS Maghreb Tunnel Vent Fix",
-      "type": "fix",
-      "version": "1.0",
-      "files": [
-        "QS_Maghreb_Tunnel_Vent_Fix"
-      ],
-      "requires": [
-        "maghreb"
-      ],
-      "dlcs": [],
-      "addedAt": "2026-12-15",
-      "description": "QS Maghreb Tunnel Vent Fix 1.0\n\nВосстанавливает материал туннельных вентиляторов, который запрашивают основная модель и LOD из Maghreb. Для ETS2 1.62 и Maghreb 1.1. Ставить выше Maghreb.\n\nQuper Simulator\n\nRestores the tunnel fan material referenced by the main model and its LOD in Maghreb. Requires ETS2 1.62 and Maghreb 1.1. Load above Maghreb.",
-      "image": "/img/combo-builder/0be3c5426fb2678e2747307457eb321411293c19dc3cdc26ac924e49a7056647.jpg",
-      "link": "https://modsfire.com/oONVjtgAu7zXZJz",
-      "shareIndex": 805
-    },
-    {
       "id": "qs-iasi-bus-station-fix",
       "title": "QS Iași Bus Station Fix",
       "type": "fix",
@@ -14189,24 +14152,6 @@
       "filename": "Maghreb.scs",
       "sha256": "d632eb0d02a6b9de64cbe48bb87efd87af0161e085fdb26e8e161df87e2b62d3",
       "sizeBytes": 524032634
-    },
-    {
-      "key": "QS_Maghreb_Gate_Fix",
-      "name": "QS Maghreb Gate Fix",
-      "logVersion": "1.0",
-      "image": "/img/combo-builder/79b58f4d6a1ea87676772aabcf924346a0a1679414162674e959b37837bf0444.jpg",
-      "filename": "QS_Maghreb_Gate_Fix.scs",
-      "sha256": "30f62db18a25ba12c092949d55063c31c17437b19dc15577fd115e1d312f85cb",
-      "sizeBytes": 338293
-    },
-    {
-      "key": "QS_Maghreb_Tunnel_Vent_Fix",
-      "name": "QS Maghreb Tunnel Vent Fix",
-      "filename": "QS_Maghreb_Tunnel_Vent_Fix.scs",
-      "sha256": "bb52b17ab399f55feaa5f4252d4364c26dea11d4275e7b096ca0a669ecaeadf2",
-      "sizeBytes": 19634,
-      "logVersion": "1.0",
-      "image": "/img/combo-builder/0be3c5426fb2678e2747307457eb321411293c19dc3cdc26ac924e49a7056647.jpg"
     },
     {
       "key": "_Eurafrica_RC_Beyond",
@@ -17774,6 +17719,8 @@
   ],
   "presets": [],
   "retiredIds": [
-    "ikarus-250-260-coach-pack"
+    "ikarus-250-260-coach-pack",
+    "qs-maghreb-tunnel-vent-fix",
+    "qs-maghreb-gate-fix"
   ]
 }
