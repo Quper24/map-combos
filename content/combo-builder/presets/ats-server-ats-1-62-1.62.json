@@ -5,7 +5,9 @@
     "id": "server-ats-1-62",
     "title": "ATS CONVOY COMBO",
     "fileSlug": "server-ats-1-62",
-    "aliases": ["ats-server-ats-1-62"],
+    "aliases": [
+      "ats-server-ats-1-62"
+    ],
     "version": "20.11",
     "boosty": "https://boosty.to/qupersimulator/posts/d51aa953-935b-40b0-81d7-87721fd264a4",
     "profile": "https://sharemods.com/e1pp876tygwm/1.62_ATS_CONVOY.zip.html",
@@ -59,44 +61,9 @@
       "beyond-by-tm-for-ats-1",
       "qs-mexico-aio",
       "reforma-megaresources",
-      "qs-more-american",
-      "immersive-external-cam-infinite-zoom-v1-1",
-      "atsrealisticeconomy",
-      "zeemods-common-v1-3-3",
-      "zeemods-master-reverb-v3-0",
-      "zeemods-weather-effect-g5-v1-4-1",
-      "zeemods-wind-tire-trailer-effects-g5-v1-4-6",
-      "zeemods-freightliner-effects-g5-v1-0-1",
-      "zeemods-peterbilt-effects-g5-v1-4-2",
-      "zeemods-kenworth-effects-g5-v1-2-2",
-      "zeemods-volvo-ie-v1-0-1",
-      "qs-ats-sound-addon",
-      "zzpng-pe-rain",
-      "zpng-pe-autumn",
-      "png-pe-weather-classic-foggy",
-      "png-pe-weather-classic",
-      "png-pe-base",
-      "animated-co-driver-pack"
+      "qs-more-american"
     ],
-    "optionalSelection": [
-      "immersive-external-cam-infinite-zoom-v1-1",
-      "atsrealisticeconomy",
-      "zeemods-common-v1-3-3",
-      "zeemods-master-reverb-v3-0",
-      "zeemods-weather-effect-g5-v1-4-1",
-      "zeemods-wind-tire-trailer-effects-g5-v1-4-6",
-      "zeemods-freightliner-effects-g5-v1-0-1",
-      "zeemods-peterbilt-effects-g5-v1-4-2",
-      "zeemods-kenworth-effects-g5-v1-2-2",
-      "zeemods-volvo-ie-v1-0-1",
-      "qs-ats-sound-addon",
-      "zzpng-pe-rain",
-      "zpng-pe-autumn",
-      "png-pe-weather-classic-foggy",
-      "png-pe-weather-classic",
-      "png-pe-base",
-      "animated-co-driver-pack"
-    ],
+    "optionalSelection": [],
     "releases": [
       {
         "version": "20.11",
@@ -331,11 +298,6 @@
             "id": "immersive-external-cam-infinite-zoom-v1-1",
             "title": "Immersive External Cam + Infinite Zoom v1.1",
             "version": "v1.1"
-          },
-          {
-            "id": "qs-final-fix",
-            "title": "QS Final Fix 19.11",
-            "version": "19.11"
           },
           {
             "id": "qs-wheel-pack",

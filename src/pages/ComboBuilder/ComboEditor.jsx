@@ -1321,7 +1321,18 @@ function EntryEditor({ catalog, commit, request, unassigned, onError }) {
           };
           const entries = entry ? replace(catalog.entries, 'id', next) : [...catalog.entries, next];
           const presets = reconcilePresetSelections(catalog.presets, next);
-          if (commit({ ...catalog, entries, presets, order: fileChanges.order })) {
+          const restoring = !entry && catalog.retiredIds?.includes(next.id);
+          if (
+            restoring &&
+            !window.confirm(
+              t('Восстановить удалённую позицию с прежним ID? Подтверди, если это тот же мод.') +
+                '\n' + next.id,
+            )
+          ) return;
+          const retiredIds = restoring
+            ? catalog.retiredIds.filter((retiredId) => retiredId !== next.id)
+            : catalog.retiredIds;
+          if (commit({ ...catalog, entries, presets, order: fileChanges.order, retiredIds })) {
             setId(next.id);
             setSeedFiles([]);
             setFormRevision((number) => number + 1);
