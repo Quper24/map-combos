@@ -4997,6 +4997,21 @@
       ],
       "dlcs": [],
       "shareIndex": 356
+    },
+    {
+      "id": "qs-final-fix",
+      "title": "QS Final Fix 19.11",
+      "type": "server",
+      "image": "/img/combo-builder/00e3bb13f4a63b492d75d92f0c4b777d8407d4905e47fe2a8668465d2ce96f7e.webp",
+      "version": "19.11",
+      "addedAt": "2026-11-22",
+      "paid": false,
+      "files": [
+        "QS_Final_Fix"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "shareIndex": 290
     }
   ],
   "order": [
@@ -7356,12 +7371,19 @@
       "filename": "ATS_Quper_Background_Map.scs",
       "sha256": "e5d3e7a5cd76f9b2cd89d7364c690053a604754c26d8b96c64ca154d3ff43a44",
       "sizeBytes": 96150242
+    },
+    {
+      "key": "QS_Final_Fix",
+      "name": "QS Final Fix 19.11",
+      "filename": "QS_Final_Fix.scs",
+      "sha256": "267532eab7f0e003fadfee3b9a1422c989be04fe750c22630edc432a15f16bea",
+      "sizeBytes": 278939040,
+      "logVersion": "19.11"
     }
   ],
   "conflicts": [],
   "presets": [],
   "retiredIds": [
-    "qs-ats-map-final-fix",
-    "qs-final-fix"
+    "qs-ats-map-final-fix"
   ]
 }
