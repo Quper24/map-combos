@@ -3808,20 +3808,19 @@
         "rusmap-def-v2-55-unofficial",
         "promods-eu-def-v285"
       ],
-      "link": "https://modsfire.com/c2jCD87XQPF9m15",
+      "link": "https://modsfire.com/eye2gPAW6lO9lc7",
       "image": "/img/combo-builder/abe982b7481af7afa5c4b0ae00c05682be2403ed50e82bb575c673681590d973.jpg",
       "description": "Уточняет российские номерные знаки, ограничения скорости и состав трафика. Восстанавливает шрифты дорожных знаков и белорусских номеров. Обязателен в Quper Map Combo и Mega Map Combo. В ETS2 1.62.x автоматически подключается при совместном использовании RusMap и ProMods Europe. В других сборках его можно подключить вручную, в том числе без карт и дополнительных DLC. Отключите оба Gold-фикса.",
-      "version": "7.4.8",
+      "version": "7.4.10",
       "addedAt": "2026-11-26",
-      "updatedAt": "2026-12-08",
+      "updatedAt": "2026-12-21",
       "paid": false,
       "files": [
         "QS_Map_Final_Fix"
       ],
       "requires": [],
       "dlcs": [],
-      "shareIndex": 692,
-      "requiresAny": []
+      "shareIndex": 839
     },
     {
       "id": "qs-beyond-combo-fix",
@@ -4929,12 +4928,12 @@
           "promods-eu-def-v285"
         ]
       },
-      "link": "https://modsfire.com/P8coVu6pC6Qjpag",
+      "link": "https://modsfire.com/oy482hbTTIE5Sxi",
       "image": "/img/combo-builder/8cdab0be8e7c0243822357b33290e64a6cfe1b8dbba9f844fd9685fa04a328cc.jpg",
       "description": "Подключает Donbass Map и SRMap к коннектору ProMods–RusMap–ROEX. Возвращает автобусные и туристические остановки, исправляет привязки гаражей и сервисов и устраняет дубли дорожных объектов.",
-      "version": "1.37",
+      "version": "1.38",
       "addedAt": "2026-11-26",
-      "updatedAt": "2026-12-15",
+      "updatedAt": "2026-12-21",
       "paid": false,
       "files": [
         "QS_PM_RusMap_ROEX_Donbass_RC"
@@ -4961,7 +4960,7 @@
         "Greece",
         "Nordic Horizons"
       ],
-      "shareIndex": 772
+      "shareIndex": 840
     },
     {
       "id": "cnx-pm-eu-v284-rm-v259-roex-v53",
@@ -11647,7 +11646,13 @@
       "id": "qs-projekt-cesko-slovensko-poland-rebuilding-rc-fix",
       "title": "QS Projekt Česko + Slovensko+ + Poland Rebuilding RC Fix",
       "type": "fix",
-      "version": "1.1",
+      "link": "https://modsfire.com/yXm0KRfFGBhKro1",
+      "image": "/img/combo-builder/fda4517edb5d18b091b7ba6c724d7ba6d026fc1f5c22ad175136236e9ba233fd.jpg",
+      "description": "Восстанавливает дорогу и рельеф на стыке секторов в районе Čáry и исправляет конфликт ID объекта, из-за которого игра прерывает загрузку сектора рядом со стыком.\n\nТребуются Projekt Česko – Slovensko+ Connector 1.7 и Projekt Česko – ProMods – Poland Rebuilding Connector 1.8 вместе с их картами, в том числе Slovensko+ 5.3.5. Ставьте фикс выше обоих коннекторов. ETS2 1.62.x.\n\nRestores the road and terrain at the sector boundary near Čáry and resolves a duplicated object ID that prevents the neighbouring sector from loading.\n\nRequires Projekt Česko – Slovensko+ Connector 1.7 and Projekt Česko – ProMods – Poland Rebuilding Connector 1.8 with their maps, including Slovensko+ 5.3.5. Load this fix above both connectors. ETS2 1.62.x.\n\nФикс / Fix — Quper Simulator. Исходные сектора / Original sectors — авторы карт и коннекторов / map and connector authors.",
+      "version": "1.3",
+      "addedAt": "2026-12-15",
+      "updatedAt": "2026-12-21",
+      "paid": false,
       "files": [
         "QS_Projekt_Cesko_Slovensko_Poland_RC_Fix"
       ],
@@ -11656,11 +11661,7 @@
         "projekt-cesko-promods-poland-rebuilding-connector"
       ],
       "dlcs": [],
-      "addedAt": "2026-12-15",
-      "description": "Восстанавливает дорогу и рельеф на стыке секторов в районе Čáry и исправляет конфликт ID объекта, из-за которого игра прерывает загрузку сектора рядом со стыком.\n\nТребуются Projekt Česko – Slovensko+ Connector 1.7 и Projekt Česko – ProMods – Poland Rebuilding Connector 1.8 вместе с их картами, в том числе Slovensko+ 5.3.5. Ставьте фикс выше обоих коннекторов. ETS2 1.62.x.\n\nRestores the road and terrain at the sector boundary near Čáry and resolves a duplicated object ID that prevents the neighbouring sector from loading.\n\nRequires Projekt Česko – Slovensko+ Connector 1.7 and Projekt Česko – ProMods – Poland Rebuilding Connector 1.8 with their maps, including Slovensko+ 5.3.5. Load this fix above both connectors. ETS2 1.62.x.\n\nФикс / Fix — Quper Simulator. Исходные сектора / Original sectors — авторы карт и коннекторов / map and connector authors.",
-      "image": "/img/combo-builder/fda4517edb5d18b091b7ba6c724d7ba6d026fc1f5c22ad175136236e9ba233fd.jpg",
-      "link": "https://modsfire.com/j5eFuqle17vXsUX",
-      "shareIndex": 804
+      "shareIndex": 841
     },
     {
       "id": "qs-iasi-bus-station-fix",
@@ -11918,10 +11919,11 @@
       "id": "qs-maghreb-fix-gmc",
       "title": "QS Maghreb Fix - GMC",
       "type": "fix",
-      "link": "https://modsfire.com/KQi7qw77eSV76Kl",
+      "link": "https://modsfire.com/hyoerV2DsX0hmxn",
       "image": "/img/combo-builder/1ebb7742e19d29123d4388cad7bc064ab2c09a9e350c445454f7476be7ae21b0.webp",
-      "version": "1.1",
+      "version": "1.2",
       "addedAt": "2026-12-16",
+      "updatedAt": "2026-12-21",
       "paid": false,
       "files": [
         "QS_Maghreb_Fix_GMC"
@@ -11934,7 +11936,7 @@
         "qs-maghreb-fix"
       ],
       "dlcs": [],
-      "shareIndex": 838
+      "shareIndex": 842
     },
     {
       "id": "qs-driver-plate-cyrillic",
@@ -14113,9 +14115,9 @@
       "key": "QS_Projekt_Cesko_Slovensko_Poland_RC_Fix",
       "name": "QS Projekt Česko + Slovensko+ + Poland Rebuilding RC Fix",
       "filename": "QS_Projekt_Cesko_Slovensko_Poland_RC_Fix.scs",
-      "sha256": "a3ea502cb7cceb2bcc4afbd3ced957c7c93e2b7d7e021e88547c435cbaa405f4",
-      "sizeBytes": 660297,
-      "logVersion": "1.1",
+      "sha256": "2c1cfbae00ceff9d2cb9cfe03588d37af7ccc1a83cd1cebd7d75c2cb8d26c6c4",
+      "sizeBytes": 1067144,
+      "logVersion": "1.3",
       "image": "/img/combo-builder/fda4517edb5d18b091b7ba6c724d7ba6d026fc1f5c22ad175136236e9ba233fd.jpg"
     },
     {
@@ -14208,9 +14210,9 @@
       "key": "QS_Maghreb_Fix_GMC",
       "name": "QS Maghreb Fix - GMC",
       "filename": "QS_Maghreb_Fix_GMC.scs",
-      "sha256": "4b4a727caad2485e527497ba8cd6c3bd77f017e96e2af8d7ae50ab20cce129f9",
-      "sizeBytes": 4121914,
-      "logVersion": "1.1"
+      "sha256": "4187a4894059192f7cea0d3dee95ac563b4ab0561a854823b951c6c011eca276",
+      "sizeBytes": 4127696,
+      "logVersion": "1.2"
     },
     {
       "key": "QS_Maghreb_Fix",
@@ -14321,11 +14323,11 @@
     {
       "key": "QS_PM_RusMap_ROEX_Donbass_RC",
       "name": "QS ProMods–RusMap–ROEX RC Extension – Donbass",
-      "logVersion": "1.37",
+      "logVersion": "1.38",
       "image": "/img/combo-builder/8cdab0be8e7c0243822357b33290e64a6cfe1b8dbba9f844fd9685fa04a328cc.jpg",
       "filename": "QS_PM_RusMap_ROEX_Donbass_RC.scs",
-      "sha256": "39163375a90cac990ea60fd878dab1bae67a08f29082f41eb3bb474a54307bf0",
-      "sizeBytes": 37576832
+      "sha256": "0ee4384a2f5f26b50a9a61c6de5117426c110618802378ace520b657561116b6",
+      "sizeBytes": 37576926
     },
     {
       "key": "cnx-pm-v284-rm-v259-pr-v301",
@@ -14999,11 +15001,11 @@
     {
       "key": "QS_Map_Final_Fix",
       "name": "QS Map Final Fix",
-      "logVersion": "7.4.8",
+      "logVersion": "7.4.10",
       "image": "/img/combo-builder/abe982b7481af7afa5c4b0ae00c05682be2403ed50e82bb575c673681590d973.jpg",
       "filename": "QS_Map_Final_Fix.scs",
-      "sha256": "b8bfef52f66ed6073ea9e519bc3c220631064c93edf1288f3de70d6bf28b2128",
-      "sizeBytes": 45674347
+      "sha256": "720b203e22de6302286a8a74dc10a1922a8b4915c9513ca91fd93b1f4cab1a19",
+      "sizeBytes": 45259973
     },
     {
       "key": "QS_SoundAndBetter",
