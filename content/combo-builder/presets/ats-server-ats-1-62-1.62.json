@@ -8,9 +8,9 @@
     "aliases": [
       "ats-server-ats-1-62"
     ],
-    "version": "20.11",
+    "version": "23.12",
     "boosty": "https://boosty.to/qupersimulator/posts/d51aa953-935b-40b0-81d7-87721fd264a4",
-    "profile": "https://sharemods.com/e1pp876tygwm/1.62_ATS_CONVOY.zip.html",
+    "profile": "https://modsfire.com/2Zim5npdf70kVvR",
     "company": "https://qupersimulator.ru/vtc",
     "image": "/img/combo-builder/136e4ec38f8af9c7df4e9d63acfe8f7df335bdcfe51ab0bab59b715af450c580.webp",
     "tags": [
@@ -18,7 +18,7 @@
       "server",
       "convoy"
     ],
-    "updatedAt": "2026-11-22",
+    "updatedAt": "2026-12-23",
     "selection": [
       "qs-final-fix",
       "engine-sounds",
@@ -54,14 +54,14 @@
       "trucks-trailers-wheels",
       "qs-combo-traffic",
       "qs-sound-fixes-pack-server-ats",
-      "qs-alaska-rc",
+      "qs-ats-pack-05",
       "alaska-north-to-the-future",
-      "qs-promods",
-      "qs-eastern-us",
+      "qs-ats-pack-04",
+      "qs-ats-pack-03",
       "beyond-by-tm-for-ats-1",
-      "qs-mexico-aio",
-      "reforma-megaresources",
-      "qs-more-american"
+      "qs-ats-map-resources",
+      "qs-ats-pack-02",
+      "qs-ats-pack-01"
     ],
     "optionalSelection": [],
     "releases": [
@@ -358,6 +358,222 @@
             "id": "qs-more-american",
             "title": "More American 18.11",
             "version": "18.11"
+          }
+        ]
+      },
+      {
+        "version": "23.12",
+        "date": "2026-12-23",
+        "entries": [
+          {
+            "id": "alaska-north-to-the-future",
+            "title": "Alaska - North to the future",
+            "version": "v0.8.9 Beta"
+          },
+          {
+            "id": "beyond-by-tm-for-ats-1",
+            "title": "Beyond by TerraMaps",
+            "version": "V12"
+          },
+          {
+            "id": "trucks-trailers-wheels",
+            "title": "Trucks&Trailers Wheels",
+            "version": "11.2"
+          },
+          {
+            "id": "trucks-trailers-flares",
+            "title": "Trucks&Trailers Flarepack",
+            "version": "43.5"
+          },
+          {
+            "id": "trailer-pack-flatbed",
+            "title": "Trailer Pack Flatbed",
+            "version": "9.5"
+          },
+          {
+            "id": "trailer-pack-hopper-bottom",
+            "title": "Trailer Pack Hopper Bottom",
+            "version": "9.5"
+          },
+          {
+            "id": "trailer-pack-refrigerators",
+            "title": "Trailer Pack Refrigerators",
+            "version": "9.5"
+          },
+          {
+            "id": "trailer-pack-tanker",
+            "title": "Trailer Pack Tanker",
+            "version": "9.5"
+          },
+          {
+            "id": "trailer-pack-lowboy",
+            "title": "Trailer Pack LowBoy",
+            "version": "9.5"
+          },
+          {
+            "id": "trailer-pack-livestock",
+            "title": "Trailer Pack Livestock",
+            "version": "9.5"
+          },
+          {
+            "id": "volkswagen-parati-1994",
+            "title": "Volkswagen Parati 1994",
+            "version": "6.0"
+          },
+          {
+            "id": "dodge-l700",
+            "title": "Dodge L700",
+            "version": "1.3"
+          },
+          {
+            "id": "harley-lonestar-1-60",
+            "title": "Harley-Davidson International LoneStar",
+            "version": "13.1"
+          },
+          {
+            "id": "freightshaker-classic-xl-personal-key",
+            "title": "Classic XL Personal KEY",
+            "version": "10.0"
+          },
+          {
+            "id": "freightshaker-classic-xl-ats",
+            "title": "Classic XL",
+            "version": "10.11"
+          },
+          {
+            "id": "freightshaker-cascadia-125-personal-key",
+            "title": "Cascadia 125 Personal KEY",
+            "version": "3.0"
+          },
+          {
+            "id": "freightshaker-cascadia-125-ats",
+            "title": "Cascadia 125",
+            "version": "3.13"
+          },
+          {
+            "id": "freightshaker-coronado-sd-personal-key",
+            "title": "Freightshaker Coronado SD Personal KEY",
+            "version": "3.0"
+          },
+          {
+            "id": "freightshaker-coronado-sd",
+            "title": "Freightshaker Coronado SD",
+            "version": "3.5"
+          },
+          {
+            "id": "pete-362-cabover-personal-key",
+            "title": "Pete 362 Cabover Personal KEY",
+            "version": "5.0"
+          },
+          {
+            "id": "pete-362-cabover",
+            "title": "Pete 362 Cabover",
+            "version": "5.11"
+          },
+          {
+            "id": "pete-389-glider-personal-key",
+            "title": "Pete 389 Glider Personal KEY",
+            "version": "7.0"
+          },
+          {
+            "id": "pete-389-glider",
+            "title": "Pete 389 Glider",
+            "version": "7.11"
+          },
+          {
+            "id": "pete-579-personal-key",
+            "title": "Pete 579 NG Personal KEY",
+            "version": "2.0"
+          },
+          {
+            "id": "pete-579",
+            "title": "Pete 579 NG",
+            "version": "2.10"
+          },
+          {
+            "id": "kw-w900-highway-killer",
+            "title": "KW W900L H-WAY KILLER",
+            "version": "9.17"
+          },
+          {
+            "id": "sisl-s-mega-pack",
+            "title": "SiSL's Mega Pack",
+            "version": "3.3"
+          },
+          {
+            "id": "engine-sounds",
+            "title": "Engine Sounds",
+            "version": "5.0.1"
+          },
+          {
+            "id": "qs-wheel-pack",
+            "title": "QS Wheel pack 19.11",
+            "version": "19.11"
+          },
+          {
+            "id": "qs-exterior-pack",
+            "title": "QS Exterior pack 19.11",
+            "version": "19.11"
+          },
+          {
+            "id": "qs-tuning-pack",
+            "title": "QS Tuning pack 19.11",
+            "version": "19.11"
+          },
+          {
+            "id": "qs-interior-pack",
+            "title": "QS Interior pack 19.11",
+            "version": "19.11"
+          },
+          {
+            "id": "qs-environment-pack",
+            "title": "QS Environment Pack 19.11",
+            "version": "29.11"
+          },
+          {
+            "id": "qs-combo-traffic",
+            "title": "QS Traffic Pack 19.11",
+            "version": "29.11"
+          },
+          {
+            "id": "qs-sound-fixes-pack-server-ats",
+            "title": "Sound Fixes Pack Server 19.11",
+            "version": "19.10"
+          },
+          {
+            "id": "qs-final-fix",
+            "title": "QS Final Fix 19.11",
+            "version": "19.11"
+          },
+          {
+            "id": "qs-ats-pack-05",
+            "title": "QS ATS Pack 05",
+            "version": "1.0"
+          },
+          {
+            "id": "qs-ats-pack-04",
+            "title": "QS ATS Pack 04",
+            "version": "1.0"
+          },
+          {
+            "id": "qs-ats-pack-03",
+            "title": "QS ATS Pack 03",
+            "version": "1.0"
+          },
+          {
+            "id": "qs-ats-map-resources",
+            "title": "QS ATS Map Resources",
+            "version": "0.1.0"
+          },
+          {
+            "id": "qs-ats-pack-02",
+            "title": "QS ATS Pack 02",
+            "version": "1.0"
+          },
+          {
+            "id": "qs-ats-pack-01",
+            "title": "QS ATS Pack 01",
+            "version": "1.0"
           }
         ]
       }

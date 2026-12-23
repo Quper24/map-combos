@@ -693,7 +693,7 @@
       "id": "ats-expansion",
       "title": "ATS Expansion",
       "type": "map",
-      "link": "https://truckymods.io/american-truck-simulator/maps/ats-expansion-v13-for-151",
+      "link": "https://truckymods.io/american-truck-simulator/maps/ats-expansion-v245-162-471426",
       "image": "/img/combo-builder/3bbca97c0d3e55e50bc85638ec252fd361b39903db0d72781b7f0e103c5e554d.webp",
       "version": "24.5.5",
       "addedAt": "2026-11-16",
@@ -4678,30 +4678,32 @@
       "title": "QS Environment Pack 19.11",
       "type": "server",
       "image": "/img/combo-builder/1dfbd8577b0b3dea6af92417dc22a2517ff9c2a0215761137d1ec9eff2ebe377.webp",
-      "version": "19.11",
+      "version": "29.11",
       "addedAt": "2026-11-22",
+      "updatedAt": "2026-12-23",
       "paid": false,
       "files": [
         "QS_Environment_pack"
       ],
       "requires": [],
       "dlcs": [],
-      "shareIndex": 295
+      "shareIndex": 357
     },
     {
       "id": "qs-combo-traffic",
       "title": "QS Traffic Pack 19.11",
       "type": "server",
       "image": "/img/combo-builder/16dc2963353068b7e00e6f1e9f2b8f7241a2c18a24b9e4619c242a3841e41127.webp",
-      "version": "19.11",
+      "version": "29.11",
       "addedAt": "2026-11-22",
+      "updatedAt": "2026-12-23",
       "paid": false,
       "files": [
         "QS_Combo_Traffic"
       ],
       "requires": [],
       "dlcs": [],
-      "shareIndex": 296
+      "shareIndex": 358
     },
     {
       "id": "qs-sound-fixes-pack-server-ats",
@@ -5012,6 +5014,90 @@
       "requires": [],
       "dlcs": [],
       "shareIndex": 290
+    },
+    {
+      "id": "qs-ats-pack-05",
+      "title": "QS ATS Pack 05",
+      "type": "server",
+      "version": "1.0",
+      "addedAt": "2026-12-23",
+      "paid": false,
+      "files": [
+        "QS_ATS_Pack_05"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "shareIndex": 359
+    },
+    {
+      "id": "qs-ats-pack-04",
+      "title": "QS ATS Pack 04",
+      "type": "server",
+      "version": "1.0",
+      "addedAt": "2026-12-23",
+      "paid": false,
+      "files": [
+        "QS_ATS_Pack_04"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "shareIndex": 360
+    },
+    {
+      "id": "qs-ats-pack-03",
+      "title": "QS ATS Pack 03",
+      "type": "server",
+      "version": "1.0",
+      "addedAt": "2026-12-23",
+      "paid": false,
+      "files": [
+        "QS_ATS_Pack_03"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "shareIndex": 361
+    },
+    {
+      "id": "qs-ats-map-resources",
+      "title": "QS ATS Map Resources",
+      "type": "server",
+      "version": "0.1.0",
+      "addedAt": "2026-12-23",
+      "paid": false,
+      "files": [
+        "QS_ATS_Map_Resources"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "shareIndex": 362
+    },
+    {
+      "id": "qs-ats-pack-02",
+      "title": "QS ATS Pack 02",
+      "type": "server",
+      "version": "1.0",
+      "addedAt": "2026-12-23",
+      "paid": false,
+      "files": [
+        "QS_ATS_Pack_02"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "shareIndex": 363
+    },
+    {
+      "id": "qs-ats-pack-01",
+      "title": "QS ATS Pack 01",
+      "type": "server",
+      "version": "1.0",
+      "addedAt": "2026-12-23",
+      "paid": false,
+      "files": [
+        "QS_ATS_Pack_01"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "shareIndex": 364
     }
   ],
   "order": [
@@ -5184,6 +5270,30 @@
       "key": "QS_Mexico_AIO",
       "name": "Mexica AIO 18.11",
       "logVersion": "18.11"
+    },
+    {
+      "key": "QS_ATS_Pack_01",
+      "name": "QS ATS Pack 01",
+      "filename": "QS_ATS_Pack_01.scs",
+      "sha256": "6d733c16f09a0a6df764f0aafe21a8b83f09dde7e2134009333253549f4d238f",
+      "sizeBytes": 1351867222,
+      "logVersion": "1.0"
+    },
+    {
+      "key": "QS_ATS_Pack_02",
+      "name": "QS ATS Pack 02",
+      "filename": "QS_ATS_Pack_02.scs",
+      "sha256": "37bb5646328460692ff753e758a7e9b5a140b06c35cd3354d9a9aa8c735e31b6",
+      "sizeBytes": 815596288,
+      "logVersion": "1.0"
+    },
+    {
+      "key": "QS_ATS_Map_Resources",
+      "name": "QS ATS Map Resources",
+      "filename": "QS_ATS_Map_Resources.scs",
+      "sha256": "f8b4b9f702072584268d0cb79324ee07e648258d0c345a9e322c2076c33f08eb",
+      "sizeBytes": 100530017,
+      "logVersion": "0.1.0"
     },
     {
       "key": "Beyond_by_TM_for_ATS_4",
@@ -5506,6 +5616,22 @@
       "key": "QS_ProMods",
       "name": "QS ProMods 18.11",
       "logVersion": "18.11"
+    },
+    {
+      "key": "QS_ATS_Pack_03",
+      "name": "QS ATS Pack 03",
+      "filename": "QS_ATS_Pack_03.scs",
+      "sha256": "1400ecd736c90eeecba069fbe29a5f4398b55883785b157c182f2aebf7398324",
+      "sizeBytes": 2164673086,
+      "logVersion": "1.0"
+    },
+    {
+      "key": "QS_ATS_Pack_04",
+      "name": "QS ATS Pack 04",
+      "filename": "QS_ATS_Pack_04.scs",
+      "sha256": "24f5efb2ec8178872a431dbfdfe4211a253651fa155940420f04d79a203230d3",
+      "sizeBytes": 371423521,
+      "logVersion": "1.0"
     },
     {
       "key": "Alaska_North_to_the_Future",
@@ -6187,14 +6313,28 @@
       "logVersion": "18.10"
     },
     {
+      "key": "QS_ATS_Pack_05",
+      "name": "QS ATS Pack 05",
+      "filename": "QS_ATS_Pack_05.scs",
+      "sha256": "5814369bb0bad502d6f8f723fecf6af521eeac9bc131d56592d5de243c838bfe",
+      "sizeBytes": 180049743,
+      "logVersion": "1.0"
+    },
+    {
       "key": "QS_Sound_Fixes_Pack_Server_ATS",
       "name": "Sound Fixes Pack Server 19.11",
-      "logVersion": "19.10"
+      "logVersion": "19.10",
+      "filename": "QS_Sound_Fixes_Pack_Server_ATS.scs",
+      "sha256": "c049538e7dda7c9cb65b3fa3624a6747972cbc6b445252b6af36a0837894a9c3",
+      "sizeBytes": 2401972406
     },
     {
       "key": "QS_Combo_Traffic",
       "name": "QS Traffic Pack 19.11",
-      "logVersion": "19.11"
+      "logVersion": "29.11",
+      "filename": "QS_Combo_Traffic.scs",
+      "sha256": "94b6302768467efe375c37b4fe209216ba9ab80ffe69c0d2d96e288d1dea9dbc",
+      "sizeBytes": 4195155620
     },
     {
       "key": "Trucks&Trailers Wheels",
@@ -6263,7 +6403,10 @@
     {
       "key": "QS_Wheel_pack",
       "name": "QS Wheel pack 19.11",
-      "logVersion": "19.11"
+      "logVersion": "19.11",
+      "filename": "QS_Wheel_pack.scs",
+      "sha256": "d8671983d06acb24c0adbb3fdaa02044ef7560fc26c4ae08de19ad0a55e8e0a9",
+      "sizeBytes": 851101315
     },
     {
       "key": "Trailer Pack Flatbed",
@@ -6675,12 +6818,18 @@
     {
       "key": "QS_Exterior_pack",
       "name": "QS Exterior pack 19.11",
-      "logVersion": "19.11"
+      "logVersion": "19.11",
+      "filename": "QS_Exterior_pack.scs",
+      "sha256": "8c0f044d512a10d22e27360293e07c95d41771da5ab9b43b9a17c6f91b649462",
+      "sizeBytes": 401822513
     },
     {
       "key": "QS_Tuning_pack",
       "name": "QS Tuning pack 19.11",
-      "logVersion": "19.11"
+      "logVersion": "19.11",
+      "filename": "QS_Tuning_pack.scs",
+      "sha256": "ec5e4ea76648da05f52d970f45ee3bbf864ead5ee57bfb6c8abc01f1919bcbb0",
+      "sizeBytes": 44172717
     },
     {
       "key": "SiSL's Mega Pack",
@@ -6693,7 +6842,10 @@
     {
       "key": "QS_Interior_pack",
       "name": "QS Interior pack 19.11",
-      "logVersion": "19.11"
+      "logVersion": "19.11",
+      "filename": "QS_Interior_pack.scs",
+      "sha256": "d9ce1a30c5299a821d95b2471d57ce474b2e906ad6bbcb978cb9d9d32e914288",
+      "sizeBytes": 235956898
     },
     {
       "key": "Freightshaker Classic XL SISL Pack Compatibility",
@@ -7141,7 +7293,10 @@
     {
       "key": "QS_Environment_pack",
       "name": "QS Environment Pack 19.11",
-      "logVersion": "19.11"
+      "logVersion": "29.11",
+      "filename": "QS_Environment_pack.scs",
+      "sha256": "4f01ac8eb6d021d886218d74a0a28d08e347692e250f55d87c8e8d29a602677d",
+      "sizeBytes": 44759979
     },
     {
       "key": "Fictional Billboards",
