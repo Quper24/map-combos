@@ -1995,5 +1995,6 @@
   "Тяжёлые грузы и повтор заказов из истории": "Heavy cargo and repeat jobs from history",
   "Когда ты создаёшь заказ вручную на рынке грузоперевозок, плагин сначала подбирает прицепы по объёму, грузоподъёмности и известным ограничениям массы автопоезда. Затем один раз запускает генератор игры. Так проще создать заказ на перевозку тяжёлого груза, например ветрогенератора.": "When you create a Freight Market job manually, the plugin first matches trailers by volume, payload capacity and known gross combination weight limits. It then runs the game’s generator once. This makes it easier to create heavy cargo jobs, such as hauling a wind turbine.",
   "Список грузов учитывает выбранные базы, города и регионы. Данные текущей сессии можно считать заново прямо в форме заказа.": "The cargo list reflects the selected depots, cities and regions. You can reload the current session data directly from the job form.",
-  "В таблице истории видны маршрут, груз и расстояние. Для заказов с сохранёнными данными появилась кнопка «Повторить».": "The job history table shows the route, cargo and distance. Jobs with saved details now have a Repeat button."
+  "В таблице истории видны маршрут, груз и расстояние. Для заказов с сохранёнными данными появилась кнопка «Повторить».": "The job history table shows the route, cargo and distance. Jobs with saved details now have a Repeat button.",
+  "Как создать заказ и передать его другу в ETS2 | Cargo Control v2": "How to create a job and share it with a friend in ETS2 | Cargo Control v2"
 }

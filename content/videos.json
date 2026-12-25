@@ -29,15 +29,16 @@
   },
   {
     "id": "cargo-control-ets2-ats-review",
-    "title": "Фризы с собственным прицепом в ETS2 и ATS? | Cargo Control",
+    "title": "Как создать заказ и передать его другу в ETS2 | Cargo Control v2",
     "game": "ets2",
     "games": ["ets2", "ats"],
     "category": "mods",
-    "thumbnail": "/img/videos/cargo-control-ets2-ats-review.jpg",
-    "platforms": { "youtube": "https://youtu.be/-gpou6wuIlA" },
+    "thumbnail": "/img/videos/cargo-control-v2-review.jpg",
+    "platforms": {
+      "youtube": "https://youtu.be/L1EiQOZcCk8"
+    },
     "relatedComboIds": [],
-    "relatedModIds": ["cargo-control"],
-    "publishedAt": "2026-11-25T16:07:59.000Z"
+    "relatedModIds": ["cargo-control"]
   },
   {
     "id": "quper-truckkit-review",
