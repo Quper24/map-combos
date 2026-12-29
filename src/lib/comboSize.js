@@ -13,7 +13,5 @@ export function formatComboSize(size, t) {
   const value = new Intl.NumberFormat(undefined, { maximumFractionDigits: 2 }).format(
     size.bytes / 1024 ** 3,
   );
-  return size.missing
-    ? `${t('Известный размер')} — ${value} ${t('ГиБ')} · ${t('Нет данных о размере файлов')} — ${size.missing}`
-    : `${t('Размер файлов')} — ${value} ${t('ГиБ')}`;
+  return `${t('Размер файлов')} ${size.missing ? '≈' : '—'} ${value} ${t('ГиБ')}`;
 }

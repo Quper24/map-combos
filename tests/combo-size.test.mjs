@@ -14,8 +14,8 @@ test('size counts actual selected files including automatic dependencies and unk
   };
   const full = comboSize(resolveCombo(catalog, ['map']).files);
   assert.deepEqual(full, { bytes: 1073741824, missing: 1, count: 2 });
-  assert.match(formatComboSize(full, (s) => s), /Известный размер.*1.*Нет данных.*1/);
+  assert.equal(formatComboSize(full, (s) => s), 'Размер файлов ≈ 1 ГиБ');
   assert.equal(formatComboSize(comboSize([]), (s) => s), '');
   assert.equal(formatComboSize(comboSize([{}]), (s) => s), 'Размер файлов неизвестен');
-  assert.match(formatComboSize(comboSize([{ sizeBytes: 0 }]), (s) => s), /^Размер файлов/);
+  assert.equal(formatComboSize(comboSize([{ sizeBytes: 0 }]), (s) => s), 'Размер файлов — 0 ГиБ');
 });
