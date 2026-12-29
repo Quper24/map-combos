@@ -3852,33 +3852,33 @@
       "id": "qs-promods-fld-combo-fix",
       "title": "QS ProMods FLD Combo Fix",
       "type": "fix",
-      "link": "https://modsfire.com/L9GlRKim4vIAELe",
+      "link": "https://modsfire.com/c7ateoSY6l2ZaLs",
       "image": "/img/combo-builder/0df2b48357bf91c901f4beb7d96baf4847574074e9119da9b28c7ffe213d4c0b.jpg",
       "description": "Убирает повторную регистрацию префабов и моделей FLD, растительности, дорожных определений, ограждений, зданий, светофоров и шаблона знаков в проверенной сборке. Сохраняет уникальные записи в затронутых файлах. Восстанавливает мостовое ограждение FLD, бордюры и парковочную разметку Александрии, а также регистрацию полицейской машины в Ираке.",
-      "version": "1.10",
+      "version": "1.13",
       "addedAt": "2026-11-26",
-      "updatedAt": "2026-12-04",
+      "updatedAt": "2026-12-29",
       "paid": false,
       "files": [
         "QS_ProMods_FLD_Combo_Fix"
       ],
       "requires": [
+        "project-chernozemye-project-russia-official-rc",
+        "projectrussia",
+        "projectsaratov113",
+        "project-chernozemye-2-1-3",
+        "cnx-pm-eu-v284-rm-v259-roex-v53",
+        "rusmap-def-v2-55-unofficial",
+        "egyptian-libyan-gateway-v1-6",
         "promods-me-defmap-v285",
         "promods-eu-def-v285",
         "beyond-by-terramaps-1",
-        "qs-fix-republic-of-kazakhstan-fix",
-        "qs-donbass-fix",
         "qs-donbass-srmap-compatibility-fix",
-        "rusmap-def-v2-55-unofficial",
-        "project-chernozemye-2-1-3",
-        "projectrussia",
-        "project-chernozemye-project-russia-official-rc",
-        "projectsaratov113",
-        "egyptian-libyan-gateway-v1-6",
-        "cnx-pm-eu-v284-rm-v259-roex-v53"
+        "qs-donbass-fix",
+        "qs-fix-republic-of-kazakhstan-fix"
       ],
       "dlcs": [],
-      "shareIndex": 661
+      "shareIndex": 849
     },
     {
       "id": "hmaofix",
@@ -6921,22 +6921,23 @@
       "id": "qs-egyptian-libyan-gateway-service-fix",
       "title": "QS Egyptian-Libyan Gateway Service Fix",
       "type": "fix",
-      "link": "https://modsfire.com/5m3ANhonSk5gQ1d",
+      "link": "https://modsfire.com/eF9joRBost8QOOZ",
       "image": "/img/combo-builder/dc1d3eafe0d4119f9242c727b426aff391a0addd9f5187458c68525103fadb7a.webp",
-      "version": "1.1",
+      "version": "1.3",
       "addedAt": "2026-11-28",
+      "updatedAt": "2026-12-29",
       "paid": false,
       "files": [
         "QS_Egyptian_Libyan_Gateway_Service_Fix"
       ],
       "requires": [
         "egyptian-libyan-gateway-v1-6",
-        "promods-eu-def-v285",
         "promods-me-defmap-v285",
+        "promods-eu-def-v285",
         "beyond-by-terramaps-1"
       ],
       "dlcs": [],
-      "shareIndex": 433
+      "shareIndex": 844
     },
     {
       "id": "qs-m12-saratov-signs-fix",
@@ -9452,12 +9453,12 @@
       "id": "qs-portugal-rebuild-fix",
       "title": "QS Portugal Rebuild Fix",
       "type": "fix",
-      "link": "https://modsfire.com/QkYNq2UJxcSA8Bb",
+      "link": "https://modsfire.com/M8vVC4EGFzrrf09",
       "image": "/img/combo-builder/118c8f7c25160bdc6a5439d581b29c056b9c4c9a6d031e70bcf28ef36441e509.webp",
       "description": "Восстанавливает Оренсе и остановку Сетубала, исправляет регистрацию шлагбаума, трафик и загрузочный экран Эштремоша.",
-      "version": "1.5",
+      "version": "1.6",
       "addedAt": "2026-12-04",
-      "updatedAt": "2026-12-15",
+      "updatedAt": "2026-12-29",
       "paid": false,
       "files": [
         "QS_Portugal_Rebuild_Fix"
@@ -9468,8 +9469,7 @@
         "promods-eu-def-v285"
       ],
       "dlcs": [],
-      "shareIndex": 778,
-      "requiresAny": []
+      "shareIndex": 847
     },
     {
       "id": "west-balkans-path-breaker-s-direction",
@@ -9954,18 +9954,18 @@
       "title": "Sud de France",
       "type": "map",
       "link": "https://sharemods.com/v75zn55mxqwq/_v2.1__PUBLIC_Sud_de_France_by_Charly.scs.html",
+      "image": "/img/combo-builder/211026be5e735e44ba09e67efc759304c07109339e57bf26404afb9fe961bced.webp",
+      "description": "Расширяет дорожную сеть и добавляет населённые пункты на юге Франции.",
+      "version": "2.1.1",
+      "addedAt": "2026-12-04",
+      "updatedAt": "2026-12-29",
+      "paid": false,
       "files": [
-        "_v2.1__PUBLIC_Sud_de_France_by_Charly"
+        "_v2.1.1__PUBLIC_Sud_de_France_by_Charly"
       ],
       "requires": [],
       "dlcs": [],
-      "paid": false,
-      "addedAt": "2026-12-04",
-      "version": "2.1",
-      "description": "Расширяет дорожную сеть и добавляет населённые пункты на юге Франции.",
-      "image": "/img/combo-builder/211026be5e735e44ba09e67efc759304c07109339e57bf26404afb9fe961bced.webp",
-      "shareIndex": 649,
-      "requiresAny": []
+      "shareIndex": 843
     },
     {
       "id": "sud-de-france-promods-fix",
@@ -10003,12 +10003,12 @@
       "id": "qs-sud-de-france-coaches-fix",
       "title": "QS Sud de France Coaches Fix",
       "type": "fix",
-      "link": "https://modsfire.com/w10euZIK7PuS4uf",
+      "link": "https://modsfire.com/yvsq7nySi6xMnhs",
       "image": "/img/combo-builder/cf485535664b632cc2eef552ddc8d88deb04ae06e732482384f20e058f752a45.webp",
       "description": "Возвращает автобусные остановки в Женеве и Лионе, восстанавливает подъезд и дорожный стык с ProMods у Женевы.",
-      "version": "1.3",
+      "version": "1.4",
       "addedAt": "2026-12-04",
-      "updatedAt": "2026-12-15",
+      "updatedAt": "2026-12-29",
       "paid": false,
       "files": [
         "QS_Sud_de_France_Coaches_Fix"
@@ -10018,8 +10018,7 @@
         "promods-eu-def-v285"
       ],
       "dlcs": [],
-      "shareIndex": 782,
-      "requiresAny": []
+      "shareIndex": 851
     },
     {
       "id": "eurafrica-maghreb-road-into-wilderness-beyond-road-connection",
@@ -10748,10 +10747,11 @@
       "id": "qs-northern-open-spaces-traffic-fix",
       "title": "QS Northern Open Spaces Cargo and Traffic Fix",
       "type": "fix",
-      "link": "https://modsfire.com/HwMHalFWUKJH8TM",
+      "link": "https://modsfire.com/zYtcY4wzN1ieohq",
       "image": "/img/combo-builder/17360ebcc43ba2a94e629dffe7e2e1b85741705ae3e8ef5d9242f08406aa5166.webp",
-      "version": "1.1",
+      "version": "1.2",
       "addedAt": "2026-12-09",
+      "updatedAt": "2026-12-29",
       "paid": false,
       "files": [
         "QS_Northern_Open_Spaces_Traffic_Fix"
@@ -10760,8 +10760,7 @@
         "northern-open-spaces-fixed-v13"
       ],
       "dlcs": [],
-      "shareIndex": 740,
-      "requiresAny": []
+      "shareIndex": 845
     },
     {
       "id": "qs-kirovmap-nos-service-fix",
@@ -11646,12 +11645,12 @@
       "id": "qs-projekt-cesko-slovensko-poland-rebuilding-rc-fix",
       "title": "QS Projekt Česko + Slovensko+ + Poland Rebuilding RC Fix",
       "type": "fix",
-      "link": "https://modsfire.com/yXm0KRfFGBhKro1",
+      "link": "https://modsfire.com/G5RCBwDOUi1SFly",
       "image": "/img/combo-builder/fda4517edb5d18b091b7ba6c724d7ba6d026fc1f5c22ad175136236e9ba233fd.jpg",
       "description": "Восстанавливает дорогу и рельеф на стыке секторов в районе Čáry и исправляет конфликт ID объекта, из-за которого игра прерывает загрузку сектора рядом со стыком.\n\nТребуются Projekt Česko – Slovensko+ Connector 1.7 и Projekt Česko – ProMods – Poland Rebuilding Connector 1.8 вместе с их картами, в том числе Slovensko+ 5.3.5. Ставьте фикс выше обоих коннекторов. ETS2 1.62.x.\n\nRestores the road and terrain at the sector boundary near Čáry and resolves a duplicated object ID that prevents the neighbouring sector from loading.\n\nRequires Projekt Česko – Slovensko+ Connector 1.7 and Projekt Česko – ProMods – Poland Rebuilding Connector 1.8 with their maps, including Slovensko+ 5.3.5. Load this fix above both connectors. ETS2 1.62.x.\n\nФикс / Fix — Quper Simulator. Исходные сектора / Original sectors — авторы карт и коннекторов / map and connector authors.",
-      "version": "1.3",
+      "version": "1.4",
       "addedAt": "2026-12-15",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-29",
       "paid": false,
       "files": [
         "QS_Projekt_Cesko_Slovensko_Poland_RC_Fix"
@@ -11661,7 +11660,7 @@
         "projekt-cesko-promods-poland-rebuilding-connector"
       ],
       "dlcs": [],
-      "shareIndex": 841
+      "shareIndex": 848
     },
     {
       "id": "qs-iasi-bus-station-fix",
@@ -11725,20 +11724,22 @@
       "id": "qs-poland-rebuilding-ukraine-expansion-roex-rc-fix",
       "title": "QS Poland Rebuilding + Ukraine Expansion ROEX RC Fix",
       "type": "fix",
-      "version": "1.0",
+      "link": "https://modsfire.com/UtrJgvBYjksqkrR",
+      "image": "/img/combo-builder/abcab6e88ee08b9c93c2bcec53eff08ef525371a2456ff5ccb296736d20d4ce5.jpg",
+      "description": "Восстанавливает маршрут GPS на стыке польской развязки и дороги из сектора Ukraine Expansion – ROEX.\n\nТребуются ProMods – RusMap – Poland Rebuilding Connector 1.12 и Ukraine Expansion – ROEX RC 1.4 вместе с их картами. Ставьте фикс выше обоих коннекторов. ETS2 1.62.x.\n\nRestores the GPS connection across the sector boundary between the Polish junction and the road in the Ukraine Expansion – ROEX sector.\n\nProMods – RusMap – Poland Rebuilding Connector 1.12 and Ukraine Expansion – ROEX RC 1.4 with their maps. Place above both connectors. ETS2 1.62.x.\n\nФикс / Fix — Quper Simulator. Исходные сектора / Original sectors — map and connector authors.",
+      "version": "1.1",
+      "addedAt": "2026-12-15",
+      "updatedAt": "2026-12-29",
+      "paid": false,
       "files": [
         "QS_Poland_Rebuilding_Ukraine_ROEX_RC_Fix"
       ],
       "requires": [
-        "promods-rusmap-poland-rebuilding-connector",
-        "ukrexp-roex-rc"
+        "ukrexp-roex-rc",
+        "promods-rusmap-poland-rebuilding-connector"
       ],
       "dlcs": [],
-      "addedAt": "2026-12-15",
-      "description": "Восстанавливает маршрут GPS на стыке польской развязки и дороги из сектора Ukraine Expansion – ROEX.\n\nТребуются ProMods – RusMap – Poland Rebuilding Connector 1.12 и Ukraine Expansion – ROEX RC 1.4 вместе с их картами. Ставьте фикс выше обоих коннекторов. ETS2 1.62.x.\n\nRestores the GPS connection across the sector boundary between the Polish junction and the road in the Ukraine Expansion – ROEX sector.\n\nProMods – RusMap – Poland Rebuilding Connector 1.12 and Ukraine Expansion – ROEX RC 1.4 with their maps. Place above both connectors. ETS2 1.62.x.\n\nФикс / Fix — Quper Simulator. Исходные сектора / Original sectors — map and connector authors.",
-      "image": "/img/combo-builder/abcab6e88ee08b9c93c2bcec53eff08ef525371a2456ff5ccb296736d20d4ce5.jpg",
-      "link": "https://modsfire.com/UOmHMi2axGexlcJ",
-      "shareIndex": 809
+      "shareIndex": 846
     },
     {
       "id": "qs-ukraine-expansion-connectors-fix",
@@ -11971,6 +11972,25 @@
       ],
       "dlcs": [],
       "shareIndex": 837
+    },
+    {
+      "id": "russian-map-localizer-and-zoom",
+      "title": "Russian Map Localizer and Zoom",
+      "type": "mod",
+      "autoWithAllMaps": [
+        "promods-eu-def-v285"
+      ],
+      "link": "https://modsfire.com/AdYxe9sEnmLup4F",
+      "image": "/img/combo-builder/e178bd1118712074e6431963c8896d3a3d3e9f2bf5e6735f8e6fa6a455f0e84e.webp",
+      "version": "4.2.0",
+      "addedAt": "2026-12-29",
+      "paid": false,
+      "files": [
+        "Russian_Map_Localizer_and_Zoom"
+      ],
+      "requires": [],
+      "dlcs": [],
+      "shareIndex": 850
     }
   ],
   "order": [
@@ -13322,8 +13342,8 @@
       "logVersion": "1.0 beta",
       "image": "/img/combo-builder/17c481043cdfecfbaf5547fb4be90155e60b16d078b99905f2bc6c1e45b429d1.webp",
       "filename": "_Eurafrica_West_1.60_F3_beta.scs",
-      "sha256": "19db7e468991d325f1e68edd2822ab822c60a2b0360e602755a60dbd5fdb31d3",
-      "sizeBytes": 185528234
+      "sha256": "57cf0f1f9a7d8cc28712a484d6838d48beb1a5f27b657ba7372c2d1e54ef56d0",
+      "sizeBytes": 188550117
     },
     {
       "key": "_Eurafrica_West_1.60_F2_beta",
@@ -13725,10 +13745,10 @@
     {
       "key": "QS_Portugal_Rebuild_Fix",
       "name": "QS Portugal Rebuild Fix",
-      "logVersion": "1.5",
+      "logVersion": "1.6",
       "filename": "QS_Portugal_Rebuild_Fix.scs",
-      "sha256": "4a4c6be17c9006c8d666180b758a0bfe5bfb6ab04f8521d5f4938a1c7d57d235",
-      "sizeBytes": 268112
+      "sha256": "82214a1fde345fe1fbcf1e54656891d2cb0d4a54050acd33643e741e2e537bb3",
+      "sizeBytes": 268268
     },
     {
       "key": "wbpd_addon_map_main",
@@ -13927,12 +13947,12 @@
       "sizeBytes": 10857796
     },
     {
-      "key": "_v2.1__PUBLIC_Sud_de_France_by_Charly",
+      "key": "_v2.1.1__PUBLIC_Sud_de_France_by_Charly",
       "name": "Sud de France",
-      "logVersion": "2.1",
-      "filename": "_v2.1__PUBLIC_Sud_de_France_by_Charly.scs",
-      "sha256": "f0711e9b951cb94d29eed6e3cd5050162d71896e00778448e4054f0f4239a7d4",
-      "sizeBytes": 284655749
+      "filename": "_v2.1.1__PUBLIC_Sud_de_France_by_Charly.scs",
+      "sha256": "9d535e9ee97d8d02b477e20ac84a838f9db07ffe1d445a30c5a2c5ff58951e05",
+      "sizeBytes": 284658687,
+      "logVersion": "2.1.1"
     },
     {
       "key": "S2F & Promods Fix v1.1.1 by Adyox",
@@ -14115,9 +14135,9 @@
       "key": "QS_Projekt_Cesko_Slovensko_Poland_RC_Fix",
       "name": "QS Projekt Česko + Slovensko+ + Poland Rebuilding RC Fix",
       "filename": "QS_Projekt_Cesko_Slovensko_Poland_RC_Fix.scs",
-      "sha256": "2c1cfbae00ceff9d2cb9cfe03588d37af7ccc1a83cd1cebd7d75c2cb8d26c6c4",
-      "sizeBytes": 1067144,
-      "logVersion": "1.3",
+      "sha256": "ca9a610a11f8712c9907f518f25e26d75e4dfbea4bb2503d09df0d4df854854a",
+      "sizeBytes": 1556303,
+      "logVersion": "1.4",
       "image": "/img/combo-builder/fda4517edb5d18b091b7ba6c724d7ba6d026fc1f5c22ad175136236e9ba233fd.jpg"
     },
     {
@@ -14234,10 +14254,10 @@
     {
       "key": "QS_Egyptian_Libyan_Gateway_Service_Fix",
       "name": "QS Egyptian-Libyan Gateway Service Fix",
-      "logVersion": "1.1",
+      "logVersion": "1.3",
       "filename": "QS_Egyptian_Libyan_Gateway_Service_Fix.scs",
-      "sha256": "43ed10965887d9886c900f2c4a21c754dac714f61a23831b67acca0fd98391d1",
-      "sizeBytes": 4506089
+      "sha256": "7c56f9abd061ebde9ec7589433fa65a6cbc4a203864b4c652ed169e8d8280edc",
+      "sizeBytes": 4513134
     },
     {
       "key": "QS_Fix-RC_Egyptian-Libyan-Tunisa",
@@ -14396,9 +14416,9 @@
       "key": "QS_Poland_Rebuilding_Ukraine_ROEX_RC_Fix",
       "name": "QS Poland Rebuilding + Ukraine Expansion ROEX RC Fix",
       "filename": "QS_Poland_Rebuilding_Ukraine_ROEX_RC_Fix.scs",
-      "sha256": "ea35ce177663f5e01cf40b2b2eb45fb16471d4844ebced1aadd1bdce4857d1b2",
-      "sizeBytes": 105476,
-      "logVersion": "1.0",
+      "sha256": "2b966238da8ce14c4ca8593f8eda129ca4079c54e46df93c3e0496a2d93521a3",
+      "sizeBytes": 179283,
+      "logVersion": "1.1",
       "image": "/img/combo-builder/abcab6e88ee08b9c93c2bcec53eff08ef525371a2456ff5ccb296736d20d4ce5.jpg"
     },
     {
@@ -14908,9 +14928,9 @@
       "key": "QS_Northern_Open_Spaces_Traffic_Fix",
       "name": "QS Northern Open Spaces Cargo and Traffic Fix",
       "filename": "QS_Northern_Open_Spaces_Traffic_Fix.scs",
-      "sha256": "efc579ea942f712e719189287c51a3abb1675de16d6991ccd45b2449a92871c1",
-      "logVersion": "1.1",
-      "sizeBytes": 36730
+      "sha256": "4c1659ce414f7f16d829e2a7348c562af2b63cd73f8c52e02bb17ba052da05b5",
+      "logVersion": "1.2",
+      "sizeBytes": 44894
     },
     {
       "key": "Off the Grid Russia - Northern Open Spaces Connector",
@@ -14973,11 +14993,11 @@
     {
       "key": "QS_ProMods_FLD_Combo_Fix",
       "name": "QS ProMods FLD Combo Fix",
-      "logVersion": "1.10",
+      "logVersion": "1.13",
       "image": "/img/combo-builder/0df2b48357bf91c901f4beb7d96baf4847574074e9119da9b28c7ffe213d4c0b.jpg",
       "filename": "QS_ProMods_FLD_Combo_Fix.scs",
-      "sha256": "65e38640dc8c04dc4369189ed37e734ac838b0887e1ef4618ccd72c1b37d07aa",
-      "sizeBytes": 39846
+      "sha256": "5fa98089ea5cd01252394513bec40ec6b1e11f499ac0a735d8050f2ed3f60ce9",
+      "sizeBytes": 40057
     },
     {
       "key": "QS_Beyond_Combo_Fix",
@@ -17594,6 +17614,14 @@
       "name": "ETS2 Global Background Map",
       "logVersion": "2.8",
       "image": "/img/combo-builder/ets2-1.62/mod-ets2-162-242.jpg"
+    },
+    {
+      "key": "Russian_Map_Localizer_and_Zoom",
+      "name": "Russian Map Localizer and Zoom",
+      "filename": "Russian_Map_Localizer_and_Zoom.scs",
+      "sha256": "14fc938c41000173ecdc908870ab2b56f2f38a9324a1ab3dbc3111403bb90cbb",
+      "sizeBytes": 20766998,
+      "logVersion": "4.2.0"
     },
     {
       "key": "ETS2 Global Background Map - Country Colours",

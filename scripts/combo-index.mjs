@@ -1,6 +1,7 @@
 import { readdir, readFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { resolveCombo } from '../src/lib/comboBuilder.js';
+import { comboSize } from '../src/lib/comboSize.js';
 import {
   attachPresetFiles,
   catalogKey,
@@ -80,12 +81,24 @@ export async function readComboIndex(root = '.', watch) {
     for (const preset of catalog.presets) {
       (published[catalog.version] ??= []).push({
         ...comboCard(presetCombo(catalog, preset)),
+        size: comboSize(
+          resolveCombo(
+            catalog,
+            preset.tags?.includes('server')
+              ? preset.selection.filter((id) => !preset.optionalSelection?.includes(id))
+              : preset.selection,
+            { server: preset.tags?.includes('server') },
+          ).files,
+        ),
         presetFile: presetFileName(catalog, preset),
       });
     }
     for (const { preset } of combinedPresetPairs(catalog)) {
       if (!resolveCombo(catalog, preset.selection).conflicts.length) {
-        combined.push(comboCard(presetCombo(catalog, preset)));
+        combined.push({
+          ...comboCard(presetCombo(catalog, preset)),
+          size: comboSize(resolveCombo(catalog, preset.selection).files),
+        });
       }
     }
   }

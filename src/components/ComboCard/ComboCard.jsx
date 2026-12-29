@@ -1,6 +1,7 @@
 import { useTranslation } from '../../i18n/Language';
 import { Link } from 'react-router-dom';
 import { assetUrl } from '../../lib/content';
+import { formatComboSize } from '../../lib/comboSize';
 import { comboPath } from '../../lib/presetCombos';
 import { tagUtils } from '../../utils/tags';
 import useFavorites from '../hooks/useFavorites';
@@ -65,6 +66,7 @@ export default function ComboCard({ heading = 'h3', combo }) {
           </span>
           <span>{combo.date}</span>
         </div>
+        {combo.size && <p className={s.size}>{formatComboSize(combo.size, t)}</p>}
         <Link className={s.open} to={path}>
           {t('Открыть сборку ')}
           <Icon name="arrow" size={17} />

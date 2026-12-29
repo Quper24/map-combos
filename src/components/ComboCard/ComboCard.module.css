@@ -54,6 +54,12 @@
   margin: 0 6px;
   opacity: 0.4;
 }
+.size {
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: var(--type-small);
+  line-height: 1.4;
+}
 .open {
   display: flex;
   justify-content: space-between;

@@ -6,6 +6,7 @@ import AutoProfileInstall from '../../components/AutoProfileInstall/AutoProfileI
 import { ImageBlock } from '../../components/ImageBlock/ImageBlock';
 import { combosByVersion, releases } from '../../data/comboIndex';
 import { loadBuilderCatalog, loadBuilderPreset } from '../../data/comboDetails';
+import { comboSize, formatComboSize } from '../../lib/comboSize';
 import {
   addToCombo,
   catalogWithoutDlc,
@@ -62,9 +63,10 @@ export default function ComboBuilder() {
         }))
     : [];
   const compactCode = new URLSearchParams(hash.slice(1)).get('s3');
-  const shared = compactCode !== null
-    ? use(compactSelection(compactCode))
-    : readSharedSelection(hash, requestedRelease ? release : undefined);
+  const shared =
+    compactCode !== null
+      ? use(compactSelection(compactCode))
+      : readSharedSelection(hash, requestedRelease ? release : undefined);
   const initial =
     shared && requestedRelease
       ? restoreSharedSelection(playable, shared)
@@ -329,6 +331,8 @@ export function Builder({
               <p role="status">
                 {t(isPreset ? 'Готовая сборка' : 'Своя сборка')} · {t('Файлов — ')}
                 {result.files.length}
+                {' · '}
+                {formatComboSize(comboSize(result.files), t)}
               </p>
               {share && selection.length > 0 && !result.conflicts.length && (
                 <ShareCombo
@@ -486,9 +490,13 @@ export function OrderList({
 }) {
   const { t, language } = useTranslation();
   const updateDate = useMemo(
-    () => new Intl.DateTimeFormat(language === 'en' ? 'en-GB' : 'ru-RU', {
-      day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC',
-    }),
+    () =>
+      new Intl.DateTimeFormat(language === 'en' ? 'en-GB' : 'ru-RU', {
+        day: 'numeric',
+        month: 'long',
+        year: 'numeric',
+        timeZone: 'UTC',
+      }),
     [language],
   );
   const descriptionGroup = useId();
@@ -562,7 +570,10 @@ export function OrderList({
                 )}
                 <div className={s.orderBadges}>
                   <ModVersion entry={file.entry} />
-                  <EntryBadge entry={file.entry} badge={updates ? update?.badge ?? '' : undefined} />
+                  <EntryBadge
+                    entry={file.entry}
+                    badge={updates ? (update?.badge ?? '') : undefined}
+                  />
                   {file.entry.paid && <span className={s.paid}>{t('Платная')}</span>}
                 </div>
                 <code className={s.orderFilename}>{file.filename || file.key}</code>

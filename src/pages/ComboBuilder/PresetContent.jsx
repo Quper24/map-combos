@@ -20,6 +20,7 @@ import {
   resolveCombo,
 } from '../../lib/comboBuilder';
 import { youtubeVideoId } from '../../lib/content';
+import { comboSize, formatComboSize } from '../../lib/comboSize';
 import {
   comboPath,
   combinedPresetPairs,
@@ -294,6 +295,7 @@ export default function PresetContent({ catalog: fullCatalog, preset, share = tr
           )}{' '}
           · {t('Файлов — ')}
           {result.files.length}
+          {result.files.length > 0 && <> · {formatComboSize(comboSize(result.files), t)}</>}
         </p>
         {activePair && !preset.composition && !withoutCoaches && (
           <p>
